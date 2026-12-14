@@ -10,7 +10,7 @@
   sentence:
     zh: 這是我媽媽的車。
     pinyin: zhè shì wǒ māma de chē
-    en: This is my **mom's** car.
+    en: This is my mom**'s** car.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -520,6 +520,25 @@
   status: drafted
   changed: 2026-12-14
 
+- id: t0401
+  kind: early
+  tbcl: {number: 401, level: '2'}
+  spoken_rank: 47
+  forms:
+  - {zh: 啊, pinyin: a}
+  meaning: (at the end) softens a reply or question
+  sentence:
+    zh: 你也要去啊？
+    pinyin: nǐ yě yào qù a
+    en: '**Oh**, you''re going too?'
+  note: Also in 對啊 and 好啊.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
 - id: t0122
   kind: tbcl
   tbcl: {number: 122, level: '1'}
@@ -819,9 +838,9 @@
   - {zh: 妳, pinyin: nǐ}
   meaning: you (to a woman or girl)
   sentence:
-    zh: 妳是老師嗎？
-    pinyin: nǐ shì lǎoshī ma
-    en: 'Are **you** a teacher?'
+    zh: 妳明天要去哪裡？
+    pinyin: nǐ míngtiān yào qù nǎlǐ
+    en: 'Where are **you** going tomorrow?'
   note: Taiwan writes 妳 when talking to a woman. It sounds the same as 你.
   audio:
     word: {file: '', source: ''}
@@ -853,9 +872,9 @@
   - {zh: 和, pinyin: hé / hàn}
   meaning: 'and, with'
   sentence:
-    zh: 我和我媽媽一起去。
-    pinyin: wǒ hé wǒ māma yīqǐ qù
-    en: I'm going **with** my mom.
+    zh: 我們有茶和咖啡。
+    pinyin: wǒmen yǒu chá hé kāfēi
+    en: We have tea **and** coffee.
   note: 'In Taiwan, 和 is often said hàn. In speech, 跟 is more common.'
   audio:
     word: {file: '', source: ''}
@@ -904,7 +923,7 @@
   sentence:
     zh: 他有很多朋友。
     pinyin: tā yǒu hěn duō péngyǒu
-    en: He has **a lot of** friends.
+    en: He has **many** friends.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -969,7 +988,7 @@
   sentence:
     zh: 我沒錢了。
     pinyin: wǒ méi qián le
-    en: I'm **out of** money.
+    en: I **don't** have any money left.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1133,9 +1152,10 @@
   meaning: Taiwan
   sentence:
     zh: 你來台灣多久了？
-    pinyin: nǐ lái Táiwān duō jiǔ le
+    pinyin: nǐ lái Táiwān duōjiǔ le
     en: 'How long have you been in **Taiwan**?'
-  note: Officially written 臺灣; 台灣 is the everyday spelling.
+    gloss: [多久]
+  note: Officially written 臺灣; 台灣 is the everyday spelling. 多久 = how long.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1378,9 +1398,9 @@
   - {zh: 話, pinyin: huà}
   meaning: 'words, what someone says; language'
   sentence:
-    zh: 你們說什麼話？
-    pinyin: nǐmen shuō shénme huà
-    en: 'What **language** are you speaking?'
+    zh: 我有話要對你說。
+    pinyin: wǒ yǒu huà yào duì nǐ shuō
+    en: I have **something** to tell you.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1394,9 +1414,9 @@
   - {zh: 們, pinyin: men}
   meaning: (plural for people)
   sentence:
-    zh: 同學們，再見！
-    pinyin: tóngxuémen zàijiàn
-    en: 'Bye, **class**!'
+    zh: 同學們，請坐。
+    pinyin: tóngxuémen qǐng zuò
+    en: 'Have a seat, **everyone**.'
   note: 'Added to a word for people: 同學們 "classmates".'
   audio:
     word: {file: '', source: ''}
@@ -1669,9 +1689,9 @@
   - {zh: 錢, pinyin: qián}
   meaning: money
   sentence:
-    zh: 我的錢都給你了。
-    pinyin: wǒ de qián dōu gěi nǐ le
-    en: I gave you all my **money**.
+    zh: 我沒帶錢。
+    pinyin: wǒ méi dài qián
+    en: I didn't bring any **money**.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1702,9 +1722,9 @@
   - {zh: 學, pinyin: xué}
   meaning: 'to learn, to study'
   sentence:
-    zh: 你學中文多久了？
-    pinyin: nǐ xué zhōngwén duō jiǔ le
-    en: 'How long have you been **learning** Chinese?'
+    zh: 你想學什麼？
+    pinyin: nǐ xiǎng xué shénme
+    en: 'What would you like to **learn**?'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1887,7 +1907,7 @@
   sentence:
     zh: 現在三點十分。
     pinyin: xiànzài sān diǎn shí fēn
-    en: It's ten **past** three.
+    en: It's ten **minutes** past three.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2048,9 +2068,11 @@
   - {zh: 字, pinyin: zì}
   meaning: (written) character
   sentence:
-    zh: 這個字怎麼說？
-    pinyin: zhè gè zì zěnme shuō
-    en: 'How do you say this **character**?'
+    zh: 這個字怎麼唸？
+    pinyin: zhè gè zì zěnme niàn
+    en: 'How do you read this **character**?'
+    gloss: [唸]
+  note: 唸 = read aloud.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2064,9 +2086,9 @@
   - {zh: 十, pinyin: shí}
   meaning: ten
   sentence:
-    zh: 我十號去台灣。
-    pinyin: wǒ shí hào qù Táiwān
-    en: I'm going to Taiwan on the **tenth**.
+    zh: 十塊就好。
+    pinyin: shí kuài jiù hǎo
+    en: '**Ten** dollars is fine.'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2082,7 +2104,7 @@
   sentence:
     zh: 台灣的東西很好吃。
     pinyin: Táiwān de dōngxi hěn hǎochī
-    en: The food in Taiwan is really **good**.
+    en: The food in Taiwan is **delicious**.
   note: 'For drinks, say 好喝.'
   audio:
     word: {file: '', source: ''}
@@ -2310,11 +2332,11 @@
   - {zh: 外, pinyin: wài}
   meaning: outside; foreign
   sentence:
-    zh: 他不是外人。
-    pinyin: tā bù shì wàirén
-    en: He's not an **outsider**.
-    gloss: [外人]
-  note: 外人 = outsider. He's like family.
+    zh: 外面好冷喔！
+    pinyin: wàimiàn hǎo lěng ō
+    en: It's so cold **outside**!
+    gloss: [外面]
+  note: 外面 = outside.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2426,9 +2448,9 @@
   - {zh: 二, pinyin: èr}
   meaning: 'two (counting, numbers, dates)'
   sentence:
-    zh: 今天是二月二號。
-    pinyin: jīntiān shì èryuè èr hào
-    en: Today is **February 2nd**.
+    zh: 二號可以嗎？
+    pinyin: èr hào kěyǐ ma
+    en: 'Does the **second** work for you?'
   note: Use 二 in numbers and dates; use 兩 before a measure word.
   audio:
     word: {file: '', source: ''}
@@ -2620,9 +2642,9 @@
   - {zh: 明天, pinyin: míngtiān}
   meaning: tomorrow
   sentence:
-    zh: 我明天不工作。
-    pinyin: wǒ míngtiān bù gōngzuò
-    en: I'm not working **tomorrow**.
+    zh: 明天可以嗎？
+    pinyin: míngtiān kěyǐ ma
+    en: 'Does **tomorrow** work?'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2748,13 +2770,32 @@
   tbcl: {number: 1283, level: '4'}
   spoken_rank: 1336
   forms:
-  - {zh: 拜拜, pinyin: bàibài}
+  - {zh: 拜拜, pinyin: bàibài, spoken: bāibāi}
   meaning: bye-bye; (as a verb) to worship at a temple
   sentence:
     zh: 我走了，拜拜！
     pinyin: wǒ zǒu le bàibài
     en: 'I''m off, **bye**!'
-  note: Also written 掰掰 (bāibāi).
+  note: Usually said bāibāi. Also written 掰掰.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0622
+  kind: early
+  tbcl: {number: 622, level: 2*}
+  spoken_rank: 1350
+  forms:
+  - {zh: 不好意思, pinyin: bùhǎoyìsi}
+  meaning: excuse me; sorry (light apology)
+  sentence:
+    zh: 不好意思，我不知道。
+    pinyin: bùhǎoyìsi wǒ bù zhīdào
+    en: '**Sorry**, I don''t know.'
+  note: 'Taiwan''s everyday "excuse me" and light "sorry": to get attention, squeeze past, or ask a favour.'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2769,9 +2810,9 @@
   - {zh: 元, pinyin: yuán}
   meaning: 'dollar, yuan (written, formal)'
   sentence:
-    zh: 這個一百五十元。
-    pinyin: zhè gè yībǎi wǔshí yuán
-    en: This is a hundred and fifty **dollars**.
+    zh: 這個要一百五十元。
+    pinyin: zhè gè yào yībǎi wǔshí yuán
+    en: This costs a hundred and fifty **dollars**.
   note: '元 is what price tags say; in speech, 塊.'
   audio:
     word: {file: '', source: ''}
@@ -2867,9 +2908,9 @@
   - {zh: 再見, pinyin: zàijiàn}
   meaning: goodbye
   sentence:
-    zh: 老師再見！
-    pinyin: lǎoshī zàijiàn
-    en: '**Goodbye**, teacher!'
+    zh: 好，再見！
+    pinyin: hǎo zàijiàn
+    en: 'OK, **bye**!'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2897,11 +2938,13 @@
   tbcl: {number: 145, level: '1'}
   forms:
   - {zh: 小姐, pinyin: xiǎojiě}
-  meaning: Miss; (polite) young lady
+  meaning: 'Ms., Miss (after a surname); young woman'
   sentence:
-    zh: 小姐，這個多少錢？
-    pinyin: xiǎojiě zhè gè duōshǎo qián
-    en: '**Miss**, how much is this?'
+    zh: 王小姐，你好。
+    pinyin: Wáng xiǎojiě nǐ hǎo
+    en: 'Hello, **Ms.** Wang.'
+    gloss: [王]
+  note: 王 is the surname Wang. Calling a shop worker 小姐 can sound rude. Use 不好意思 to get their attention.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2917,7 +2960,7 @@
   sentence:
     zh: 中午一起吃飯吧。
     pinyin: zhōngwǔ yīqǐ chīfàn ba
-    en: Let's have lunch together at **noon**.
+    en: Let's eat together at **noon**.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2982,7 +3025,7 @@
   sentence:
     zh: 這個茶好好喝！
     pinyin: zhè gè chá hǎo hǎohē
-    en: This tea is so **good**!
+    en: This tea is **delicious**!
   note: 'For food, say 好吃.'
   audio:
     word: {file: '', source: ''}
@@ -3096,9 +3139,9 @@
   - {zh: 姓名, pinyin: xìngmíng}
   meaning: full name
   sentence:
-    zh: 請寫你的姓名。
-    pinyin: qǐng xiě nǐ de xìngmíng
-    en: Please write your **full name**.
+    zh: 姓名寫這裡就好。
+    pinyin: xìngmíng xiě zhèlǐ jiù hǎo
+    en: Just write your **full name** here.
   note: 'Mostly on forms; in speech, 名字.'
   audio:
     word: {file: '', source: ''}
@@ -3114,7 +3157,7 @@
   sentence:
     zh: 你好，我是新同學。
     pinyin: nǐhǎo wǒ shì xīn tóngxué
-    en: '**Hi**, I''m the new classmate.'
+    en: '**Hi**, I''m new to the class.'
   note: Polite and neutral. Friends often skip it and just start talking.
   audio:
     word: {file: '', source: ''}

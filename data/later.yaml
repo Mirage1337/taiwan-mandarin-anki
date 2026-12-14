@@ -1,0 +1,59 @@
+# Parked: taken out of Release 1 after review, to place in a later level. The build does not read this file.
+# Schema: data/README.md
+
+- id: t1288
+  kind: early
+  tbcl: {number: 1288, level: '4'}
+  spoken_rank: 5387
+  forms:
+  - {zh: 抱歉, pinyin: bàoqiàn}
+  meaning: sorry (a bit more formal)
+  sentence:
+    zh: 抱歉，我來晚了。
+    pinyin: bàoqiàn wǒ lái wǎn le
+    en: '**Sorry** I''m late.'
+  note: '對不起 is the everyday apology. Reviewer: not for Level 1; 不好意思 covers it there.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: t1397
+  kind: early
+  tbcl: {number: 1397, level: '4'}
+  spoken_rank: 416
+  forms:
+  - {zh: 而已, pinyin: éryǐ}
+  meaning: 'only, that''s all'
+  sentence:
+    zh: 我只有一百塊而已。
+    pinyin: wǒ zhǐ yǒu yībǎi kuài éryǐ
+    en: I **only** have a hundred dollars.
+  note: 'Reviewer: Level 2.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: t1021
+  kind: early
+  tbcl: {number: 1021, level: '3'}
+  spoken_rank: 40
+  forms:
+  - {zh: 這樣, pinyin: zhèyàng}
+  meaning: 'like this, this way; so'
+  sentence:
+    zh: 你可以這樣說。
+    pinyin: nǐ kěyǐ zhèyàng shuō
+    en: You can say it **like this**.
+  note: In Taiwan you'll also hear 這樣子. Taken out of Release 1 after review.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14

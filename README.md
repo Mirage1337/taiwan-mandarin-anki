@@ -2,7 +2,7 @@
 
 A free Anki deck for **speaking and listening** to Taiwan Mandarin (華語), with Traditional characters, zhuyin and audio.
 
-**Status:** Release 1 (TBCL Level 1 + 1*, about 430 notes) drafted, not yet reviewed. No audio yet.
+**Status:** Release 1 (TBCL Level 1 + 1*, 442 notes) drafted, not yet reviewed. No audio yet.
 
 - Vocabulary: [TBCL 2026](https://coct.naer.edu.tw/) (NAER, CC BY 4.0), plus spoken Taiwan extras
 - Terms: [GLOSSARY.md](GLOSSARY.md)

@@ -40,9 +40,11 @@
   - {zh: 它, pinyin: tā}
   meaning: it
   sentence:
-    zh: 我的手機？它在桌子上。
-    pinyin: wǒ de shǒujī tā zài zhuōzi shàng
-    en: 'My phone? **It**''s on the table.'
+    zh: 它壞了，不能用了。
+    pinyin: tā huài le bù néng yòng le
+    en: '**It** broke. We can''t use it anymore.'
+    gloss: [壞]
+  note: '壞 = broken, to break.'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -149,25 +151,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t1021
-  kind: early
-  tbcl: {number: 1021, level: '3'}
-  spoken_rank: 40
-  forms:
-  - {zh: 這樣, pinyin: zhèyàng}
-  meaning: 'like this, this way; so'
-  sentence:
-    zh: 你可以這樣說。
-    pinyin: nǐ kěyǐ zhèyàng shuō
-    en: You can say it **like this**.
-  note: In Taiwan you'll also hear 這樣子.
-  audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
-  review: full
-  status: drafted
-  changed: 2026-12-14
-
 - id: t0267
   kind: tbcl
   tbcl: {number: 267, level: 1*}
@@ -256,9 +239,9 @@
   - {zh: 再, pinyin: zài}
   meaning: again (later); (and) then
   sentence:
-    zh: 我們明天再來。
-    pinyin: wǒmen míngtiān zài lái
-    en: We'll come **again** tomorrow.
+    zh: 你想一想，再告訴我。
+    pinyin: nǐ xiǎng yī xiǎng zài gàosù wǒ
+    en: 'Think it over, **then** let me know.'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -510,6 +493,26 @@
   status: drafted
   changed: 2026-12-14
 
+- id: t0575
+  kind: early
+  tbcl: {number: 575, level: '2'}
+  spoken_rank: 107
+  forms:
+  - {zh: 一下, pinyin: yīxià, spoken: yíxià}
+  - {zh: 一下子, pinyin: yīxiàzi, spoken: yíxiàzi}
+  meaning: 'a moment; (after a verb) briefly, just'
+  sentence:
+    zh: 等一下，我馬上來。
+    pinyin: děng yīxià wǒ mǎshàng lái
+    en: Wait **a sec**. I'll be right there.
+  note: 等一下 also means "later".
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
 - id: t0390
   kind: tbcl
   tbcl: {number: 390, level: 1*}
@@ -525,6 +528,25 @@
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0489
+  kind: early
+  tbcl: {number: 489, level: '2'}
+  spoken_rank: 115
+  forms:
+  - {zh: 啦, pinyin: la}
+  meaning: (at the end) softens or insists; casual
+  sentence:
+    zh: 不會啦，沒關係。
+    pinyin: bùhuì la méiguānxì
+    en: '**Nah**, it''s fine.'
+  note: 不會啦 can reassure someone who asks if they're bothering you.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
   status: drafted
   changed: 2026-12-14
 
@@ -644,6 +666,24 @@
   status: drafted
   changed: 2026-12-14
 
+- id: s023
+  kind: supplement
+  spoken_rank: 137
+  forms:
+  - {zh: 這邊, pinyin: zhèbiān}
+  meaning: 'here, this side, this way'
+  sentence:
+    zh: 這邊請。
+    pinyin: zhèbiān qǐng
+    en: '**This way**, please.'
+  note: Taiwan often says 這邊 and 那邊 where textbooks have 這裡 and 那裡.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
 - id: t0363
   kind: tbcl
   tbcl: {number: 363, level: 1*}
@@ -653,7 +693,7 @@
   sentence:
     zh: 以後我想住在台北。
     pinyin: yǐhòu wǒ xiǎng zhù zài Táiběi
-    en: '**In the future**, I want to live in Taipei.'
+    en: I'd like to live in Taipei **someday**.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -752,7 +792,7 @@
   sentence:
     zh: 我今天有事，不能去。
     pinyin: wǒ jīntiān yǒu shì bù néng qù
-    en: 'I''ve got **something on** today, I can''t go.'
+    en: 'I have **something to do** today, so I can''t go.'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -768,7 +808,7 @@
   sentence:
     zh: 明天怎麼樣？
     pinyin: míngtiān zěnmeyàng
-    en: 'How **about** tomorrow?'
+    en: '**How about** tomorrow?'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -796,11 +836,13 @@
   tbcl: {number: 258, level: 1*}
   forms:
   - {zh: 件, pinyin: jiàn}
-  meaning: measure word for clothes (tops) and matters
+  meaning: measure word for individual garments and matters
   sentence:
-    zh: 這件衣服好漂亮。
-    pinyin: zhè jiàn yīfú hǎo piàoliàng
-    en: '**This** top is so pretty.'
+    zh: 我買了兩件襯衫。
+    pinyin: wǒ mǎi le liǎng jiàn chènshān
+    en: I bought **two shirts**.
+    gloss: [襯衫]
+  note: 襯衫 = shirt.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -882,9 +924,9 @@
   - {zh: 身體, pinyin: shēntǐ}
   meaning: body; health
   sentence:
-    zh: 你身體好嗎？
-    pinyin: nǐ shēntǐ hǎo ma
-    en: 'How''s your **health**?'
+    zh: 你的身體好一點了嗎？
+    pinyin: nǐ de shēntǐ hǎo yīdiǎn le ma
+    en: 'Are you **feeling** a little better?'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1048,7 +1090,7 @@
   sentence:
     zh: 週末去哪裡玩？
     pinyin: zhōumò qù nǎlǐ wán
-    en: 'Where should we go **have fun** this weekend?'
+    en: 'Where should we go **for fun** this weekend?'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1062,9 +1104,9 @@
   - {zh: 菜, pinyin: cài}
   meaning: dish (of food); vegetable
   sentence:
-    zh: 這個菜好好吃。
-    pinyin: zhè gè cài hǎo hǎochī
-    en: This **dish** is so good.
+    zh: 今天有什麼菜？
+    pinyin: jīntiān yǒu shénme cài
+    en: 'What **dishes** do you have today?'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1098,7 +1140,7 @@
   sentence:
     zh: 坐我這邊吧。
     pinyin: zuò wǒ zhè biān ba
-    en: Sit on my **side**.
+    en: Come sit over **here** with me.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1209,11 +1251,11 @@
   tbcl: {number: 303, level: 1*}
   forms:
   - {zh: 怕, pinyin: pà}
-  meaning: to be afraid of; can't stand
+  meaning: to be afraid of; to be sensitive to (e.g. cold)
   sentence:
     zh: 我很怕冷。
     pinyin: wǒ hěn pà lěng
-    en: I really **can't stand** the cold.
+    en: I **get cold** really easily.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1233,24 +1275,6 @@
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t1397
-  kind: early
-  tbcl: {number: 1397, level: '4'}
-  spoken_rank: 416
-  forms:
-  - {zh: 而已, pinyin: éryǐ}
-  meaning: 'only, that''s all'
-  sentence:
-    zh: 我只有一百塊而已。
-    pinyin: wǒ zhǐ yǒu yībǎi kuài éryǐ
-    en: I **only** have a hundred dollars.
-  audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
-  review: full
   status: drafted
   changed: 2026-12-14
 
@@ -1462,9 +1486,11 @@
   - {zh: 介紹, pinyin: jièshào}
   meaning: to introduce; introduction
   sentence:
-    zh: 可以介紹你的家人嗎？
-    pinyin: kěyǐ jièshào nǐ de jiārén ma
-    en: 'Can you **introduce** your family?'
+    zh: 我來介紹一下。
+    pinyin: wǒ lái jièshào yīxià
+    en: Let me **introduce** everyone.
+    gloss: [一下]
+  note: '一下 = for a moment, used here to soften the proposal.'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1496,7 +1522,7 @@
   sentence:
     zh: 這裡的空氣很好。
     pinyin: zhèlǐ de kōngqì hěn hǎo
-    en: The **air** here is really good.
+    en: The **air** is really fresh here.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1756,7 +1782,7 @@
   sentence:
     zh: 你明天方便嗎？
     pinyin: nǐ míngtiān fāngbiàn ma
-    en: 'Is tomorrow **convenient** for you?'
+    en: 'Does tomorrow **work** for you?'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1803,9 +1829,9 @@
   - {zh: 站, pinyin: zhàn}
   meaning: 'station, stop; to stand'
   sentence:
-    zh: 下一站是台北。
-    pinyin: xià yī zhàn shì Táiběi
-    en: The next **stop** is Taipei.
+    zh: 這一站要下車嗎？
+    pinyin: zhè yī zhàn yào xià chē ma
+    en: 'Are we getting off at this **stop**?'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -1955,6 +1981,8 @@
     zh: 你在哪裡讀書？
     pinyin: nǐ zài nǎlǐ dúshū
     en: 'Where do you **study**?'
+    gloss: [讀書]
+  note: 讀書 = study or go to school.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2083,7 +2111,7 @@
   sentence:
     zh: 他的病好了嗎？
     pinyin: tā de bìng hǎo le ma
-    en: 'Has he gotten over his **illness**?'
+    en: 'Is he over his **illness** yet?'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2166,7 +2194,7 @@
   sentence:
     zh: 你要等多久？
     pinyin: nǐ yào děng duōjiǔ
-    en: 'How **long** do you have to wait?'
+    en: '**How long** do you have to wait?'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2212,9 +2240,9 @@
   - {zh: 慢, pinyin: màn}
   meaning: slow
   sentence:
-    zh: 請說慢一點。
-    pinyin: qǐng shuō màn yīdiǎn
-    en: Please speak more **slowly**.
+    zh: 可以說慢一點嗎？
+    pinyin: kěyǐ shuō màn yīdiǎn ma
+    en: 'Could you speak a little **slower**?'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2389,9 +2417,9 @@
   - {zh: 下雨, pinyin: xiàyǔ}
   meaning: to rain
   sentence:
-    zh: 外頭在下雨。
-    pinyin: wàitou zài xiàyǔ
-    en: It's **raining** outside.
+    zh: 下雨了，快進來！
+    pinyin: xiàyǔ le kuài jìnlái
+    en: 'It''s **raining**. Come inside, quick!'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2504,7 +2532,7 @@
   sentence:
     zh: 雨好大喔！
     pinyin: yǔ hǎo dà ō
-    en: The **rain** is so heavy!
+    en: It's **raining** so hard!
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2556,6 +2584,23 @@
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: s021
+  kind: supplement
+  spoken_rank: 1378
+  forms:
+  - {zh: 英文, pinyin: yīngwén}
+  meaning: English (language)
+  sentence:
+    zh: 你會說英文嗎？
+    pinyin: nǐ huì shuō yīngwén ma
+    en: 'Do you speak **English**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
   status: drafted
   changed: 2026-12-14
 
@@ -2632,10 +2677,11 @@
   - {zh: 嘴, pinyin: zuǐ}
   meaning: mouth
   sentence:
-    zh: 他嘴巴很甜。
-    pinyin: tā zuǐbā hěn tián
-    en: He's a sweet **talker**.
-  note: 嘴巴甜 (lit. "sweet mouth") = always says nice things.
+    zh: 嘴巴張開。
+    pinyin: zuǐbā zhāngkāi
+    en: Open your **mouth**.
+    gloss: [張開]
+  note: 嘴巴甜 (lit. "sweet mouth") = always says nice things. 張開 = open wide.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2697,11 +2743,11 @@
   tbcl: {number: 300, level: 1*}
   forms:
   - {zh: 牛, pinyin: niú}
-  meaning: cow; beef
+  meaning: 'cow, cattle; short for beef when talking about food'
   sentence:
-    zh: 我不吃牛。
-    pinyin: wǒ bù chī niú
-    en: I don't eat **beef**.
+    zh: 你看，那裡有好多牛！
+    pinyin: nǐ kàn nàlǐ yǒu hǎo duō niú
+    en: 'Look, there are so many **cows** over there!'
   note: Some Taiwanese don't eat beef.
   audio:
     word: {file: '', source: ''}
@@ -2798,10 +2844,28 @@
   sentence:
     zh: 你喜歡聽什麼歌？
     pinyin: nǐ xǐhuān tīng shénme gē
-    en: 'What kind of **songs** do you like?'
+    en: 'What **songs** do you like to listen to?'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: s022
+  kind: supplement
+  spoken_rank: 1597
+  forms:
+  - {zh: 好看, pinyin: hǎokàn}
+  meaning: good-looking; enjoyable to watch or read (of films or books)
+  sentence:
+    zh: 這件衣服很好看。
+    pinyin: zhè jiàn yīfú hěn hǎokàn
+    en: This top **looks nice**.
+  note: 'Like 好吃, 好喝 and 好玩.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
   status: drafted
   changed: 2026-12-14
 
@@ -2828,9 +2892,11 @@
   - {zh: 蛋, pinyin: dàn}
   meaning: egg
   sentence:
-    zh: 這個蛋好大！
-    pinyin: zhè gè dàn hǎo dà
+    zh: 這顆蛋好大！
+    pinyin: zhè kē dàn hǎo dà
     en: This **egg** is huge!
+    gloss: [顆]
+  note: 顆 = measure word for small round things such as eggs.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -2950,6 +3016,26 @@
   status: drafted
   changed: 2026-12-14
 
+- id: t2744
+  kind: early
+  tbcl: {number: 2744, level: '5'}
+  spoken_rank: 1882
+  forms:
+  - {zh: 拜託, pinyin: bàituō}
+  meaning: please! (pleading); come on
+  sentence:
+    zh: 拜託，幫我一下！
+    pinyin: bàituō bāng wǒ yīxià
+    en: '**Please**, give me a hand!'
+    gloss: [幫]
+  note: 幫 = help.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
 - id: t0353
   kind: tbcl
   tbcl: {number: 353, level: 1*}
@@ -2990,9 +3076,11 @@
   - {zh: 雞, pinyin: jī}
   meaning: chicken
   sentence:
-    zh: 這是雞還是豬？
-    pinyin: zhè shì jī háishì zhū
-    en: 'Is this **chicken** or pork?'
+    zh: 你家有養雞嗎？
+    pinyin: nǐ jiā yǒu yǎng jī ma
+    en: 'Do you keep **chickens** at home?'
+    gloss: [養]
+  note: 養 = raise or keep (animals).
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -3006,9 +3094,11 @@
   - {zh: 豬, pinyin: zhū}
   meaning: pig; pork
   sentence:
-    zh: 他吃得跟豬一樣多。
-    pinyin: tā chī de gēn zhū yīyàng duō
-    en: He eats like a **pig**.
+    zh: 那幾隻豬都在睡覺。
+    pinyin: nà jǐ zhī zhū dōu zài shuìjiào
+    en: Those **pigs** are all asleep.
+    gloss: [隻]
+  note: 隻 = measure word for animals.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -3089,7 +3179,7 @@
   sentence:
     zh: 我們去唱歌吧！
     pinyin: wǒmen qù chànggē ba
-    en: Let's go **sing**!
+    en: Let's go do **karaoke**!
   note: 'In Taiwan, 去唱歌 usually means going to KTV.'
   audio:
     word: {file: '', source: ''}
@@ -3333,9 +3423,9 @@
   - {zh: 鼻, pinyin: bí}
   meaning: nose
   sentence:
-    zh: 他的鼻子好高。
-    pinyin: tā de bízi hǎo gāo
-    en: He has such a **high nose**.
+    zh: 你的鼻子好紅喔！
+    pinyin: nǐ de bízi hǎo hóng ō
+    en: Your **nose** is so red!
   note: A high nose bridge is a compliment in Taiwan.
   audio:
     word: {file: '', source: ''}
@@ -3416,8 +3506,8 @@
   - {zh: 生日, pinyin: shēngrì}
   meaning: birthday
   sentence:
-    zh: 你的生日是幾月幾號？
-    pinyin: nǐ de shēngrì shì jǐ yuè jǐ hào
+    zh: 你生日幾月幾號？
+    pinyin: nǐ shēngrì jǐ yuè jǐ hào
     en: 'When''s your **birthday**?'
   audio:
     word: {file: '', source: ''}
@@ -3480,9 +3570,9 @@
   - {zh: 外國, pinyin: wàiguó}
   meaning: foreign country; foreign
   sentence:
-    zh: 你去過外國嗎？
-    pinyin: nǐ qù guò wàiguó ma
-    en: 'Have you been **abroad**?'
+    zh: 我以前在外國工作。
+    pinyin: wǒ yǐqián zài wàiguó gōngzuò
+    en: I used to work **abroad**.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -3546,7 +3636,7 @@
   sentence:
     zh: 我買了兩枝筆。
     pinyin: wǒ mǎi le liǎng zhī bǐ
-    en: I bought **two** pens.
+    en: I bought **two pens**.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -3578,7 +3668,7 @@
   sentence:
     zh: 那輛車是誰的？
     pinyin: nà liàng chē shì shéi de
-    en: 'Whose is **that car**?'
+    en: 'Whose **car** is that?'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -3675,9 +3765,10 @@
   meaning: surname; to be surnamed
   sentence:
     zh: 請問您貴姓？
-    pinyin: qǐngwèn nín guì xìng
+    pinyin: qǐngwèn nín guìxìng
     en: 'May I ask your **surname**?'
-  note: The polite way to ask someone's surname.
+    gloss: [貴姓]
+  note: '貴姓 = your surname, asked politely.'
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -3734,18 +3825,17 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t1288
-  kind: early
-  tbcl: {number: 1288, level: '4'}
-  spoken_rank: 5387
+- id: s024
+  kind: supplement
+  spoken_rank: 5253
   forms:
-  - {zh: 抱歉, pinyin: bàoqiàn}
-  meaning: sorry (a bit more formal)
+  - {zh: 欸, pinyin: èi}
+  meaning: 'hey (to get attention); huh?'
   sentence:
-    zh: 抱歉，我來晚了。
-    pinyin: bàoqiàn wǒ lái wǎn le
-    en: '**Sorry** I''m late.'
-  note: 對不起 is the everyday apology.
+    zh: 欸，你看這個！
+    pinyin: èi nǐ kàn zhè gè
+    en: '**Hey**, look at this!'
+  note: Casual.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -3774,7 +3864,7 @@
   tbcl: {number: 351, level: 1*}
   forms:
   - {zh: 小吃, pinyin: xiǎochī}
-  meaning: snacks; street food
+  meaning: 'casual small dishes, especially snacks sold at stalls and markets'
   sentence:
     zh: 我最喜歡台灣小吃。
     pinyin: wǒ zuì xǐhuān Táiwān xiǎochī
@@ -3792,9 +3882,9 @@
   - {zh: 句子, pinyin: jùzi}
   meaning: sentence
   sentence:
-    zh: 這個句子是什麼意思？
-    pinyin: zhè gè jùzi shì shénme yìsi
-    en: 'What does this **sentence** mean?'
+    zh: 這個句子太長了。
+    pinyin: zhè gè jùzi tài cháng le
+    en: This **sentence** is too long.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -3810,7 +3900,7 @@
   sentence:
     zh: 外頭好冷，多穿一點。
     pinyin: wàitou hǎo lěng duō chuān yīdiǎn
-    en: 'It''s cold **outside**, wear more.'
+    en: It's cold **outside**. Put on another layer.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -3921,9 +4011,61 @@
   - {zh: 真的假的, pinyin: zhēnde jiǎde}
   meaning: 'really? no way!'
   sentence:
-    zh: 你要去台灣？真的假的！
+    zh: 你要去台灣？真的假的？
     pinyin: nǐ yào qù Táiwān zhēnde jiǎde
-    en: 'You''re going to Taiwan? **No way!**'
+    en: 'You''re going to Taiwan? **Seriously?**'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: s025
+  kind: supplement
+  forms:
+  - {zh: 沒問題, pinyin: méi wèntí}
+  meaning: 'no problem, sure'
+  sentence:
+    zh: 明天可以嗎？沒問題！
+    pinyin: míngtiān kěyǐ ma méi wèntí
+    en: 'Is tomorrow OK? **No problem!**'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: s026
+  kind: supplement
+  forms:
+  - {zh: 是喔, pinyin: shì ō}
+  meaning: 'oh really? I see (when listening)'
+  sentence:
+    zh: 我下個月去美國。是喔？
+    pinyin: wǒ xià gè yuè qù Měiguó shì ō
+    en: 'I''m going to the US next month. **Oh, really?**'
+    gloss: [美國]
+  note: 美國 means the United States. 是喔 is a casual reaction to what someone just said.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0624
+  kind: early
+  tbcl: {number: 624, level: 2*}
+  forms:
+  - {zh: 不客氣, pinyin: bù kèqì, spoken: bú kèqì}
+  meaning: you're welcome
+  sentence:
+    zh: 謝謝！不客氣。
+    pinyin: xièxie bù kèqì
+    en: Thanks! **You're welcome.**
+  note: In Taiwan you'll also hear 不會.
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}

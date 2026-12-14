@@ -28,4 +28,6 @@ One file per level (ADR 0007). File order is study order (spoken frequency).
   changed: 2026-12-14          # bump on every content change, or users won't get it
 ```
 
+`later.yaml` holds entries taken out of Release 1 for a later level. The build ignores it.
+
 `tbcl/` holds the TBCL 2026 word list as published: 華語文詞表 2026修訂版, © NAER, CC BY 4.0, https://coct.naer.edu.tw/page.jsp?ID=4
