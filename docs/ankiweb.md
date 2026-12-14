@@ -11,6 +11,7 @@ Taiwan Mandarin (華語) for speaking and listening: Traditional characters, pin
 - Listening: hear the word and sentence, recall the meaning.
 - Speaking: see the meaning, say it in Mandarin.
 - Recommended settings: tick "Import any deck presets" when importing. You get 10 new words a day, with each word's Speaking card the day after its Listening card.
+- Turn on FSRS (Deck options → Advanced).
 - Reading cards are optional and sit in their own deck, "Taiwan Mandarin – Reading (optional)". Its unstudied count is expected; ignore it if you don't want them.
 
 Vocabulary follows NAER's TBCL 2026 word list (華語文詞表, CC BY 4.0), which TOCFL follows from 2027, plus common spoken Taiwan words. TOCFL labels are approximate. This deck is unofficial.

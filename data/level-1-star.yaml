@@ -12,8 +12,8 @@
     pinyin: nǐ xiànzài zài nǎlǐ
     en: 'Where **are** you right now?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0380-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0380-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -28,8 +28,8 @@
     pinyin: nǐ huì shuō zhōngwén ma
     en: '**Can** you speak Chinese?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0254-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0254-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -46,8 +46,8 @@
     gloss: [壞]
   note: '壞 = broken, to break.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0329-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0329-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -62,8 +62,8 @@
     pinyin: wǒ hěn lèi suǒyǐ bù xiǎng qù
     en: 'I''m tired, **so** I don''t want to go.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0328-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0328-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -78,8 +78,8 @@
     pinyin: yīnwèi xiàyǔ wǒmen bù qù le
     en: '**Because** it''s raining, we''re not going.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0365-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0365-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -94,8 +94,8 @@
     pinyin: nǐ yào gēn wǒ qù ma
     en: 'Do you want to come **with** me?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0238-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0238-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -110,8 +110,8 @@
     pinyin: xiān chīfàn ránhòu qù kàn diànyǐng
     en: 'Let''s eat first, **then** see a movie.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0314-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0314-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -128,8 +128,8 @@
     en: 'You''re **still** asleep?'
   note: Same character as 還 huán "to give back" (還2).
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0246-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0246-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -145,8 +145,8 @@
     pinyin: qíshí wǒ bù xǐhuān kāfēi
     en: '**Actually**, I don''t like coffee.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t1159-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t1159-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -162,8 +162,8 @@
     pinyin: nǐ juéde zěnmeyàng
     en: 'What do you **think**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0267-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0267-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -178,8 +178,8 @@
     pinyin: wǒ zìjǐ lái
     en: I'll do it **myself**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0396-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0396-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -195,8 +195,8 @@
     pinyin: lǐmiàn yǒu rén ma
     en: 'Is anyone **in there**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0285-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0285-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -211,8 +211,8 @@
     pinyin: nǐ hěn xiàng nǐ māma
     en: You **look like** your mom.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0350-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0350-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -227,8 +227,8 @@
     pinyin: wǒ xiǎng mǎi yīxiē shuǐguǒ
     en: I want to buy **some** fruit.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0368-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0368-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -243,8 +243,8 @@
     pinyin: nǐ xiǎng yī xiǎng zài gàosù wǒ
     en: 'Think it over, **then** let me know.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0379-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0379-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -259,8 +259,8 @@
     pinyin: nǐ zuì xǐhuān shénme
     en: 'What do you like **most**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0398-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0398-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -275,8 +275,8 @@
     pinyin: tā de zhōngwén fēicháng hǎo
     en: His Chinese is **extremely** good.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0230-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0230-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -291,8 +291,8 @@
     pinyin: wǒ zhēnde hěn lèi
     en: I'm **really** tired.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0386-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0386-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -308,8 +308,8 @@
     pinyin: wǒ cóng Táiběi lái de
     en: I'm **from** Taipei.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0207-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0207-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -324,8 +324,8 @@
     pinyin: wǒ měi tiān dōu hē kāfēi
     en: I drink coffee **every** day.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0291-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0291-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -342,8 +342,8 @@
     en: I **have to** go.
   note: '得 has other readings: de after a verb (得2), dé "to get".'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0211-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0211-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -359,8 +359,8 @@
     pinyin: nǐ zhōngwén shuō de hěn hǎo
     en: You speak Chinese **really well**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0212-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0212-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -375,8 +375,8 @@
     pinyin: wǒ xiǎng qù kěshì wǒ méiyǒu qián
     en: 'I want to go, **but** I don''t have money.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0276-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0276-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -391,8 +391,8 @@
     pinyin: nǐ kàndào wǒ de shǒujī le ma
     en: 'Did you **see** my phone?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0272-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0272-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -407,8 +407,8 @@
     pinyin: nǐ yòu lái le
     en: You're here **again**!
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0372-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0372-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -423,8 +423,8 @@
     pinyin: zhè gè dìfāng hǎo piàoliàng
     en: This **place** is so pretty.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0219-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0219-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -439,8 +439,8 @@
     pinyin: wǒmen de shǒujī yīyàng
     en: Our phones are the **same**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0369-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0369-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -455,8 +455,8 @@
     pinyin: nǐ qù guò Táiběi ma
     en: 'Have you **ever** been to Taipei?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0244-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0244-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -472,8 +472,8 @@
     pinyin: tā zài fángjiān lǐ
     en: He's **in** his room.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0282-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0282-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -488,8 +488,8 @@
     pinyin: nǐ yào kāfēi háishì chá
     en: 'Do you want coffee **or** tea?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0247-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0247-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -507,8 +507,8 @@
     en: Wait **a sec**. I'll be right there.
   note: 等一下 also means "later".
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0575-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0575-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -526,8 +526,8 @@
     en: I'll have a **medium**.
   note: 'At drink stands: 大杯 large, 中杯 medium.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0390-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0390-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -544,8 +544,8 @@
     en: '**Nah**, it''s fine.'
   note: 不會啦 can reassure someone who asks if they're bothering you.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0489-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0489-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -581,8 +581,8 @@
     pinyin: tā yīnggāi dào le
     en: He **should** be there by now.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0364-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0364-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -597,8 +597,8 @@
     pinyin: nǐ xiān zǒu ba
     en: You go **first**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0349-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0349-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -613,8 +613,8 @@
     pinyin: nǐ míngtiān néng lái ma
     en: '**Can** you come tomorrow?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0298-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0298-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -630,8 +630,8 @@
     pinyin: wǒ huì shuō yīdiǎn zhōngwén
     en: I speak **a little** Chinese.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0359-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0359-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -646,8 +646,8 @@
     pinyin: nǐ wèi shénme bù qù
     en: '**Why** aren''t you going?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0345-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0345-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -662,8 +662,8 @@
     pinyin: nǐ yīdìng hěn lèi ba
     en: You **must** be really tired.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0360-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0360-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -679,8 +679,8 @@
     en: '**This way**, please.'
   note: Taiwan often says 這邊 and 那邊 where textbooks have 這裡 and 那裡.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s023-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: s023-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -696,8 +696,8 @@
     pinyin: yǐhòu wǒ xiǎng zhù zài Táiběi
     en: I'd like to live in Taipei **someday**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0363-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0363-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -712,8 +712,8 @@
     pinyin: wǒ zhǐ hē yī bēi
     en: I'll **only** have one glass.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0388-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0388-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -728,8 +728,8 @@
     pinyin: wǒ xià gè xīngqí qù Táiběi
     en: I'm going to Taipei **next** week.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0347-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0347-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -745,8 +745,8 @@
     en: 'Yes, **that''s the one**!'
   note: 'Also a filler in Taiwan speech, like "I mean…".'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s010-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s010-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -762,8 +762,8 @@
     pinyin: wǒ yǐqián zhù zài Táiběi
     en: I **used to** live in Taipei.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0366-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0366-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -779,8 +779,8 @@
     pinyin: wǒ yǒushíhòu zài jiā gōngzuò
     en: '**Sometimes** I work from home.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0375-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0375-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -795,8 +795,8 @@
     pinyin: wǒ jīntiān yǒu shì bù néng qù
     en: 'I have **something to do** today, so I can''t go.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0321-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0321-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -811,8 +811,8 @@
     pinyin: míngtiān zěnmeyàng
     en: '**How about** tomorrow?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0382-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0382-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -827,8 +827,8 @@
     pinyin: nǐ zǒu de tài kuài le
     en: You walk too **fast**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0278-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0278-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -845,8 +845,8 @@
     gloss: [襯衫]
   note: 襯衫 = shirt.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0258-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0258-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -862,8 +862,8 @@
     pinyin: wǒ chángcháng lái zhèlǐ
     en: I come here **often**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0203-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0203-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -879,8 +879,8 @@
     pinyin: tā bǐ wǒ gāo
     en: He's taller **than** me.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0191-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0191-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -896,8 +896,8 @@
     pinyin: zhè jiàn yīfú tài cháng le
     en: This top is too **long**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0200-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0200-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -912,8 +912,8 @@
     pinyin: wǒmen yīqǐ qù ma
     en: 'Oh, **come on**, let''s go together!'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s012-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s012-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -929,8 +929,8 @@
     pinyin: nǐ de shēntǐ hǎo yīdiǎn le ma
     en: 'Are you **feeling** a little better?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0320-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0320-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -945,8 +945,8 @@
     pinyin: wǒ de shǒu hǎo lěng
     en: My **hands** are so cold.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0323-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0323-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -962,8 +962,8 @@
     pinyin: bùyào gàosù tā
     en: Don't **tell** him.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0236-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0236-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -979,8 +979,8 @@
     en: '**Wow**, this is so good!'
   note: 'Very common in Taiwan, rare in mainland China.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s011-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: s011-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -996,8 +996,8 @@
     pinyin: nǐ kuài qǐlái yào shàngkè le
     en: '**Get up**, class is starting!'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0312-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0312-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1012,8 +1012,8 @@
     pinyin: nǐ qù guò jǐ gè guójiā
     en: 'How many **countries** have you been to?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0245-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0245-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1028,8 +1028,8 @@
     pinyin: wǒ zài zhèlǐ děng nǐ
     en: I'll **wait** for you here.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0213-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0213-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1044,8 +1044,8 @@
     pinyin: duìbùqǐ shì wǒ de cuò
     en: 'Sorry, it''s my **fault**.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0208-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0208-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1061,8 +1061,8 @@
     pinyin: nǐ kěyǐ jiāo wǒ ma
     en: 'Can you **teach** me?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0259-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0259-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1077,8 +1077,8 @@
     pinyin: zhè shì shénme yìsi
     en: 'What does this **mean**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0367-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0367-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1093,8 +1093,8 @@
     pinyin: zhōumò qù nǎlǐ wán
     en: 'Where should we go **for fun** this weekend?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0340-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0340-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1109,8 +1109,8 @@
     pinyin: jīntiān yǒu shénme cài
     en: 'What **dishes** do you have today?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0198-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0198-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1126,8 +1126,8 @@
     pinyin: bùyòng le xièxie
     en: '**No need**, thanks.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0816-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0816-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -1143,8 +1143,8 @@
     pinyin: zuò wǒ zhè biān ba
     en: Come sit over **here** with me.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0192-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0192-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1160,8 +1160,8 @@
     pinyin: zhèlǐ de huā hǎo piàoliàng
     en: The **flowers** here are so pretty.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0253-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0253-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1177,8 +1177,8 @@
     pinyin: jīntiān yǒudiǎn lěng
     en: It's **a bit** cold today.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0374-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0374-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1194,8 +1194,8 @@
     pinyin: gěi wǒ yī zhāng zhǐ
     en: Give me a **sheet** of paper.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0384-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0384-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1210,8 +1210,8 @@
     pinyin: nǐ kěyǐ kāi mén ma
     en: 'Can you **open** the door?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0269-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0269-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1226,8 +1226,8 @@
     pinyin: zhè shì wǒ nǚ'ér huà de
     en: My daughter **drew** this.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0252-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0252-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1242,8 +1242,8 @@
     pinyin: nǐ jīntiān hǎo piàoliàng
     en: You look so **pretty** today!
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0307-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0307-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1258,8 +1258,8 @@
     pinyin: wǒ hěn pà lěng
     en: I **get cold** really easily.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0303-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0303-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1274,8 +1274,8 @@
     pinyin: nǐ de qián gòu bù gòu
     en: 'Do you have **enough** money?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0242-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0242-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1290,8 +1290,8 @@
     pinyin: wǒ měi tiān zǎoshàng yùndòng
     en: I **exercise** every morning.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0378-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0378-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1307,8 +1307,8 @@
     en: It's **pretty** convenient here.
   note: Some people write 滿 (mǎn) instead.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s016-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s016-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -1325,8 +1325,8 @@
     pinyin: nǐ de zhōngwén hǎo lìhài
     en: Your Chinese is **amazing**!
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t1599-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t1599-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -1343,8 +1343,8 @@
     pinyin: wǒ jiā pángbiān yǒu yī jiā diàn
     en: There's a shop **next to** my place.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0305-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0305-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1359,8 +1359,8 @@
     pinyin: shēngrì kuàilè
     en: '**Happy** birthday!'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0279-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0279-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1375,8 +1375,8 @@
     pinyin: nǐ zhù zài nǎlǐ
     en: 'Where do you **live**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0393-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0393-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1391,8 +1391,8 @@
     pinyin: zhè jiā diàn bùcuò
     en: This place is **pretty good**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0197-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0197-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1407,8 +1407,8 @@
     pinyin: Táiwān yǒu hěn duō shān
     en: Taiwan has a lot of **mountains**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0316-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0316-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1423,8 +1423,8 @@
     pinyin: wǒ xiān zǒu luo bàibài
     en: 'I''m heading out **now**, bye!'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s013-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: s013-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -1441,8 +1441,8 @@
     pinyin: wǒ yào qù mǎi yīfú
     en: I'm going to buy **clothes**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0361-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0361-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1457,8 +1457,8 @@
     pinyin: wǒ de jiārén dōu zài Táiwān
     en: My **family** is all in Taiwan.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0261-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0261-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1474,8 +1474,8 @@
     pinyin: wā hǎo piàoliàng ō
     en: '**Wow**, it''s so pretty!'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0973-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0973-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -1493,8 +1493,8 @@
     gloss: [一下]
   note: '一下 = for a moment, used here to soften the proposal.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0263-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0263-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1509,8 +1509,8 @@
     pinyin: wǒ mǎshàng lái
     en: I'll be **right** there!
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0289-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0289-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1525,8 +1525,8 @@
     pinyin: zhèlǐ de kōngqì hěn hǎo
     en: The **air** is really fresh here.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0277-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0277-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1541,8 +1541,8 @@
     pinyin: tā chūqù le
     en: He's **gone out**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0204-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0204-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1557,8 +1557,8 @@
     pinyin: zǒulù shí fēnzhōng
     en: It's a ten-**minute** walk.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0233-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0233-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1573,8 +1573,8 @@
     pinyin: tāmen mǎi le xīn fángzi
     en: They bought a new **house**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0229-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0229-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1589,8 +1589,8 @@
     pinyin: wǒ de jiǎo hǎo tòng
     en: My foot **hurts**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0336-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0336-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1605,8 +1605,8 @@
     pinyin: wǒ jīntiān tóu hěn tòng
     en: My **head** really hurts today.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0337-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0337-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1621,8 +1621,8 @@
     pinyin: wǒmen jǐ diǎn jiàn
     en: 'What time should we **meet**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0257-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0257-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1637,8 +1637,8 @@
     pinyin: jīntiān tiānqì zhēn hǎo
     en: The weather is **really** nice today.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0385-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0385-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1653,8 +1653,8 @@
     pinyin: jīntiān yào chuān shénme
     en: 'What should I **wear** today?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0205-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0205-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1669,8 +1669,8 @@
     pinyin: wǒ de yǎnjīng hǎo lèi
     en: My **eyes** are so tired.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0357-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0357-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1685,8 +1685,8 @@
     pinyin: wǒmen zài qiánmiàn děng nǐ
     en: We'll wait for you up **ahead**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0308-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0308-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1702,8 +1702,8 @@
     pinyin: hǎole wǒmen zǒu ba
     en: '**OK**, let''s go.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t1483-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t1483-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -1719,8 +1719,8 @@
     pinyin: zhèlǐ hǎo měi
     en: It's so **beautiful** here!
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0290-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0290-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1736,8 +1736,8 @@
     en: 'Did you take your **medicine**?'
   note: 'In Chinese you "eat" medicine: 吃藥.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0358-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0358-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1753,8 +1753,8 @@
     en: 'Sorry, I don''t **understand**.'
   note: '聽不懂: hear but not understand.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0220-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0220-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1769,8 +1769,8 @@
     pinyin: nǐ xǐhuān chī shénme shuǐguǒ
     en: 'What **fruit** do you like?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0326-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0326-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1785,8 +1785,8 @@
     pinyin: nǐ míngtiān fāngbiàn ma
     en: 'Does tomorrow **work** for you?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0227-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0227-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1801,8 +1801,8 @@
     pinyin: zhè zhāng yǐzi tài dī le
     en: This chair is too **low**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0214-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0214-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1817,8 +1817,8 @@
     pinyin: duìle nǐ míngtiān yǒu shíjiān ma
     en: '**Oh, by the way**, are you free tomorrow?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s018-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s018-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -1834,8 +1834,8 @@
     pinyin: zhè yī zhàn yào xià chē ma
     en: 'Are we getting off at this **stop**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0383-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0383-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1851,8 +1851,8 @@
     pinyin: bùxíng zhè gè tài guì le
     en: '**No**, this is too expensive.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t1313-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t1313-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -1869,8 +1869,8 @@
     en: This bed is so **comfortable**.
   note: 不舒服 = to feel unwell.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0325-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0325-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1885,8 +1885,8 @@
     pinyin: nǐ jīntiān máng bù máng
     en: 'Are you **busy** today?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0288-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0288-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1920,8 +1920,8 @@
     pinyin: wǒ de diànnǎo hǎo màn
     en: My **computer** is so slow.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0216-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0216-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1936,8 +1936,8 @@
     pinyin: míngtiān tiānqì zěnmeyàng
     en: 'What''s the **weather** like tomorrow?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0332-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0332-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1952,8 +1952,8 @@
     pinyin: zhè fùjìn yǒu cāntīng ma
     en: 'Are there any restaurants **near here**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0234-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0234-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1968,8 +1968,8 @@
     pinyin: wǒ jīntiān hǎo lèi ō
     en: I'm so **tired** today.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0281-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0281-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1986,8 +1986,8 @@
     gloss: [讀書]
   note: 讀書 = study or go to school.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0221-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0221-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2002,8 +2002,8 @@
     pinyin: míngtiān bùyòng shàngkè
     en: There's no **class** tomorrow.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0317-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0317-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2019,8 +2019,8 @@
     pinyin: nǐ kěyǐ niàn gěi wǒ tīng ma
     en: 'Can you **read** it to me?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0299-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0299-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2035,8 +2035,8 @@
     pinyin: wǒ xǐhuān chī yú
     en: I like **fish**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0376-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0376-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2051,8 +2051,8 @@
     pinyin: nǐ yīnggāi duō xiūxí
     en: You should **rest** more.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0356-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0356-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2067,8 +2067,8 @@
     pinyin: wǒ shēngbìng le
     en: I'm **sick**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0318-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0318-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2083,8 +2083,8 @@
     pinyin: nǐ bié hē tài duō
     en: '**Don''t** drink too much.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0193-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0193-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2099,8 +2099,8 @@
     pinyin: nǐ xiě gōngkè le ma
     en: 'Did you do your **homework**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0240-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0240-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2115,8 +2115,8 @@
     pinyin: tā de bìng hǎo le ma
     en: 'Is he over his **illness** yet?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0194-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0194-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2131,8 +2131,8 @@
     pinyin: jīntiān fēng hǎo dà
     en: It's really **windy** today.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0232-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0232-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2147,8 +2147,8 @@
     pinyin: wǒ wǎnshàng kàn diànshì
     en: I watch **TV** in the evening.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0217-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0217-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2163,8 +2163,8 @@
     pinyin: nǐ kěyǐ dǎkāi diànshì ma
     en: 'Can you **turn on** the TV?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0209-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0209-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2181,8 +2181,8 @@
     en: I live in **Taipei**.
   note: Officially written 臺北.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s019-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: s019-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -2198,8 +2198,8 @@
     pinyin: nǐ yào děng duōjiǔ
     en: '**How long** do you have to wait?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0223-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0223-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2214,8 +2214,8 @@
     pinyin: wǒmen qù gōngyuán zǒuzǒu
     en: Let's go for a walk in the **park**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0241-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0241-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2230,8 +2230,8 @@
     pinyin: zhèlǐ méiyǒu zhǐ le
     en: There's no **paper** left here.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0387-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0387-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2246,8 +2246,8 @@
     pinyin: kěyǐ shuō màn yīdiǎn ma
     en: 'Could you speak a little **slower**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0287-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0287-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2262,8 +2262,8 @@
     pinyin: zuótiān hǎo hǎowán
     en: Yesterday was so **fun**!
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s020-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s020-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -2279,8 +2279,8 @@
     pinyin: wǒ yào yī bēi kāfēi
     en: I'd like a **cup** of coffee.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0188-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0188-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2295,8 +2295,8 @@
     pinyin: wǒ yào yī wǎn fàn
     en: I'd like a bowl of **rice**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0226-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0226-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2311,8 +2311,8 @@
     pinyin: nǐ kěyǐ jìnlái
     en: You can **come in**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0264-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0264-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2327,8 +2327,8 @@
     pinyin: zhè gè wǎn hǎo dà
     en: This **bowl** is huge.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0343-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0343-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2343,8 +2343,8 @@
     pinyin: zhè gè tài tián le
     en: This is too **sweet**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0331-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0331-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2359,8 +2359,8 @@
     pinyin: hòumén zài nǎlǐ
     en: 'Where''s the back **door**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0292-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0292-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2375,8 +2375,8 @@
     pinyin: wǒ xiǎng mǎi bái de
     en: I want the **white** one.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0185-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0185-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2391,8 +2391,8 @@
     pinyin: wǒmen zǒulù qù ba
     en: Let's **walk** there.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0397-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0397-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2407,8 +2407,8 @@
     pinyin: wǒ xǐhuān hóng de
     en: I like the **red** one.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0249-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0249-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2423,8 +2423,8 @@
     pinyin: xiàyǔ le kuài jìnlái
     en: 'It''s **raining**. Come inside, quick!'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0352-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0352-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2439,8 +2439,8 @@
     pinyin: wǒmen qù nǎ jiā cāntīng
     en: 'Which **restaurant** are we going to?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0199-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0199-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2455,8 +2455,8 @@
     pinyin: wǒmen qù kàn diànyǐng ba
     en: Let's go see a **movie**!
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0218-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0218-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2472,8 +2472,8 @@
     pinyin: nǐ yǒu bǐ ma
     en: 'Do you have a **pen**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0190-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0190-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2488,8 +2488,8 @@
     pinyin: tā de míngzi hěn duǎn
     en: His name is **short**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0222-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0222-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2504,8 +2504,8 @@
     pinyin: wǒ jīntiān méiyǒu kè
     en: I don't have **class** today.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0275-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0275-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2520,8 +2520,8 @@
     pinyin: wǒ zǎoshàng chī miànbāo
     en: I eat **bread** in the morning.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0295-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0295-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2536,8 +2536,8 @@
     pinyin: yǔ hǎo dà ō
     en: It's **raining** so hard!
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0377-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0377-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2552,8 +2552,8 @@
     pinyin: wǒmen de jiàoshì zài sān lóu
     en: Our **classroom** is on the third floor.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0260-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0260-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2568,8 +2568,8 @@
     pinyin: tā hěn huì chàng
     en: He **sings** really well.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0201-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0201-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2584,8 +2584,8 @@
     pinyin: wàitou hǎo hēi
     en: It's so **dark** outside.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0248-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0248-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2600,8 +2600,8 @@
     pinyin: nǐ huì shuō yīngwén ma
     en: 'Do you speak **English**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s021-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: s021-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -2617,8 +2617,8 @@
     pinyin: nǐ chī ròu ma
     en: 'Do you eat **meat**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0315-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0315-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2633,8 +2633,8 @@
     pinyin: wǒ de shǒujī hěn jiù le
     en: My phone is pretty **old**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0265-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0265-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2650,8 +2650,8 @@
     pinyin: nǐ chī zǎocān le ma
     en: 'Have you had **breakfast**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0381-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0381-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2666,8 +2666,8 @@
     pinyin: tài wǎn le wǒmen zǒu ba
     en: 'It''s **late**, let''s go.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0342-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0342-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2685,8 +2685,8 @@
     gloss: [張開]
   note: 嘴巴甜 (lit. "sweet mouth") = always says nice things. 張開 = open wide.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0399-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0399-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2701,8 +2701,8 @@
     pinyin: wǒ gǎnmào le
     en: I've **caught a cold**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0235-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0235-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2718,8 +2718,8 @@
     pinyin: zhè gè tài guì le
     en: This is too **expensive**!
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0243-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0243-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2735,8 +2735,8 @@
     en: This **soup** is so good.
   note: 'Soup is 喝 "drunk", not 吃.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0330-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0330-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2752,8 +2752,8 @@
     en: 'Look, there are so many **cows** over there!'
   note: Some Taiwanese don't eat beef.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0300-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0300-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2768,8 +2768,8 @@
     pinyin: zhèlǐ de dōngxi hěn piányí
     en: Things here are **cheap**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0306-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0306-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2784,8 +2784,8 @@
     pinyin: tā bù tài shuōhuà
     en: He doesn't **talk** much.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0327-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0327-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2800,8 +2800,8 @@
     pinyin: wǒ kànjiàn tā le
     en: I **saw** him.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0273-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0273-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2816,8 +2816,8 @@
     pinyin: míngtiān yǒu kǎoshì
     en: There's an **exam** tomorrow.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0274-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0274-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2832,8 +2832,8 @@
     pinyin: wǒ de fángjiān hěn xiǎo
     en: My **room** is small.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0228-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0228-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2848,8 +2848,8 @@
     pinyin: nǐ xǐhuān tīng shénme gē
     en: 'What **songs** do you like to listen to?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0237-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0237-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2865,8 +2865,8 @@
     en: This top **looks nice**.
   note: 'Like 好吃, 好喝 and 好玩.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s022-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s022-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -2882,8 +2882,8 @@
     pinyin: tā tiào de hǎo gāo
     en: He **jumps** so high.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0333-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0333-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2900,8 +2900,8 @@
     gloss: [顆]
   note: 顆 = measure word for small round things such as eggs.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0210-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0210-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2917,8 +2917,8 @@
     en: I'll have it **iced**.
   note: 'At drink stands: 冰的 iced, 熱的 hot.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0195-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0195-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2933,8 +2933,8 @@
     pinyin: wǒmen qù dǎ qiú ba
     en: Let's go **play ball**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0313-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0313-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2949,8 +2949,8 @@
     pinyin: wǒmen zuò fēijī qù
     en: We're going by **plane**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0231-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0231-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2965,8 +2965,8 @@
     pinyin: wǒ bù hē jiǔ
     en: I don't drink **alcohol**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0266-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0266-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2981,8 +2981,8 @@
     pinyin: zhè jiā diàn jǐ diǎn kāi
     en: 'What time does this **shop** open?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0215-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0215-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2997,8 +2997,8 @@
     pinyin: wǒmen zuò huǒchē qù Táiběi ba
     en: Let's take the **train** to Taipei.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0255-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0255-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3013,8 +3013,8 @@
     pinyin: zhè gè fángjiān yǒu liǎng zhāng chuáng
     en: This room has two **beds**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0206-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0206-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3032,8 +3032,8 @@
     gloss: [幫]
   note: 幫 = help.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t2744-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t2744-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -3050,8 +3050,8 @@
     pinyin: wǒ yào mǎi xīn xiézi
     en: I need new **shoes**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0353-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0353-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3066,8 +3066,8 @@
     pinyin: wǒ hǎo è ō
     en: I'm so **hungry**!
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0224-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0224-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3084,8 +3084,8 @@
     gloss: [養]
   note: 養 = raise or keep (animals).
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0256-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0256-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3102,8 +3102,8 @@
     gloss: [隻]
   note: 隻 = measure word for animals.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0394-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0394-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3118,8 +3118,8 @@
     pinyin: nǐ huì kāichē ma
     en: 'Can you **drive**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0270-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0270-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3134,8 +3134,8 @@
     pinyin: nǐ de lǎoshī shì nán de háishì nǚ de
     en: 'Is your teacher a man or a **woman**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0302-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0302-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3150,8 +3150,8 @@
     pinyin: zhè gè chāo hǎochī
     en: This is **super** good!
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s015-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: s015-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -3167,8 +3167,8 @@
     pinyin: niúnǎi zài zhuōzi shàng
     en: The **milk** is on the table.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0301-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0301-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3184,8 +3184,8 @@
     en: Let's go do **karaoke**!
   note: 'In Taiwan, 去唱歌 usually means going to KTV.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0202-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0202-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3200,8 +3200,8 @@
     pinyin: wǒ xiǎng chī miàn
     en: I want **noodles**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0294-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0294-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3216,8 +3216,8 @@
     pinyin: nǐ jǐ diǎn qǐchuáng
     en: 'What time do you **get up**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0311-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0311-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3232,8 +3232,8 @@
     pinyin: wǒ mǎi le yī shuāng xié
     en: I bought a **pair** of shoes.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0324-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0324-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3248,8 +3248,8 @@
     pinyin: wǒ de ěrduǒ yǒudiǎn tòng
     en: My **ear** hurts a little.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0225-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0225-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3265,8 +3265,8 @@
     pinyin: wǎncān chī shénme
     en: 'What''s for **dinner**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0344-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0344-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3282,8 +3282,8 @@
     pinyin: zhèlǐ yǒu yǐzi ma
     en: 'Are there any **chairs** here?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0370-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0370-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3299,8 +3299,8 @@
     pinyin: wǒmen jiā de zhuōzi hěn dà
     en: Our **table** at home is big.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0395-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0395-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3315,8 +3315,8 @@
     pinyin: wǒmen jǐ diǎn xiàkè
     en: 'What time does **class end**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0348-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0348-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3332,8 +3332,8 @@
     pinyin: nǐ wǔcān xiǎng chī shénme
     en: 'What do you want for **lunch**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0346-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0346-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3348,8 +3348,8 @@
     pinyin: wǒ yī gè xīngqí gōngzuò wǔ tiān
     en: I work five days a **week**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0355-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0355-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3364,8 +3364,8 @@
     pinyin: cāntīng zài yòubiān
     en: The restaurant is on the **right**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0373-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0373-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3380,8 +3380,8 @@
     pinyin: wǒ juéde wǒ pàng le
     en: I think I've **gained weight**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0304-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0304-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3396,8 +3396,8 @@
     pinyin: nǐ xǐhuān tiàowǔ ma
     en: 'Do you like to **dance**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0334-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0334-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3412,8 +3412,8 @@
     pinyin: wǒ chī bǎo le
     en: I'm **full**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0186-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0186-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3430,8 +3430,8 @@
     en: Your **nose** is so red!
   note: A high nose bridge is a compliment in Taiwan.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0196-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0196-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3447,8 +3447,8 @@
     pinyin: yīgòng duōshǎo qián
     en: 'How much is it **altogether**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0362-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0362-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3463,8 +3463,8 @@
     pinyin: gōngchē lái le
     en: The **bus** is here!
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0239-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0239-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3480,8 +3480,8 @@
     pinyin: nǐ huì yòng kuàizi ma
     en: 'Can you use **chopsticks**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0280-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0280-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3496,8 +3496,8 @@
     pinyin: nà gè nán de shì shéi
     en: 'Who''s that **guy**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0297-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0297-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3512,8 +3512,8 @@
     pinyin: nǐ shēngrì jǐ yuè jǐ hào
     en: 'When''s your **birthday**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0319-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0319-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3528,8 +3528,8 @@
     pinyin: wǒ de bēizi ne
     en: 'Where''s my **cup**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0189-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0189-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3544,8 +3544,8 @@
     pinyin: wǒ zhù zài wǔ lóu
     en: I live on the fifth **floor**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0286-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0286-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3560,8 +3560,8 @@
     pinyin: wǒmen míngnián zài lái ba
     en: Let's come again **next year**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0296-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0296-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3576,8 +3576,8 @@
     pinyin: wǒ yǐqián zài wàiguó gōngzuò
     en: I used to work **abroad**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0338-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0338-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3592,8 +3592,8 @@
     pinyin: wǒ xiàwǔ yào qù kànbìng
     en: I'm going to **see a doctor** this afternoon.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0271-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0271-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3608,8 +3608,8 @@
     pinyin: nǐ hǎo shòu ō
     en: You're so **thin**!
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0322-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0322-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3624,8 +3624,8 @@
     pinyin: wǒ yòng yòushǒu xiě zì
     en: I write with my **right** hand.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0371-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0371-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3640,8 +3640,8 @@
     pinyin: wǒ mǎi le liǎng zhī bǐ
     en: I bought **two pens**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0389-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0389-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3656,8 +3656,8 @@
     pinyin: wǒ zài ménkǒu le
     en: I'm at the **door**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0293-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0293-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3672,8 +3672,8 @@
     pinyin: nà liàng chē shì shéi de
     en: 'Whose **car** is that?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0283-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0283-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3689,8 +3689,8 @@
     en: I waited for an **hour**.
   note: Same as 小時.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0391-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0391-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3705,8 +3705,8 @@
     pinyin: tā yòng zuǒshǒu chīfàn
     en: She eats with her **left** hand.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0400-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0400-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3721,8 +3721,8 @@
     pinyin: wǒ zǎoshàng chī le liǎng gè bāozi
     en: I had two **steamed buns** this morning.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0187-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0187-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3738,8 +3738,8 @@
     en: Let's go to the park on **Sunday**.
   note: Same as 星期天.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0284-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0284-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3754,8 +3754,8 @@
     pinyin: zhè gè yào yīwàn kuài
     en: This costs **ten thousand** dollars.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0341-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0341-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3772,8 +3772,8 @@
     gloss: [貴姓]
   note: '貴姓 = your surname, asked politely.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0354-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0354-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3789,8 +3789,8 @@
     en: Let's take a **taxi** there.
   note: Mainland China says 出租車.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0262-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0262-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3805,8 +3805,8 @@
     pinyin: wǒmen hòutiān jiàn
     en: See you **the day after tomorrow**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0251-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0251-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3822,8 +3822,8 @@
     pinyin: nǐ zhōumò yào zuò shénme
     en: 'What are you doing this **weekend**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0392-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0392-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3839,8 +3839,8 @@
     en: '**Hey**, look at this!'
   note: Casual.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s024-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s024-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -3856,8 +3856,8 @@
     pinyin: wǒ bǐ wǒ gēge ǎi
     en: I'm **shorter** than my older brother.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0184-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0184-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3872,8 +3872,8 @@
     pinyin: wǒ zuì xǐhuān Táiwān xiǎochī
     en: I love Taiwanese **street food** the most.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0351-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0351-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3888,8 +3888,8 @@
     pinyin: zhè gè jùzi tài cháng le
     en: This **sentence** is too long.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0268-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0268-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3904,8 +3904,8 @@
     pinyin: wàitou hǎo lěng duō chuān yīdiǎn
     en: It's cold **outside**. Put on another layer.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0339-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0339-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3920,8 +3920,8 @@
     pinyin: nǐ tīngjiàn le ma
     en: 'Did you **hear** that?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0335-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0335-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3936,8 +3936,8 @@
     pinyin: wǒ qiánnián qù le Táiběi
     en: I went to Taipei **the year before last**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0309-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0309-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3952,8 +3952,8 @@
     pinyin: wǒ qiántiān shēngbìng le
     en: I was sick **the day before yesterday**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0310-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0310-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3969,8 +3969,8 @@
     en: '**Huh**? What did you say?'
   note: Casual.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s014-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s014-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -3986,8 +3986,8 @@
     pinyin: wǒ hòunián yào qù Táiwān
     en: I'm going to Taiwan **the year after next**.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0250-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0250-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
