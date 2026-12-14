@@ -1,6 +1,6 @@
 # Data
 
-One file per level (ADR 0007). File order is study order (spoken frequency).
+One file per level (ADR 0007). File order is study order: spoken frequency, nudged up to 20 places so sentences use words already learned.
 
 ```yaml
 - id: t0004                    # permanent (ADR 0006). t = TBCL 2026 序號, s = supplement

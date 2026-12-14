@@ -33,56 +33,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0329
-  kind: tbcl
-  tbcl: {number: 329, level: 1*}
-  forms:
-  - {zh: 它, pinyin: tā}
-  meaning: it
-  sentence:
-    zh: 它壞了，不能用了。
-    pinyin: tā huài le bù néng yòng le
-    en: '**It** broke. We can''t use it anymore.'
-    gloss: [壞]
-  note: '壞 = broken, to break.'
-  audio:
-    word: {file: t0329-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0329-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0328
-  kind: tbcl
-  tbcl: {number: 328, level: 1*}
-  forms:
-  - {zh: 所以, pinyin: suǒyǐ}
-  meaning: 'so, therefore'
-  sentence:
-    zh: 我很累，所以不想去。
-    pinyin: wǒ hěn lèi suǒyǐ bù xiǎng qù
-    en: 'I''m tired, **so** I don''t want to go.'
-  audio:
-    word: {file: t0328-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0328-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0365
-  kind: tbcl
-  tbcl: {number: 365, level: 1*}
-  forms:
-  - {zh: 因為, pinyin: yīnwèi}
-  meaning: because
-  sentence:
-    zh: 因為下雨，我們不去了。
-    pinyin: yīnwèi xiàyǔ wǒmen bù qù le
-    en: '**Because** it''s raining, we''re not going.'
-  audio:
-    word: {file: t0365-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0365-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
 - id: t0238
   kind: tbcl
   tbcl: {number: 238, level: 1*}
@@ -96,22 +46,6 @@
   audio:
     word: {file: t0238-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
     sentence: {file: t0238-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0314
-  kind: tbcl
-  tbcl: {number: 314, level: 1*}
-  forms:
-  - {zh: 然後, pinyin: ránhòu}
-  meaning: 'then, after that'
-  sentence:
-    zh: 先吃飯，然後去看電影。
-    pinyin: xiān chīfàn ránhòu qù kàn diànyǐng
-    en: 'Let''s eat first, **then** see a movie.'
-  audio:
-    word: {file: t0314-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0314-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -148,22 +82,6 @@
     word: {file: t1159-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t1159-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0267
-  kind: tbcl
-  tbcl: {number: 267, level: 1*}
-  forms:
-  - {zh: 覺得, pinyin: juéde}
-  meaning: 'to feel, to think (an opinion)'
-  sentence:
-    zh: 你覺得怎麼樣？
-    pinyin: nǐ juéde zěnmeyàng
-    en: 'What do you **think**?'
-  audio:
-    word: {file: t0267-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0267-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -216,38 +134,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0368
-  kind: tbcl
-  tbcl: {number: 368, level: 1*}
-  forms:
-  - {zh: 一些, pinyin: yīxiē, spoken: yìxiē}
-  meaning: 'some, a few'
-  sentence:
-    zh: 我想買一些水果。
-    pinyin: wǒ xiǎng mǎi yīxiē shuǐguǒ
-    en: I want to buy **some** fruit.
-  audio:
-    word: {file: t0368-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0368-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0379
-  kind: tbcl
-  tbcl: {number: 379, level: 1*}
-  forms:
-  - {zh: 再, pinyin: zài}
-  meaning: again (later); (and) then
-  sentence:
-    zh: 你想一想，再告訴我。
-    pinyin: nǐ xiǎng yī xiǎng zài gàosù wǒ
-    en: 'Think it over, **then** let me know.'
-  audio:
-    word: {file: t0379-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0379-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
 - id: t0398
   kind: tbcl
   tbcl: {number: 398, level: 1*}
@@ -277,39 +163,6 @@
   audio:
     word: {file: t0230-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
     sentence: {file: t0230-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0386
-  kind: tbcl
-  tbcl: {number: 386, level: 1*}
-  forms:
-  - {zh: 真的, pinyin: zhēnde}
-  meaning: 'really, truly; real'
-  sentence:
-    zh: 我真的很累。
-    pinyin: wǒ zhēnde hěn lèi
-    en: I'm **really** tired.
-  audio:
-    word: {file: t0386-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0386-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0207
-  kind: tbcl
-  tbcl: {number: 207, level: 1*}
-  sense: '1'
-  forms:
-  - {zh: 從, pinyin: cóng}
-  meaning: from
-  sentence:
-    zh: 我從台北來的。
-    pinyin: wǒ cóng Táiběi lái de
-    en: I'm **from** Taipei.
-  audio:
-    word: {file: t0207-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0207-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -412,22 +265,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0219
-  kind: tbcl
-  tbcl: {number: 219, level: 1*}
-  forms:
-  - {zh: 地方, pinyin: dìfāng}
-  meaning: place
-  sentence:
-    zh: 這個地方好漂亮。
-    pinyin: zhè gè dìfāng hǎo piàoliàng
-    en: This **place** is so pretty.
-  audio:
-    word: {file: t0219-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0219-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
 - id: t0369
   kind: tbcl
   tbcl: {number: 369, level: 1*}
@@ -441,39 +278,6 @@
   audio:
     word: {file: t0369-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0369-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0244
-  kind: tbcl
-  tbcl: {number: 244, level: 1*}
-  forms:
-  - {zh: 過, pinyin: guò}
-  meaning: '(after a verb) have ever done; to pass, to cross'
-  sentence:
-    zh: 你去過台北嗎？
-    pinyin: nǐ qù guò Táiběi ma
-    en: 'Have you **ever** been to Taipei?'
-  audio:
-    word: {file: t0244-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0244-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0282
-  kind: tbcl
-  tbcl: {number: 282, level: 1*}
-  forms:
-  - {zh: 裡, pinyin: lǐ}
-  spellings: [裏]
-  meaning: 'in, inside'
-  sentence:
-    zh: 他在房間裡。
-    pinyin: tā zài fángjiān lǐ
-    en: He's **in** his room.
-  audio:
-    word: {file: t0282-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0282-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -493,41 +297,22 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0575
-  kind: early
-  tbcl: {number: 575, level: '2'}
-  spoken_rank: 107
+- id: s008
+  kind: supplement
+  spoken_rank: 118
   forms:
-  - {zh: 一下, pinyin: yīxià, spoken: yíxià}
-  - {zh: 一下子, pinyin: yīxiàzi, spoken: yíxiàzi}
-  meaning: 'a moment; (after a verb) briefly, just'
+  - {zh: 不會, pinyin: bùhuì, spoken: búhuì}
+  meaning: '(reply to thanks or sorry) no problem, not at all; won''t, can''t'
   sentence:
-    zh: 等一下，我馬上來。
-    pinyin: děng yīxià wǒ mǎshàng lái
-    en: Wait **a sec**. I'll be right there.
-  note: 等一下 also means "later".
+    zh: 謝謝你！不會。
+    pinyin: xièxie nǐ bùhuì
+    en: Thank you! — **No problem.**
+    dialogue: true
+  note: 'Taiwan''s everyday reply to 謝謝 and 對不起, more common than 不客氣.'
   audio:
-    word: {file: t0575-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0575-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    word: {file: s008-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s008-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0390
-  kind: tbcl
-  tbcl: {number: 390, level: 1*}
-  sense: '1'
-  forms:
-  - {zh: 中, pinyin: zhōng}
-  meaning: middle; medium (size); in
-  sentence:
-    zh: 我要中杯。
-    pinyin: wǒ yào zhōngbēi
-    en: I'll have a **medium**.
-  note: 'At drink stands: 大杯 large, 中杯 medium.'
-  audio:
-    word: {file: t0390-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0390-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -546,25 +331,6 @@
   audio:
     word: {file: t0489-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0489-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  review: full
-  status: drafted
-  changed: 2026-12-14
-
-- id: s008
-  kind: supplement
-  spoken_rank: 118
-  forms:
-  - {zh: 不會, pinyin: bùhuì, spoken: búhuì}
-  meaning: '(reply to thanks or sorry) no problem, not at all; won''t, can''t'
-  sentence:
-    zh: 謝謝你！不會。
-    pinyin: xièxie nǐ bùhuì
-    en: Thank you! — **No problem.**
-    dialogue: true
-  note: 'Taiwan''s everyday reply to 謝謝 and 對不起, more common than 不客氣.'
-  audio:
-    word: {file: s008-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: s008-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -618,6 +384,24 @@
   status: drafted
   changed: 2026-12-14
 
+- id: t0329
+  kind: tbcl
+  tbcl: {number: 329, level: 1*}
+  forms:
+  - {zh: 它, pinyin: tā}
+  meaning: it
+  sentence:
+    zh: 它壞了，不能用了。
+    pinyin: tā huài le bù néng yòng le
+    en: '**It** broke. We can''t use it anymore.'
+    gloss: [壞]
+  note: '壞 = broken, to break.'
+  audio:
+    word: {file: t0329-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0329-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
 - id: t0359
   kind: tbcl
   tbcl: {number: 359, level: 1*}
@@ -651,22 +435,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0360
-  kind: tbcl
-  tbcl: {number: 360, level: 1*}
-  forms:
-  - {zh: 一定, pinyin: yīdìng, spoken: yídìng}
-  meaning: 'definitely, surely; must (be)'
-  sentence:
-    zh: 你一定很累吧。
-    pinyin: nǐ yīdìng hěn lèi ba
-    en: You **must** be really tired.
-  audio:
-    word: {file: t0360-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0360-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
 - id: s023
   kind: supplement
   spoken_rank: 137
@@ -685,54 +453,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0363
-  kind: tbcl
-  tbcl: {number: 363, level: 1*}
-  forms:
-  - {zh: 以後, pinyin: yǐhòu}
-  meaning: 'after; in the future, later'
-  sentence:
-    zh: 以後我想住在台北。
-    pinyin: yǐhòu wǒ xiǎng zhù zài Táiběi
-    en: I'd like to live in Taipei **someday**.
-  audio:
-    word: {file: t0363-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0363-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0388
-  kind: tbcl
-  tbcl: {number: 388, level: 1*}
-  forms:
-  - {zh: 只, pinyin: zhǐ}
-  meaning: 'only, just'
-  sentence:
-    zh: 我只喝一杯。
-    pinyin: wǒ zhǐ hē yī bēi
-    en: I'll **only** have one glass.
-  audio:
-    word: {file: t0388-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0388-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0347
-  kind: tbcl
-  tbcl: {number: 347, level: 1*}
-  forms:
-  - {zh: 下, pinyin: xià}
-  meaning: 'under, below; next; to get off'
-  sentence:
-    zh: 我下個星期去台北。
-    pinyin: wǒ xià gè xīngqí qù Táiběi
-    en: I'm going to Taipei **next** week.
-  audio:
-    word: {file: t0347-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0347-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
 - id: s010
   kind: supplement
   spoken_rank: 166
@@ -748,22 +468,6 @@
     word: {file: s010-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
     sentence: {file: s010-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0366
-  kind: tbcl
-  tbcl: {number: 366, level: 1*}
-  forms:
-  - {zh: 以前, pinyin: yǐqián}
-  meaning: 'before, in the past'
-  sentence:
-    zh: 我以前住在台北。
-    pinyin: wǒ yǐqián zhù zài Táiběi
-    en: I **used to** live in Taipei.
-  audio:
-    word: {file: t0366-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0366-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -813,6 +517,22 @@
   audio:
     word: {file: t0382-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
     sentence: {file: t0382-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0267
+  kind: tbcl
+  tbcl: {number: 267, level: 1*}
+  forms:
+  - {zh: 覺得, pinyin: juéde}
+  meaning: 'to feel, to think (an opinion)'
+  sentence:
+    zh: 你覺得怎麼樣？
+    pinyin: nǐ juéde zěnmeyàng
+    en: 'What do you **think**?'
+  audio:
+    word: {file: t0267-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0267-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -884,23 +604,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0200
-  kind: tbcl
-  tbcl: {number: 200, level: 1*}
-  sense: '1'
-  forms:
-  - {zh: 長, pinyin: cháng}
-  meaning: long
-  sentence:
-    zh: 這件衣服太長了。
-    pinyin: zhè jiàn yīfú tài cháng le
-    en: This top is too **long**.
-  audio:
-    word: {file: t0200-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0200-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
 - id: s012
   kind: supplement
   spoken_rank: 246
@@ -967,6 +670,22 @@
   status: drafted
   changed: 2026-12-14
 
+- id: t0379
+  kind: tbcl
+  tbcl: {number: 379, level: 1*}
+  forms:
+  - {zh: 再, pinyin: zài}
+  meaning: again (later); (and) then
+  sentence:
+    zh: 你想一想，再告訴我。
+    pinyin: nǐ xiǎng yī xiǎng zài gàosù wǒ
+    en: 'Think it over, **then** let me know.'
+  audio:
+    word: {file: t0379-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0379-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
 - id: s011
   kind: supplement
   spoken_rank: 262
@@ -982,38 +701,6 @@
     word: {file: s011-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: s011-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0312
-  kind: tbcl
-  tbcl: {number: 312, level: 1*}
-  forms:
-  - {zh: 起來, pinyin: qǐlái}
-  meaning: 'to get up, to stand up'
-  sentence:
-    zh: 你快起來，要上課了！
-    pinyin: nǐ kuài qǐlái yào shàngkè le
-    en: '**Get up**, class is starting!'
-  audio:
-    word: {file: t0312-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0312-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0245
-  kind: tbcl
-  tbcl: {number: 245, level: 1*}
-  forms:
-  - {zh: 國家, pinyin: guójiā}
-  meaning: 'country, nation'
-  sentence:
-    zh: 你去過幾個國家？
-    pinyin: nǐ qù guò jǐ gè guójiā
-    en: 'How many **countries** have you been to?'
-  audio:
-    word: {file: t0245-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0245-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1082,19 +769,19 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0340
+- id: t0328
   kind: tbcl
-  tbcl: {number: 340, level: 1*}
+  tbcl: {number: 328, level: 1*}
   forms:
-  - {zh: 玩, pinyin: wán}
-  meaning: 'to play, to have fun, to go out'
+  - {zh: 所以, pinyin: suǒyǐ}
+  meaning: 'so, therefore'
   sentence:
-    zh: 週末去哪裡玩？
-    pinyin: zhōumò qù nǎlǐ wán
-    en: 'Where should we go **for fun** this weekend?'
+    zh: 我很累，所以不想去。
+    pinyin: wǒ hěn lèi suǒyǐ bù xiǎng qù
+    en: 'I''m tired, **so** I don''t want to go.'
   audio:
-    word: {file: t0340-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0340-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    word: {file: t0328-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0328-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1148,20 +835,19 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0253
+- id: t0365
   kind: tbcl
-  tbcl: {number: 253, level: 1*}
-  sense: '1'
+  tbcl: {number: 365, level: 1*}
   forms:
-  - {zh: 花, pinyin: huā}
-  meaning: flower
+  - {zh: 因為, pinyin: yīnwèi}
+  meaning: because
   sentence:
-    zh: 這裡的花好漂亮。
-    pinyin: zhèlǐ de huā hǎo piàoliàng
-    en: The **flowers** here are so pretty.
+    zh: 因為下雨，我們不去了。
+    pinyin: yīnwèi xiàyǔ wǒmen bù qù le
+    en: '**Because** it''s raining, we''re not going.'
   audio:
-    word: {file: t0253-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0253-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    word: {file: t0365-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0365-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1182,36 +868,35 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0384
+- id: t0314
   kind: tbcl
-  tbcl: {number: 384, level: 1*}
-  sense: '1'
+  tbcl: {number: 314, level: 1*}
   forms:
-  - {zh: 張, pinyin: zhāng}
-  meaning: 'measure word for flat things (paper, tickets, tables)'
+  - {zh: 然後, pinyin: ránhòu}
+  meaning: 'then, after that'
   sentence:
-    zh: 給我一張紙。
-    pinyin: gěi wǒ yī zhāng zhǐ
-    en: Give me a **sheet** of paper.
+    zh: 先吃飯，然後去看電影。
+    pinyin: xiān chīfàn ránhòu qù kàn diànyǐng
+    en: 'Let''s eat first, **then** see a movie.'
   audio:
-    word: {file: t0384-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0384-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    word: {file: t0314-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0314-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
-- id: t0269
+- id: t0368
   kind: tbcl
-  tbcl: {number: 269, level: 1*}
+  tbcl: {number: 368, level: 1*}
   forms:
-  - {zh: 開, pinyin: kāi}
-  meaning: to open; to turn on; to drive
+  - {zh: 一些, pinyin: yīxiē, spoken: yìxiē}
+  meaning: 'some, a few'
   sentence:
-    zh: 你可以開門嗎？
-    pinyin: nǐ kěyǐ kāi mén ma
-    en: 'Can you **open** the door?'
+    zh: 我想買一些水果。
+    pinyin: wǒ xiǎng mǎi yīxiē shuǐguǒ
+    en: I want to buy **some** fruit.
   audio:
-    word: {file: t0269-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0269-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    word: {file: t0368-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0368-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1244,6 +929,39 @@
   audio:
     word: {file: t0307-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0307-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0219
+  kind: tbcl
+  tbcl: {number: 219, level: 1*}
+  forms:
+  - {zh: 地方, pinyin: dìfāng}
+  meaning: place
+  sentence:
+    zh: 這個地方好漂亮。
+    pinyin: zhè gè dìfāng hǎo piàoliàng
+    en: This **place** is so pretty.
+  audio:
+    word: {file: t0219-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0219-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0253
+  kind: tbcl
+  tbcl: {number: 253, level: 1*}
+  sense: '1'
+  forms:
+  - {zh: 花, pinyin: huā}
+  meaning: flower
+  sentence:
+    zh: 這裡的花好漂亮。
+    pinyin: zhèlǐ de huā hǎo piàoliàng
+    en: The **flowers** here are so pretty.
+  audio:
+    word: {file: t0253-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0253-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1295,24 +1013,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: s016
-  kind: supplement
-  spoken_rank: 432
-  forms:
-  - {zh: 蠻, pinyin: mán}
-  meaning: 'quite, pretty'
-  sentence:
-    zh: 這裡蠻方便的。
-    pinyin: zhèlǐ mán fāngbiàn de
-    en: It's **pretty** convenient here.
-  note: Some people write 滿 (mǎn) instead.
-  audio:
-    word: {file: s016-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: s016-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  review: full
-  status: drafted
-  changed: 2026-12-14
-
 - id: t1599
   kind: early
   tbcl: {number: 1599, level: '4'}
@@ -1331,36 +1031,19 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0305
+- id: t0386
   kind: tbcl
-  tbcl: {number: 305, level: 1*}
+  tbcl: {number: 386, level: 1*}
   forms:
-  - {zh: 旁邊, pinyin: pángbiān}
-  - {zh: 旁, pinyin: páng}
-  meaning: 'beside, next to'
+  - {zh: 真的, pinyin: zhēnde}
+  meaning: 'really, truly; real'
   sentence:
-    zh: 我家旁邊有一家店。
-    pinyin: wǒ jiā pángbiān yǒu yī jiā diàn
-    en: There's a shop **next to** my place.
+    zh: 我真的很累。
+    pinyin: wǒ zhēnde hěn lèi
+    en: I'm **really** tired.
   audio:
-    word: {file: t0305-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0305-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0279
-  kind: tbcl
-  tbcl: {number: 279, level: 1*}
-  forms:
-  - {zh: 快樂, pinyin: kuàilè}
-  meaning: happy
-  sentence:
-    zh: 生日快樂！
-    pinyin: shēngrì kuàilè
-    en: '**Happy** birthday!'
-  audio:
-    word: {file: t0279-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0279-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    word: {file: t0386-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0386-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1380,19 +1063,20 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0197
+- id: t0207
   kind: tbcl
-  tbcl: {number: 197, level: 1*}
+  tbcl: {number: 207, level: 1*}
+  sense: '1'
   forms:
-  - {zh: 不錯, pinyin: bùcuò, spoken: búcuò}
-  meaning: 'not bad, pretty good'
+  - {zh: 從, pinyin: cóng}
+  meaning: from
   sentence:
-    zh: 這家店不錯。
-    pinyin: zhè jiā diàn bùcuò
-    en: This place is **pretty good**.
+    zh: 我從台北來的。
+    pinyin: wǒ cóng Táiběi lái de
+    en: I'm **from** Taipei.
   audio:
-    word: {file: t0197-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0197-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    word: {file: t0207-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0207-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1443,6 +1127,23 @@
   audio:
     word: {file: t0361-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0361-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0200
+  kind: tbcl
+  tbcl: {number: 200, level: 1*}
+  sense: '1'
+  forms:
+  - {zh: 長, pinyin: cháng}
+  meaning: long
+  sentence:
+    zh: 這件衣服太長了。
+    pinyin: zhè jiàn yīfú tài cháng le
+    en: This top is too **long**.
+  audio:
+    word: {file: t0200-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0200-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1514,6 +1215,26 @@
   status: drafted
   changed: 2026-12-14
 
+- id: t0575
+  kind: early
+  tbcl: {number: 575, level: '2'}
+  spoken_rank: 107
+  forms:
+  - {zh: 一下, pinyin: yīxià, spoken: yíxià}
+  - {zh: 一下子, pinyin: yīxiàzi, spoken: yíxiàzi}
+  meaning: 'a moment; (after a verb) briefly, just'
+  sentence:
+    zh: 等一下，我馬上來。
+    pinyin: děng yīxià wǒ mǎshàng lái
+    en: Wait **a sec**. I'll be right there.
+  note: 等一下 also means "later".
+  audio:
+    word: {file: t0575-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0575-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
 - id: t0277
   kind: tbcl
   tbcl: {number: 277, level: 1*}
@@ -1527,38 +1248,6 @@
   audio:
     word: {file: t0277-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0277-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0204
-  kind: tbcl
-  tbcl: {number: 204, level: 1*}
-  forms:
-  - {zh: 出, pinyin: chū}
-  meaning: 'to go out, to come out'
-  sentence:
-    zh: 他出去了。
-    pinyin: tā chūqù le
-    en: He's **gone out**.
-  audio:
-    word: {file: t0204-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0204-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0233
-  kind: tbcl
-  tbcl: {number: 233, level: 1*}
-  forms:
-  - {zh: 分鐘, pinyin: fēnzhōng}
-  meaning: minute (length of time)
-  sentence:
-    zh: 走路十分鐘。
-    pinyin: zǒulù shí fēnzhōng
-    en: It's a ten-**minute** walk.
-  audio:
-    word: {file: t0233-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0233-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1626,19 +1315,35 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0385
+- id: t0244
   kind: tbcl
-  tbcl: {number: 385, level: 1*}
+  tbcl: {number: 244, level: 1*}
   forms:
-  - {zh: 真, pinyin: zhēn}
-  meaning: 'really, truly'
+  - {zh: 過, pinyin: guò}
+  meaning: '(after a verb) have ever done; to pass, to cross'
   sentence:
-    zh: 今天天氣真好。
-    pinyin: jīntiān tiānqì zhēn hǎo
-    en: The weather is **really** nice today.
+    zh: 你去過台北嗎？
+    pinyin: nǐ qù guò Táiběi ma
+    en: 'Have you **ever** been to Taipei?'
   audio:
-    word: {file: t0385-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0385-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    word: {file: t0244-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0244-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0245
+  kind: tbcl
+  tbcl: {number: 245, level: 1*}
+  forms:
+  - {zh: 國家, pinyin: guójiā}
+  meaning: 'country, nation'
+  sentence:
+    zh: 你去過幾個國家？
+    pinyin: nǐ qù guò jǐ gè guójiā
+    en: 'How many **countries** have you been to?'
+  audio:
+    word: {file: t0245-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0245-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1655,22 +1360,6 @@
   audio:
     word: {file: t0205-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0205-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0357
-  kind: tbcl
-  tbcl: {number: 357, level: 1*}
-  forms:
-  - {zh: 眼睛, pinyin: yǎnjīng}
-  meaning: eye
-  sentence:
-    zh: 我的眼睛好累。
-    pinyin: wǒ de yǎnjīng hǎo lèi
-    en: My **eyes** are so tired.
-  audio:
-    word: {file: t0357-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0357-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1790,19 +1479,21 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0214
-  kind: tbcl
-  tbcl: {number: 214, level: 1*}
+- id: s016
+  kind: supplement
+  spoken_rank: 432
   forms:
-  - {zh: 低, pinyin: dī}
-  meaning: low
+  - {zh: 蠻, pinyin: mán}
+  meaning: 'quite, pretty'
   sentence:
-    zh: 這張椅子太低了。
-    pinyin: zhè zhāng yǐzi tài dī le
-    en: This chair is too **low**.
+    zh: 這裡蠻方便的。
+    pinyin: zhèlǐ mán fāngbiàn de
+    en: It's **pretty** convenient here.
+  note: Some people write 滿 (mǎn) instead.
   audio:
-    word: {file: t0214-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0214-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    word: {file: s016-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s016-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  review: full
   status: drafted
   changed: 2026-12-14
 
@@ -1823,54 +1514,54 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0383
+- id: t0282
   kind: tbcl
-  tbcl: {number: 383, level: 1*}
+  tbcl: {number: 282, level: 1*}
   forms:
-  - {zh: 站, pinyin: zhàn}
-  meaning: 'station, stop; to stand'
+  - {zh: 裡, pinyin: lǐ}
+  spellings: [裏]
+  meaning: 'in, inside'
   sentence:
-    zh: 這一站要下車嗎？
-    pinyin: zhè yī zhàn yào xià chē ma
-    en: 'Are we getting off at this **stop**?'
+    zh: 他在房間裡。
+    pinyin: tā zài fángjiān lǐ
+    en: He's **in** his room.
   audio:
-    word: {file: t0383-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0383-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    word: {file: t0282-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0282-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
-- id: t1313
-  kind: early
-  tbcl: {number: 1313, level: '4'}
-  spoken_rank: 736
+- id: t0390
+  kind: tbcl
+  tbcl: {number: 390, level: 1*}
+  sense: '1'
   forms:
-  - {zh: 不行, pinyin: bùxíng}
-  meaning: 'no, no way; not allowed; won''t work'
+  - {zh: 中, pinyin: zhōng}
+  meaning: middle; medium (size); in
   sentence:
-    zh: 不行，這個太貴了。
-    pinyin: bùxíng zhè gè tài guì le
-    en: '**No**, this is too expensive.'
+    zh: 我要中杯。
+    pinyin: wǒ yào zhōngbēi
+    en: I'll have a **medium**.
+  note: 'At drink stands: 大杯 large, 中杯 medium.'
   audio:
-    word: {file: t1313-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t1313-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  review: full
+    word: {file: t0390-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0390-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
-- id: t0325
+- id: t0360
   kind: tbcl
-  tbcl: {number: 325, level: 1*}
+  tbcl: {number: 360, level: 1*}
   forms:
-  - {zh: 舒服, pinyin: shūfú}
-  meaning: comfortable; (to feel) well
+  - {zh: 一定, pinyin: yīdìng, spoken: yídìng}
+  meaning: 'definitely, surely; must (be)'
   sentence:
-    zh: 這張床好舒服。
-    pinyin: zhè zhāng chuáng hǎo shūfú
-    en: This bed is so **comfortable**.
-  note: 不舒服 = to feel unwell.
+    zh: 你一定很累吧。
+    pinyin: nǐ yīdìng hěn lèi ba
+    en: You **must** be really tired.
   audio:
-    word: {file: t0325-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0325-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    word: {file: t0360-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0360-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1890,38 +1581,35 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0865
-  kind: early
-  tbcl: {number: 865, level: '3'}
-  spoken_rank: 765
+- id: t0363
+  kind: tbcl
+  tbcl: {number: 363, level: 1*}
   forms:
-  - {zh: 還好, pinyin: háihǎo}
-  meaning: 'not bad, OK; luckily'
+  - {zh: 以後, pinyin: yǐhòu}
+  meaning: 'after; in the future, later'
   sentence:
-    zh: 你累嗎？還好。
-    pinyin: nǐ lèi ma háihǎo
-    en: 'Are you tired? — **Not really.**'
-    dialogue: true
+    zh: 以後我想住在台北。
+    pinyin: yǐhòu wǒ xiǎng zhù zài Táiběi
+    en: I'd like to live in Taipei **someday**.
   audio:
-    word: {file: t0865-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0865-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  review: full
+    word: {file: t0363-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0363-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
-- id: t0216
+- id: t0388
   kind: tbcl
-  tbcl: {number: 216, level: 1*}
+  tbcl: {number: 388, level: 1*}
   forms:
-  - {zh: 電腦, pinyin: diànnǎo}
-  meaning: computer
+  - {zh: 只, pinyin: zhǐ}
+  meaning: 'only, just'
   sentence:
-    zh: 我的電腦好慢。
-    pinyin: wǒ de diànnǎo hǎo màn
-    en: My **computer** is so slow.
+    zh: 我只喝一杯。
+    pinyin: wǒ zhǐ hē yī bēi
+    en: I'll **only** have one glass.
   audio:
-    word: {file: t0216-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0216-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    word: {file: t0388-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0388-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1941,19 +1629,19 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0234
+- id: t0385
   kind: tbcl
-  tbcl: {number: 234, level: 1*}
+  tbcl: {number: 385, level: 1*}
   forms:
-  - {zh: 附近, pinyin: fùjìn}
-  meaning: nearby; vicinity
+  - {zh: 真, pinyin: zhēn}
+  meaning: 'really, truly'
   sentence:
-    zh: 這附近有餐廳嗎？
-    pinyin: zhè fùjìn yǒu cāntīng ma
-    en: 'Are there any restaurants **near here**?'
+    zh: 今天天氣真好。
+    pinyin: jīntiān tiānqì zhēn hǎo
+    en: The weather is **really** nice today.
   audio:
-    word: {file: t0234-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0234-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    word: {file: t0385-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0385-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -1970,6 +1658,41 @@
   audio:
     word: {file: t0281-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0281-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0357
+  kind: tbcl
+  tbcl: {number: 357, level: 1*}
+  forms:
+  - {zh: 眼睛, pinyin: yǎnjīng}
+  meaning: eye
+  sentence:
+    zh: 我的眼睛好累。
+    pinyin: wǒ de yǎnjīng hǎo lèi
+    en: My **eyes** are so tired.
+  audio:
+    word: {file: t0357-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0357-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0865
+  kind: early
+  tbcl: {number: 865, level: '3'}
+  spoken_rank: 765
+  forms:
+  - {zh: 還好, pinyin: háihǎo}
+  meaning: 'not bad, OK; luckily'
+  sentence:
+    zh: 你累嗎？還好。
+    pinyin: nǐ lèi ma háihǎo
+    en: 'Are you tired? — **Not really.**'
+    dialogue: true
+  audio:
+    word: {file: t0865-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0865-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  review: full
   status: drafted
   changed: 2026-12-14
 
@@ -2004,6 +1727,22 @@
   audio:
     word: {file: t0317-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0317-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0312
+  kind: tbcl
+  tbcl: {number: 312, level: 1*}
+  forms:
+  - {zh: 起來, pinyin: qǐlái}
+  meaning: 'to get up, to stand up'
+  sentence:
+    zh: 你快起來，要上課了！
+    pinyin: nǐ kuài qǐlái yào shàngkè le
+    en: '**Get up**, class is starting!'
+  audio:
+    word: {file: t0312-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0312-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2187,6 +1926,22 @@
   status: drafted
   changed: 2026-12-14
 
+- id: t0366
+  kind: tbcl
+  tbcl: {number: 366, level: 1*}
+  forms:
+  - {zh: 以前, pinyin: yǐqián}
+  meaning: 'before, in the past'
+  sentence:
+    zh: 我以前住在台北。
+    pinyin: wǒ yǐqián zhù zài Táiběi
+    en: I **used to** live in Taipei.
+  audio:
+    word: {file: t0366-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0366-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
 - id: t0223
   kind: tbcl
   tbcl: {number: 223, level: 1*}
@@ -2235,6 +1990,23 @@
   status: drafted
   changed: 2026-12-14
 
+- id: t0384
+  kind: tbcl
+  tbcl: {number: 384, level: 1*}
+  sense: '1'
+  forms:
+  - {zh: 張, pinyin: zhāng}
+  meaning: 'measure word for flat things (paper, tickets, tables)'
+  sentence:
+    zh: 給我一張紙。
+    pinyin: gěi wǒ yī zhāng zhǐ
+    en: Give me a **sheet** of paper.
+  audio:
+    word: {file: t0384-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0384-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
 - id: t0287
   kind: tbcl
   tbcl: {number: 287, level: 1*}
@@ -2248,6 +2020,22 @@
   audio:
     word: {file: t0287-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0287-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0216
+  kind: tbcl
+  tbcl: {number: 216, level: 1*}
+  forms:
+  - {zh: 電腦, pinyin: diànnǎo}
+  meaning: computer
+  sentence:
+    zh: 我的電腦好慢。
+    pinyin: wǒ de diànnǎo hǎo màn
+    en: My **computer** is so slow.
+  audio:
+    word: {file: t0216-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0216-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2284,38 +2072,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0226
-  kind: tbcl
-  tbcl: {number: 226, level: 1*}
-  forms:
-  - {zh: 飯, pinyin: fàn}
-  meaning: (cooked) rice; meal
-  sentence:
-    zh: 我要一碗飯。
-    pinyin: wǒ yào yī wǎn fàn
-    en: I'd like a bowl of **rice**.
-  audio:
-    word: {file: t0226-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0226-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0264
-  kind: tbcl
-  tbcl: {number: 264, level: 1*}
-  forms:
-  - {zh: 進, pinyin: jìn}
-  meaning: 'to enter, to come in'
-  sentence:
-    zh: 你可以進來。
-    pinyin: nǐ kěyǐ jìnlái
-    en: You can **come in**.
-  audio:
-    word: {file: t0264-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0264-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
 - id: t0343
   kind: tbcl
   tbcl: {number: 343, level: 1*}
@@ -2332,6 +2088,22 @@
   status: drafted
   changed: 2026-12-14
 
+- id: t0226
+  kind: tbcl
+  tbcl: {number: 226, level: 1*}
+  forms:
+  - {zh: 飯, pinyin: fàn}
+  meaning: (cooked) rice; meal
+  sentence:
+    zh: 我要一碗飯。
+    pinyin: wǒ yào yī wǎn fàn
+    en: I'd like a bowl of **rice**.
+  audio:
+    word: {file: t0226-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0226-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
 - id: t0331
   kind: tbcl
   tbcl: {number: 331, level: 1*}
@@ -2345,22 +2117,6 @@
   audio:
     word: {file: t0331-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0331-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0292
-  kind: tbcl
-  tbcl: {number: 292, level: 1*}
-  forms:
-  - {zh: 門, pinyin: mén}
-  meaning: 'door, gate'
-  sentence:
-    zh: 後門在哪裡？
-    pinyin: hòumén zài nǎlǐ
-    en: 'Where''s the back **door**?'
-  audio:
-    word: {file: t0292-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0292-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2396,6 +2152,22 @@
   status: drafted
   changed: 2026-12-14
 
+- id: t0233
+  kind: tbcl
+  tbcl: {number: 233, level: 1*}
+  forms:
+  - {zh: 分鐘, pinyin: fēnzhōng}
+  meaning: minute (length of time)
+  sentence:
+    zh: 走路十分鐘。
+    pinyin: zǒulù shí fēnzhōng
+    en: It's a ten-**minute** walk.
+  audio:
+    word: {file: t0233-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0233-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
 - id: t0249
   kind: tbcl
   tbcl: {number: 249, level: 1*}
@@ -2412,22 +2184,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0352
-  kind: tbcl
-  tbcl: {number: 352, level: 1*}
-  forms:
-  - {zh: 下雨, pinyin: xiàyǔ}
-  meaning: to rain
-  sentence:
-    zh: 下雨了，快進來！
-    pinyin: xiàyǔ le kuài jìnlái
-    en: 'It''s **raining**. Come inside, quick!'
-  audio:
-    word: {file: t0352-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0352-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
 - id: t0199
   kind: tbcl
   tbcl: {number: 199, level: 1*}
@@ -2441,6 +2197,22 @@
   audio:
     word: {file: t0199-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0199-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0234
+  kind: tbcl
+  tbcl: {number: 234, level: 1*}
+  forms:
+  - {zh: 附近, pinyin: fùjìn}
+  meaning: nearby; vicinity
+  sentence:
+    zh: 這附近有餐廳嗎？
+    pinyin: zhè fùjìn yǒu cāntīng ma
+    en: 'Are there any restaurants **near here**?'
+  audio:
+    word: {file: t0234-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0234-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2541,22 +2313,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0260
-  kind: tbcl
-  tbcl: {number: 260, level: 1*}
-  forms:
-  - {zh: 教室, pinyin: jiàoshì}
-  meaning: classroom
-  sentence:
-    zh: 我們的教室在三樓。
-    pinyin: wǒmen de jiàoshì zài sān lóu
-    en: Our **classroom** is on the third floor.
-  audio:
-    word: {file: t0260-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0260-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
 - id: t0201
   kind: tbcl
   tbcl: {number: 201, level: 1*}
@@ -2570,22 +2326,6 @@
   audio:
     word: {file: t0201-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0201-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0248
-  kind: tbcl
-  tbcl: {number: 248, level: 1*}
-  forms:
-  - {zh: 黑, pinyin: hēi}
-  meaning: black; dark
-  sentence:
-    zh: 外頭好黑。
-    pinyin: wàitou hǎo hēi
-    en: It's so **dark** outside.
-  audio:
-    word: {file: t0248-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0248-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2720,6 +2460,24 @@
   audio:
     word: {file: t0243-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0243-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t1313
+  kind: early
+  tbcl: {number: 1313, level: '4'}
+  spoken_rank: 736
+  forms:
+  - {zh: 不行, pinyin: bùxíng}
+  meaning: 'no, no way; not allowed; won''t work'
+  sentence:
+    zh: 不行，這個太貴了。
+    pinyin: bùxíng zhè gè tài guì le
+    en: '**No**, this is too expensive.'
+  audio:
+    word: {file: t1313-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t1313-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  review: full
   status: drafted
   changed: 2026-12-14
 
@@ -2970,22 +2728,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0215
-  kind: tbcl
-  tbcl: {number: 215, level: 1*}
-  forms:
-  - {zh: 店, pinyin: diàn}
-  meaning: 'shop, store'
-  sentence:
-    zh: 這家店幾點開？
-    pinyin: zhè jiā diàn jǐ diǎn kāi
-    en: 'What time does this **shop** open?'
-  audio:
-    word: {file: t0215-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0215-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
 - id: t0255
   kind: tbcl
   tbcl: {number: 255, level: 1*}
@@ -3015,6 +2757,23 @@
   audio:
     word: {file: t0206-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
     sentence: {file: t0206-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0325
+  kind: tbcl
+  tbcl: {number: 325, level: 1*}
+  forms:
+  - {zh: 舒服, pinyin: shūfú}
+  meaning: comfortable; (to feel) well
+  sentence:
+    zh: 這張床好舒服。
+    pinyin: zhè zhāng chuáng hǎo shūfú
+    en: This bed is so **comfortable**.
+  note: 不舒服 = to feel unwell.
+  audio:
+    word: {file: t0325-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0325-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3123,22 +2882,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0302
-  kind: tbcl
-  tbcl: {number: 302, level: 1*}
-  forms:
-  - {zh: 女, pinyin: nǚ}
-  meaning: 'female, woman'
-  sentence:
-    zh: 你的老師是男的還是女的？
-    pinyin: nǐ de lǎoshī shì nán de háishì nǚ de
-    en: 'Is your teacher a man or a **woman**?'
-  audio:
-    word: {file: t0302-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0302-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
 - id: s015
   kind: supplement
   spoken_rank: 1999
@@ -3153,22 +2896,6 @@
     word: {file: s015-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: s015-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0301
-  kind: tbcl
-  tbcl: {number: 301, level: 1*}
-  forms:
-  - {zh: 牛奶, pinyin: niúnǎi}
-  meaning: milk
-  sentence:
-    zh: 牛奶在桌子上。
-    pinyin: niúnǎi zài zhuōzi shàng
-    en: The **milk** is on the table.
-  audio:
-    word: {file: t0301-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0301-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3287,6 +3014,22 @@
   status: drafted
   changed: 2026-12-14
 
+- id: t0214
+  kind: tbcl
+  tbcl: {number: 214, level: 1*}
+  forms:
+  - {zh: 低, pinyin: dī}
+  meaning: low
+  sentence:
+    zh: 這張椅子太低了。
+    pinyin: zhè zhāng yǐzi tài dī le
+    en: This chair is too **low**.
+  audio:
+    word: {file: t0214-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0214-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
 - id: t0395
   kind: tbcl
   tbcl: {number: 395, level: 1*}
@@ -3301,6 +3044,22 @@
   audio:
     word: {file: t0395-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0395-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0301
+  kind: tbcl
+  tbcl: {number: 301, level: 1*}
+  forms:
+  - {zh: 牛奶, pinyin: niúnǎi}
+  meaning: milk
+  sentence:
+    zh: 牛奶在桌子上。
+    pinyin: niúnǎi zài zhuōzi shàng
+    en: The **milk** is on the table.
+  audio:
+    word: {file: t0301-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0301-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3350,6 +3109,38 @@
   audio:
     word: {file: t0355-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0355-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0347
+  kind: tbcl
+  tbcl: {number: 347, level: 1*}
+  forms:
+  - {zh: 下, pinyin: xià}
+  meaning: 'under, below; next; to get off'
+  sentence:
+    zh: 我下個星期去台北。
+    pinyin: wǒ xià gè xīngqí qù Táiběi
+    en: I'm going to Taipei **next** week.
+  audio:
+    word: {file: t0347-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0347-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0383
+  kind: tbcl
+  tbcl: {number: 383, level: 1*}
+  forms:
+  - {zh: 站, pinyin: zhàn}
+  meaning: 'station, stop; to stand'
+  sentence:
+    zh: 這一站要下車嗎？
+    pinyin: zhè yī zhàn yào xià chē ma
+    en: 'Are we getting off at this **stop**?'
+  audio:
+    word: {file: t0383-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0383-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3501,6 +3292,22 @@
   status: drafted
   changed: 2026-12-14
 
+- id: t0302
+  kind: tbcl
+  tbcl: {number: 302, level: 1*}
+  forms:
+  - {zh: 女, pinyin: nǚ}
+  meaning: 'female, woman'
+  sentence:
+    zh: 你的老師是男的還是女的？
+    pinyin: nǐ de lǎoshī shì nán de háishì nǚ de
+    en: 'Is your teacher a man or a **woman**?'
+  audio:
+    word: {file: t0302-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0302-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
 - id: t0319
   kind: tbcl
   tbcl: {number: 319, level: 1*}
@@ -3514,6 +3321,22 @@
   audio:
     word: {file: t0319-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0319-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0279
+  kind: tbcl
+  tbcl: {number: 279, level: 1*}
+  forms:
+  - {zh: 快樂, pinyin: kuàilè}
+  meaning: happy
+  sentence:
+    zh: 生日快樂！
+    pinyin: shēngrì kuàilè
+    en: '**Happy** birthday!'
+  audio:
+    word: {file: t0279-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0279-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3546,6 +3369,22 @@
   audio:
     word: {file: t0286-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
     sentence: {file: t0286-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0260
+  kind: tbcl
+  tbcl: {number: 260, level: 1*}
+  forms:
+  - {zh: 教室, pinyin: jiàoshì}
+  meaning: classroom
+  sentence:
+    zh: 我們的教室在三樓。
+    pinyin: wǒmen de jiàoshì zài sān lóu
+    en: Our **classroom** is on the third floor.
+  audio:
+    word: {file: t0260-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0260-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3610,22 +3449,6 @@
   audio:
     word: {file: t0322-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
     sentence: {file: t0322-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0371
-  kind: tbcl
-  tbcl: {number: 371, level: 1*}
-  forms:
-  - {zh: 右, pinyin: yòu}
-  meaning: right
-  sentence:
-    zh: 我用右手寫字。
-    pinyin: wǒ yòng yòushǒu xiě zì
-    en: I write with my **right** hand.
-  audio:
-    word: {file: t0371-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0371-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3694,22 +3517,6 @@
   status: drafted
   changed: 2026-12-14
 
-- id: t0400
-  kind: tbcl
-  tbcl: {number: 400, level: 1*}
-  forms:
-  - {zh: 左, pinyin: zuǒ}
-  meaning: left
-  sentence:
-    zh: 她用左手吃飯。
-    pinyin: tā yòng zuǒshǒu chīfàn
-    en: She eats with her **left** hand.
-  audio:
-    word: {file: t0400-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-    sentence: {file: t0400-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
 - id: t0187
   kind: tbcl
   tbcl: {number: 187, level: 1*}
@@ -3740,22 +3547,6 @@
   audio:
     word: {file: t0284-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
     sentence: {file: t0284-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
-  status: drafted
-  changed: 2026-12-14
-
-- id: t0341
-  kind: tbcl
-  tbcl: {number: 341, level: 1*}
-  forms:
-  - {zh: 萬, pinyin: wàn}
-  meaning: ten thousand
-  sentence:
-    zh: 這個要一萬塊。
-    pinyin: zhè gè yào yīwàn kuài
-    en: This costs **ten thousand** dollars.
-  audio:
-    word: {file: t0341-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
-    sentence: {file: t0341-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3824,6 +3615,22 @@
   audio:
     word: {file: t0392-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
     sentence: {file: t0392-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0340
+  kind: tbcl
+  tbcl: {number: 340, level: 1*}
+  forms:
+  - {zh: 玩, pinyin: wán}
+  meaning: 'to play, to have fun, to go out'
+  sentence:
+    zh: 週末去哪裡玩？
+    pinyin: zhōumò qù nǎlǐ wán
+    en: 'Where should we go **for fun** this weekend?'
+  audio:
+    word: {file: t0340-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0340-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3906,6 +3713,22 @@
   audio:
     word: {file: t0339-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0339-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0248
+  kind: tbcl
+  tbcl: {number: 248, level: 1*}
+  forms:
+  - {zh: 黑, pinyin: hēi}
+  meaning: black; dark
+  sentence:
+    zh: 外頭好黑。
+    pinyin: wàitou hǎo hēi
+    en: It's so **dark** outside.
+  audio:
+    word: {file: t0248-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0248-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -4077,5 +3900,182 @@
     word: {file: t0624-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
     sentence: {file: t0624-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0269
+  kind: tbcl
+  tbcl: {number: 269, level: 1*}
+  forms:
+  - {zh: 開, pinyin: kāi}
+  meaning: to open; to turn on; to drive
+  sentence:
+    zh: 你可以開門嗎？
+    pinyin: nǐ kěyǐ kāi mén ma
+    en: 'Can you **open** the door?'
+  audio:
+    word: {file: t0269-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0269-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0215
+  kind: tbcl
+  tbcl: {number: 215, level: 1*}
+  forms:
+  - {zh: 店, pinyin: diàn}
+  meaning: 'shop, store'
+  sentence:
+    zh: 這家店幾點開？
+    pinyin: zhè jiā diàn jǐ diǎn kāi
+    en: 'What time does this **shop** open?'
+  audio:
+    word: {file: t0215-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0215-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0305
+  kind: tbcl
+  tbcl: {number: 305, level: 1*}
+  forms:
+  - {zh: 旁邊, pinyin: pángbiān}
+  - {zh: 旁, pinyin: páng}
+  meaning: 'beside, next to'
+  sentence:
+    zh: 我家旁邊有一家店。
+    pinyin: wǒ jiā pángbiān yǒu yī jiā diàn
+    en: There's a shop **next to** my place.
+  audio:
+    word: {file: t0305-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0305-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0197
+  kind: tbcl
+  tbcl: {number: 197, level: 1*}
+  forms:
+  - {zh: 不錯, pinyin: bùcuò, spoken: búcuò}
+  meaning: 'not bad, pretty good'
+  sentence:
+    zh: 這家店不錯。
+    pinyin: zhè jiā diàn bùcuò
+    en: This place is **pretty good**.
+  audio:
+    word: {file: t0197-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0197-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0204
+  kind: tbcl
+  tbcl: {number: 204, level: 1*}
+  forms:
+  - {zh: 出, pinyin: chū}
+  meaning: 'to go out, to come out'
+  sentence:
+    zh: 他出去了。
+    pinyin: tā chūqù le
+    en: He's **gone out**.
+  audio:
+    word: {file: t0204-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0204-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0264
+  kind: tbcl
+  tbcl: {number: 264, level: 1*}
+  forms:
+  - {zh: 進, pinyin: jìn}
+  meaning: 'to enter, to come in'
+  sentence:
+    zh: 你可以進來。
+    pinyin: nǐ kěyǐ jìnlái
+    en: You can **come in**.
+  audio:
+    word: {file: t0264-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0264-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0352
+  kind: tbcl
+  tbcl: {number: 352, level: 1*}
+  forms:
+  - {zh: 下雨, pinyin: xiàyǔ}
+  meaning: to rain
+  sentence:
+    zh: 下雨了，快進來！
+    pinyin: xiàyǔ le kuài jìnlái
+    en: 'It''s **raining**. Come inside, quick!'
+  audio:
+    word: {file: t0352-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0352-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0292
+  kind: tbcl
+  tbcl: {number: 292, level: 1*}
+  forms:
+  - {zh: 門, pinyin: mén}
+  meaning: 'door, gate'
+  sentence:
+    zh: 後門在哪裡？
+    pinyin: hòumén zài nǎlǐ
+    en: 'Where''s the back **door**?'
+  audio:
+    word: {file: t0292-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0292-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0371
+  kind: tbcl
+  tbcl: {number: 371, level: 1*}
+  forms:
+  - {zh: 右, pinyin: yòu}
+  meaning: right
+  sentence:
+    zh: 我用右手寫字。
+    pinyin: wǒ yòng yòushǒu xiě zì
+    en: I write with my **right** hand.
+  audio:
+    word: {file: t0371-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0371-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0400
+  kind: tbcl
+  tbcl: {number: 400, level: 1*}
+  forms:
+  - {zh: 左, pinyin: zuǒ}
+  meaning: left
+  sentence:
+    zh: 她用左手吃飯。
+    pinyin: tā yòng zuǒshǒu chīfàn
+    en: She eats with her **left** hand.
+  audio:
+    word: {file: t0400-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0400-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0341
+  kind: tbcl
+  tbcl: {number: 341, level: 1*}
+  forms:
+  - {zh: 萬, pinyin: wàn}
+  meaning: ten thousand
+  sentence:
+    zh: 這個要一萬塊。
+    pinyin: zhè gè yào yīwàn kuài
+    en: This costs **ten thousand** dollars.
+  audio:
+    word: {file: t0341-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
+    sentence: {file: t0341-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
