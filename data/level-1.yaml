@@ -11,7 +11,7 @@
     zh: 這是我媽媽的車。
     pinyin: zhè shì wǒ māma de chē
     en: This is my mom**'s** car.
-  note: 'Pattern: A 的 B. 我的書 "my book", 好吃的菜 "tasty food".'
+  note: 'Describer + 的 + noun: 我的書 "my book" (我 I, 書 book), 好吃的菜 "tasty food" (好吃 tasty, 菜 dish).'
   audio:
     word: {file: t0019-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
     sentence: {file: t0019-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
