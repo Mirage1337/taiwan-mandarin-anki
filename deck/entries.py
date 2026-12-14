@@ -152,20 +152,17 @@ def validate(e: Entry, draft_ok: bool = False) -> list[str]:
             p.append(f"audio file missing: audio/{clip.file}")
         if clip.file and not clip.source:
             p.append(f"audio {clip.file} has no source")
-        p += [f"{kind} audio source: {x}" for x in source_problems(clip.source, kind == "sentence" and e.dialogue)]
+        p += [f"{kind} audio source: {x}" for x in source_problems(clip.source)]
     return p
 
 
-def source_problems(source: str, dialogue: bool = False) -> list[str]:
-    """A TTS source names its voice (both, for a dialogue) and says it is synthetic (ADR 0009, 0010)."""
+def source_problems(source: str) -> list[str]:
+    """A TTS source names both voices, since every clip is read by both, and says it is synthetic (ADR 0009, 0011)."""
     if not source.startswith("TTS"):
         return []
     p = []
-    named = [v for v in VOICES if v in source]
-    if dialogue and len(named) < len(VOICES):
-        p.append(f"a dialogue names both voices: {', '.join(VOICES)}")
-    elif not named:
-        p.append(f"TTS source names no voice ({', '.join(VOICES)})")
+    if not all(v in source for v in VOICES):
+        p.append(f"TTS source names both voices: {', '.join(VOICES)}")
     if SYNTHETIC not in source:
         p.append(f"TTS source should say {SYNTHETIC!r}")
     return p

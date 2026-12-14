@@ -18,8 +18,9 @@ Adding, removing, renaming or reordering a field or card type after release brea
 | Meaning | |
 | Sentence, SentencePinyin, SentenceMeaning | example sentence |
 | Note | |
-| WordAudio, SentenceAudio | |
-| AudioCredit | audio source or speaker |
+| WordAudio | `[sound:…]`: Anki autoplays it |
+| SentenceAudio | `<audio>` tag: never autoplays; the card's button plays it |
+| AudioCredit | audio source or speaker; not shown on cards |
 | Level | "TBCL 1", "TBCL 4 · early", "Spoken Taiwan" |
 | Status | review status |
 | Extra | reserved, empty |

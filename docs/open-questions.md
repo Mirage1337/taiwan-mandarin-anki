@@ -138,7 +138,7 @@ Running list from the planning ("grill") session. Settled items move to an ADR o
 
 - ~~How to prototype~~: Claude builds a throwaway prototype `.apkg` without needing AnkiWeb access. The user tests it on Anki for Linux, AnkiDroid and AnkiWeb to compare how each renders it.
 - ~~Quality gate~~: the user learns from drafts right away. A level goes public on AnkiWeb only after the native reviewer has spot-checked 30 random notes from it. More than about 2 real errors means a full pass of that level first. Each note records its review status. The AnkiWeb description says the content is AI-drafted and native-checked, and links to GitHub issues.
-- ~~Choosing a voice~~: two ElevenLabs voices, one male and one female, alternating per note → [ADR 0009](adr/0009-elevenlabs-voices.md).
+- ~~Choosing a voice~~: two ElevenLabs voices, one male and one female, both reading every clip → [ADR 0009](adr/0009-elevenlabs-voices.md), [ADR 0011](adr/0011-both-voices-on-every-clip.md).
 - ~~Recordings~~: a native recording replaces the synthetic clip for that note. Each clip records its source.
   - The speaker agrees in writing to CC BY-SA and chooses to be credited by name or anonymously.
   - The bar is a clean recording. A recent phone (iPhone 16 Pro, Pixel 10 Pro Fold) is good enough; the room and technique matter more.

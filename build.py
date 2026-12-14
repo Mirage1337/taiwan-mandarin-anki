@@ -1,6 +1,6 @@
 """Build the deck (.apkg) from data/*.yaml with the official anki package.
 
-    python -I build.py [--version 1.0.0] [--out out] [--keep-going] [--require-audio]
+    python -I build.py [--version 1.0.0] [--out out] [--keep-going] [--require-audio] [--only-audio]
 
 Never point this at a real Anki profile: it writes a throwaway collection in --out.
 """
@@ -184,7 +184,8 @@ def fields(e: entries.Entry, media: dict) -> dict:
         "SentenceMeaning": rich(e.sentence_en).replace(entries.REPLY_EN, REPLY) if e.dialogue else rich(e.sentence_en),
         "Note": rich(e.note),
         "WordAudio": f"[sound:{media['word']}]" if "word" in media else "",
-        "SentenceAudio": f"[sound:{media['sentence']}]" if "sentence" in media else "",
+        # <audio>, not [sound:]: Anki autoplays every [sound:], and only the word should play by itself.
+        "SentenceAudio": f'<audio preload="none" src="{media["sentence"]}"></audio>' if "sentence" in media else "",
         "AudioCredit": credit(e),
         "Level": level_label(e),
         "Status": e.status,
@@ -219,6 +220,11 @@ def missing_audio(es) -> list[str]:
         if gone:
             out.append(f"{e.file} {e.id} {e.headword}: no {' or '.join(gone)} audio")
     return out
+
+
+def only_audio(es) -> list:
+    """Entries with both a word and a sentence clip (audio test builds)."""
+    return [e for e in es if e.word_audio.file and e.sentence_audio.file]
 
 
 def make_notetype(col):
@@ -330,6 +336,8 @@ def main():
     ap.add_argument("--keep-going", action="store_true", help="build even if checks fail (test builds only)")
     ap.add_argument("--check", action="store_true", help="run the checks only")
     ap.add_argument("--require-audio", action="store_true", help="fail if any entry lacks audio (release builds)")
+    ap.add_argument("--only-audio", action="store_true",
+                    help="build only entries with word and sentence audio (test builds; GUIDs match the real deck)")
     ap.add_argument("--verbose", action="store_true", help="also list words accepted by splitting")
     a = ap.parse_args()
 
@@ -348,6 +356,9 @@ def main():
         sys.exit(1 if bad else 0)
     if bad and not a.keep_going:
         sys.exit("Fix the problems above, or use --keep-going for a test build.")
+    if a.only_audio:   # after the checks, which need the whole word list
+        es = only_audio(es)
+        print(f"--only-audio: {len(es)} entries")
     print("wrote", build(es, a.out, a.version))
 
 

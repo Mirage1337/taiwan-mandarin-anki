@@ -1,10 +1,11 @@
-"""Generate word and sentence audio with ElevenLabs (ADR 0009, 0010).
+"""Generate word and sentence audio with ElevenLabs (ADR 0009, 0010, 0011).
 
     bws-secrets.sh run -- .venv/bin/python -I tools/audio.py [options]
 
 The API key comes from the environment (ELEVENLABS_API_KEY, injected by `bws run`).
 Clips go to audio/<id>-word.mp3 and audio/<id>-sentence.mp3; data/*.yaml gets audio.{word,sentence}.
-Existing clips are kept, so a stopped run can resume.
+Each clip is two readings, one per voice (ADR 0011). Readings are kept in audio-parts/<id>-<kind>-<r>.mp3
+(a dialogue's turns in audio-parts/<id>-<kind>-<r>-<t>.mp3), so a stopped run can resume.
 
     --limit N            only the first N notes (file order, Level 1 then 1*)
     --dialogues          only notes with a dialogue sentence
@@ -12,8 +13,8 @@ Existing clips are kept, so a stopped run can resume.
     --redo word|sentence regenerate that clip (with --id)
     --compare            dialogues also get a Text to Dialogue version in audio-compare/
     --dry-run            list what would be generated and the characters, no API calls
-    --record             no API: for clips made in the ElevenLabs web app, join dialogue turns
-                         from audio-parts/<id>-sentence-<n>.mp3 and write the YAML
+    --record             no API: for clips made in the ElevenLabs web app, join the parts
+                         in audio-parts/ and write the YAML
                          (--dry-run lists the files to make, with voice and text)
 """
 from __future__ import annotations
@@ -38,9 +39,10 @@ API = "https://api.elevenlabs.io"
 MODEL = "eleven_v4"
 FORMAT = "mp3_44100_128"
 VOICE_IDS = {"Neil Chuang": "auoHciLZJwKTwYUoRTYz", "Chen Mandarin Chinese": "4NQthjVhIGGVfL3Si000"}
-PAUSE = 0.4   # seconds between the two turns of a dialogue (ADR 0010)
+PAUSE = 0.4           # seconds between the two turns of a dialogue (ADR 0010)
+READING_PAUSE = 0.8   # seconds between the two readings (ADR 0011)
 COMPARE = ROOT / "audio-compare"
-PARTS = ROOT / "audio-parts"   # dialogue turns made by hand (--record joins them)
+PARTS = ROOT / "audio-parts"   # readings and dialogue turns, kept so runs can resume
 
 
 def voices(e: entries.Entry) -> dict[str, str]:
@@ -101,7 +103,7 @@ class Client:
                            "model_id": MODEL, "language_code": "zh"})
 
 
-def join(clips: list[bytes], out: Path) -> None:
+def join(clips: list[bytes], out: Path, pause: float = PAUSE) -> None:
     """Concatenate mp3 clips with a pause between them."""
     with tempfile.TemporaryDirectory() as tmp:
         args = []
@@ -111,18 +113,66 @@ def join(clips: list[bytes], out: Path) -> None:
             args += ["-i", str(p)]
         n = len(clips)
         chains = [f"[{i}:a]aformat=sample_rates=44100:channel_layouts=mono[a{i}]" for i in range(n)]
-        pad = "".join(f"[a{i}]apad=pad_dur={PAUSE}[p{i}];" if i < n - 1 else "" for i in range(n))
+        pad = "".join(f"[a{i}]apad=pad_dur={pause}[p{i}];" if i < n - 1 else "" for i in range(n))
         parts = "".join(f"[p{i}]" if i < n - 1 else f"[a{i}]" for i in range(n))
         graph = ";".join(chains) + ";" + pad + f"{parts}concat=n={n}:v=0:a=1[out]"
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", *args, "-filter_complex", graph,
                         "-map", "[out]", "-ac", "1", "-ar", "44100", "-b:a", "128k", str(out)], check=True)
 
 
-def plan(e: entries.Entry) -> dict[str, list[tuple[str, str]]]:
-    """Clip kind -> [(text, voice name)] (one item, or one per dialogue turn)."""
+Reading = list[tuple[str, str]]   # [(text, voice name)]: one item, or one per dialogue turn
+
+
+def plan(e: entries.Entry) -> dict[str, list[Reading]]:
+    """Clip kind -> its two readings: the note's voice first, then the voices swapped (ADR 0011)."""
     v = voices(e)
-    return {"word": [(e.headword, v["note"])],
-            "sentence": [(text, v[who]) for text, who in entries.turns(e)]}
+    swap = {"note": "other", "other": "note"}
+    return {"word": [[(e.headword, v["note"])], [(e.headword, v["other"])]],
+            "sentence": [[(t, v[who]) for t, who in entries.turns(e)],
+                         [(t, v[swap[who]]) for t, who in entries.turns(e)]]}
+
+
+def reading_path(e: entries.Entry, kind: str, r: int) -> Path:
+    return PARTS / f"{e.id}-{kind}-{r}.mp3"
+
+
+def turn_path(e: entries.Entry, kind: str, r: int, t: int) -> Path:
+    return PARTS / f"{e.id}-{kind}-{r}-{t}.mp3"
+
+
+def todo_parts(e: entries.Entry, kind: str, fresh: bool = False) -> list[tuple[Path, str, str]]:
+    """The files still to make for a clip, or all of them if fresh: (path, voice, text)."""
+    if not fresh and (entries.AUDIO / f"{e.id}-{kind}.mp3").exists():
+        return []
+    out = []
+    for r, reading in enumerate(plan(e)[kind], 1):
+        if not fresh and reading_path(e, kind, r).exists():
+            continue
+        if len(reading) == 1:
+            out.append((reading_path(e, kind, r), reading[0][1], reading[0][0]))
+        else:
+            out += [(turn_path(e, kind, r, t), v, text) for t, (text, v) in enumerate(reading, 1)
+                    if fresh or not turn_path(e, kind, r, t).exists()]
+    return out
+
+
+def assemble(e: entries.Entry, kind: str) -> bool:
+    """Join turns into readings and readings into the clip, as far as the parts allow. True if the clip exists."""
+    path = entries.AUDIO / f"{e.id}-{kind}.mp3"
+    if path.exists():
+        return True
+    readings = plan(e)[kind]
+    for r, reading in enumerate(readings, 1):
+        turns = [turn_path(e, kind, r, t) for t in range(1, len(reading) + 1)]
+        if not reading_path(e, kind, r).exists() and len(reading) > 1 and all(t.exists() for t in turns):
+            join([t.read_bytes() for t in turns], reading_path(e, kind, r))
+    parts = [reading_path(e, kind, r) for r in range(1, len(readings) + 1)]
+    if not all(p.exists() for p in parts):
+        return False
+    entries.AUDIO.mkdir(exist_ok=True)
+    join([p.read_bytes() for p in parts], path, READING_PAUSE)
+    print(f"joined audio/{path.name}")
+    return True
 
 
 def save(all_entries: list[entries.Entry], level: str) -> None:
@@ -131,31 +181,31 @@ def save(all_entries: list[entries.Entry], level: str) -> None:
     path.write_text(entries.dump([e for e in all_entries if e.level == level], header), encoding="utf-8")
 
 
+def update_yaml(every: list[entries.Entry], e: entries.Entry, force: str | None = None) -> None:
+    """Point the note's YAML at the clips in audio/."""
+    changed = False
+    for kind, readings in plan(e).items():
+        name = f"{e.id}-{kind}.mp3"
+        if not (entries.AUDIO / name).exists():
+            continue
+        clip = entries.Clip(name, source([v for reading in readings for _, v in reading]))
+        if clip != getattr(e, f"{kind}_audio") or force == kind:
+            setattr(e, f"{kind}_audio", clip)
+            changed = True
+    if changed:
+        e.changed = dt.date.today()
+        save(every, e.level)
+        print(f"recorded {e.id}")
+
+
 def record(every: list[entries.Entry], todo: list[entries.Entry]) -> None:
-    """No API: join dialogue turns from audio-parts/, then write YAML for every clip present."""
-    today = dt.date.today()
+    """No API: join the parts made in the web app, then write YAML for every clip present."""
     missing = []
     for e in todo:
-        changed = False
-        for kind, parts in plan(e).items():
-            name = f"{e.id}-{kind}.mp3"
-            path = entries.AUDIO / name
-            turns = [PARTS / f"{e.id}-{kind}-{i}.mp3" for i in range(1, len(parts) + 1)]
-            if not path.exists() and len(parts) > 1 and all(t.exists() for t in turns):
-                entries.AUDIO.mkdir(exist_ok=True)
-                join([t.read_bytes() for t in turns], path)
-                print(f"joined audio/{name}")
-            if not path.exists():
-                missing.append(name)
-                continue
-            clip = entries.Clip(name, source([v for _, v in parts]))
-            if clip != getattr(e, f"{kind}_audio"):
-                setattr(e, f"{kind}_audio", clip)
-                changed = True
-        if changed:
-            e.changed = today
-            save(every, e.level)
-            print(f"recorded {e.id}")
+        for kind in plan(e):
+            if not assemble(e, kind):
+                missing += [p.name for p, _, _ in todo_parts(e, kind)]
+        update_yaml(every, e)
     if missing:
         print(f"still missing: {', '.join(missing)}")
 
@@ -180,22 +230,14 @@ def main() -> None:
     if a.limit is not None:
         todo = todo[:a.limit]
 
-    work = []   # (entry, kind, [(text, voice)])
-    for e in todo:
-        for kind, parts in plan(e).items():
-            if a.redo == kind or (not a.redo and not (entries.AUDIO / f"{e.id}-{kind}.mp3").exists()):
-                work.append((e, kind, parts))
+    work = [(e, kind, p) for e in todo for kind in plan(e) for p in todo_parts(e, kind, kind == a.redo)]
     compare = [e for e in todo if a.compare and e.dialogue and not (COMPARE / f"{e.id}-sentence.mp3").exists()]
-    chars = sum(len(t) for _, _, parts in work for t, _ in parts) + sum(len(e.sentence_zh) for e in compare)
-    print(f"{len(work)} clips to generate, {len(compare)} Text to Dialogue versions, {chars} characters")
+    chars = sum(len(t) for _, _, (_, _, t) in work) + sum(len(e.sentence_zh) for e in compare)
+    print(f"{len(work)} parts to generate, {len(compare)} Text to Dialogue versions, {chars} characters")
 
     if a.dry_run:
-        for e, kind, parts in work:
-            if len(parts) == 1:
-                print(f"  audio/{e.id}-{kind}.mp3\t{parts[0][1]}\t{parts[0][0]}")
-            else:
-                for i, (t, v) in enumerate(parts, 1):
-                    print(f"  {PARTS.name}/{e.id}-{kind}-{i}.mp3\t{v}\t{t}")
+        for _, _, (path, v, t) in work:
+            print(f"  {path.relative_to(ROOT)}\t{v}\t{t}")
         return
     if a.record:
         record(every, todo)
@@ -210,31 +252,22 @@ def main() -> None:
     for name, vid in VOICE_IDS.items():
         api.ensure_voice(name, vid)
 
-    entries.AUDIO.mkdir(exist_ok=True)
-    today = dt.date.today()
+    PARTS.mkdir(exist_ok=True)
     for e in todo:
-        changed = False
-        for kind, parts in plan(e).items():
-            name = f"{e.id}-{kind}.mp3"
-            path = entries.AUDIO / name
-            if a.redo == kind or not path.exists():
-                clips = [api.speech(t, v) for t, v in parts]
-                if len(clips) == 1:
-                    path.write_bytes(clips[0])
-                else:
-                    join(clips, path)
-                print(f"audio/{name}")
-            clip = entries.Clip(name, source([v for _, v in parts]))
-            if clip != getattr(e, f"{kind}_audio") or a.redo == kind:
-                setattr(e, f"{kind}_audio", clip)
-                changed = True
-        if changed:
-            e.changed = today
-            save(every, e.level)
+        if a.redo:
+            (entries.AUDIO / f"{e.id}-{a.redo}.mp3").unlink(missing_ok=True)
+            for p in PARTS.glob(f"{e.id}-{a.redo}-*.mp3"):
+                p.unlink()
+        for kind in plan(e):
+            for path, v, t in todo_parts(e, kind):
+                path.write_bytes(api.speech(t, v))
+                print(path.relative_to(ROOT))
+            assemble(e, kind)
+        update_yaml(every, e, a.redo)
         if any(c.id == e.id for c in compare):
             COMPARE.mkdir(exist_ok=True)
             out = COMPARE / f"{e.id}-sentence.mp3"
-            out.write_bytes(api.dialogue([(t, v) for t, v in plan(e)["sentence"]]))
+            out.write_bytes(api.dialogue(plan(e)["sentence"][0]))
             print(f"audio-compare/{out.name}")
 
     after = api.subscription().get("character_count")

@@ -15,6 +15,8 @@ Taiwan Mandarin (華語) for speaking and listening: Traditional characters, pin
 
 Vocabulary follows NAER's TBCL 2026 word list (華語文詞表, CC BY 4.0), which TOCFL follows from 2027, plus common spoken Taiwan words. TOCFL labels are approximate. This deck is unofficial.
 
+Audio: synthetic ElevenLabs voices (Neil Chuang, Chen Mandarin Chinese); native recordings replace them over time.
+
 Meanings and sentences are AI-drafted and checked by a native speaker; each card shows its review status. Report mistakes: https://github.com/Mirage1337/taiwan-mandarin-anki/issues
 
 License: content CC BY-SA 4.0. TBCL data © NAER, CC BY 4.0.

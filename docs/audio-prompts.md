@@ -48,7 +48,7 @@ For the full run, drop `--limit 10` from steps 2 and 6.
 ```text
 Taiwan Mandarin Anki deck, branch audio. Make the test batch of audio in the ElevenLabs web app using Claude in Chrome. The user is logged in to elevenlabs.io in Chrome. Never enter credentials, and don't touch billing or account settings.
 
-Read: docs/adr/0009, 0010; tools/audio.py (docstring).
+Read: docs/adr/0009, 0010, 0011; tools/audio.py (docstring).
 
 1. Credits: open the account's subscription page and note the credits left.
 
@@ -62,7 +62,7 @@ Read: docs/adr/0009, 0010; tools/audio.py (docstring).
 4. Text to Speech, one line at a time:
    - Model Eleven v4. Leave stability, similarity, style and speed at their defaults. If there's a language setting, choose Chinese (Mandarin). If there's an output format, choose MP3 44.1 kHz 128 kbps.
    - Paste the text exactly, including punctuation. Generate it once and download it.
-   - Move the newest .mp3 in ~/Downloads to the path from the worklist (audio/ or audio-parts/), then check it with ffprobe before starting the next line. Never have two downloads pending at once.
+   - Move the newest .mp3 in ~/Downloads to the path from the worklist, then check it with ffprobe before starting the next line. Never have two downloads pending at once.
    - If a generation fails, skip that line and report it. Don't retry in a loop.
 
 5. Compare versions (dialogues only): if the web app can make a two-speaker dialogue with Eleven v4, make one per dialogue, with turn 1 in the turn-1 voice and turn 2 in the turn-2 voice, and save it as audio-compare/<id>-sentence.mp3. If the web app can't do this, say so and skip it.
@@ -71,7 +71,7 @@ Read: docs/adr/0009, 0010; tools/audio.py (docstring).
    .venv/bin/python -I tools/audio.py --record --limit 10
    .venv/bin/python -I tools/audio.py --record --dialogues
    .venv/bin/python -I -m unittest discover -s tests
-   --record joins the dialogue turns and writes data/*.yaml. Its output must not say "still missing".
+   --record joins the readings and writes data/*.yaml. Its output must not say "still missing".
 
 7. Stop. Report: the credits used (before and after), the paths of the files made, and any lines you skipped. Don't commit. The user listens before the full run.
 ```

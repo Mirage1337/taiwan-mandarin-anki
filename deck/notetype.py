@@ -12,7 +12,7 @@ import json
 NAME = "Taiwan Mandarin"
 ID = 1797206400000          # fixed forever: Anki matches note types by id on import
 CHANGED = "2026-12-14"      # note type modification date; bump when templates or CSS change
-TEMPLATES_HASH = "547dd6dd03ed"
+TEMPLATES_HASH = "c11342b2fb40"
 
 FIELDS = [
     "ID",               # t0004 / s001 (ADR 0006)
@@ -52,13 +52,13 @@ CSS = r"""
 .big { font-size:30px; }
 .ctx { font-size:17px; color:var(--mute); margin-top:18px; }
 .ctx b { color:var(--fg); }
-.head { font-size:56px; line-height:1.2; margin:6px 0; }
+.head { font-size:48px; line-height:1.2; margin:6px 0 0; }
 .sense { font-size:14px; color:var(--mute); vertical-align:super; margin-left:2px; }
 .variants { color:var(--mute); font-size:15px; }
-.reading { font-size:22px; margin:2px 0; }
+.reading { font-size:28px; margin:0 0 2px; }
 .spoken { font-size:14px; color:var(--mute); }
 .spoken b { color:var(--fg); font-weight:600; }
-.meaning { font-size:22px; margin:10px 0; }
+.meaning { font-size:20px; margin:10px 0; }
 .sent { font-size:26px; margin:14px 0 2px; }
 .sent-py { font-size:15px; color:var(--mute); }
 .sent-en { font-size:17px; margin-top:4px; }
@@ -67,7 +67,6 @@ CSS = r"""
 .extra { font-size:14px; margin-top:10px; }
 .level { display:inline-block; font-size:12px; color:var(--mute); background:var(--chip); border-radius:99px;
   padding:1px 9px; margin-top:16px; }
-.credit { font-size:11px; color:var(--mute); margin-top:6px; }
 hr#answer { border:0; border-top:1px solid var(--line); margin:16px 0; }
 .zc { display:inline-flex; align-items:center; margin:0 1px; }
 .zc .zy { writing-mode:vertical-rl; text-orientation:upright; font-size:.36em; line-height:1.05; letter-spacing:0;
@@ -76,6 +75,21 @@ hr#answer { border:0; border-top:1px solid var(--line); margin:16px 0; }
 .pn { display:inline-block; }
 .d-root .zy, .d-root .zy-inline { display:none; }
 .d-root.show-zy .zy, .d-root.show-zy .zy-inline { display:inline; }
+.clip { display:flex; align-items:center; justify-content:center; gap:10px; margin:10px 0; }
+.clip-label { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--mute); background:var(--chip);
+  border-radius:99px; padding:2px 0; width:7.5em; }
+/* One look for Anki's replay button and ours */
+.clip .replay-button { margin:0; display:inline-flex; }
+.clip-btn { border:0; background:none; padding:0; line-height:0; cursor:pointer; }
+.card .clip .playImage { width:36px; height:36px; }
+.card .clip .playImage circle { fill:var(--chip); stroke:none; }
+.card .clip .playImage path { fill:var(--fg); transform:scale(.45); transform-origin:32px 32px; }
+.clip-btn + audio, .clip-word > .clip-btn { display:none; }
+/* AnkiWeb shows [sound:] as an <audio> player: hide it and show our button */
+@supports selector(:has(*)) {
+  .clip-word:has(audio):not(:has(.replay-button)) > .clip-btn { display:inline-flex; }
+  .clip-word:not(:has(.replay-button)) audio { display:none; }
+}
 .toggles { margin-top:18px; display:flex; gap:8px; justify-content:center; }
 .toggles button { font:inherit; font-size:14px; border:1px solid var(--line); background:transparent; color:var(--mute);
   border-radius:99px; padding:4px 14px; min-width:9em; }
@@ -95,10 +109,28 @@ JS = """<script>
 </script>"""
 
 
+# Word: [sound:], which Anki autoplays with its own replay button; on AnkiWeb our button stands in (CSS).
+# Sentence: an <audio> tag (see build.fields), which never autoplays; our button plays it.
+PLAY_SVG = ('<svg class="playImage" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"/>'
+            '<path d="M56.502,32.301l-37.502,20.101l0.329,-40.804l37.173,20.703Z"/></svg>')
+WORD_CLIP = (
+    '{{#WordAudio}}<div class="clip clip-word"><span class="clip-label">Word</span>'
+    '<button type="button" class="clip-btn tappable" aria-label="Play the word" '
+    'onclick="var a=this.parentNode.querySelector(\'audio\');a.currentTime=0;a.play()">' + PLAY_SVG + '</button>'
+    '{{WordAudio}}</div>{{/WordAudio}}'
+)
+SENTENCE_CLIP = (
+    '{{#SentenceAudio}}<div class="clip"><span class="clip-label">Sentence</span>'
+    '<button type="button" class="clip-btn tappable" aria-label="Play the example sentence" '
+    'onclick="var a=this.nextElementSibling;a.currentTime=0;a.play()">' + PLAY_SVG + '</button>'
+    '{{SentenceAudio}}</div>{{/SentenceAudio}}'
+)
+
+
 def _back(audio: bool) -> str:
-    """Answer side shared by all card types. Listening already plays both clips on its front."""
-    word_audio = "{{WordAudio}}" if audio else ""
-    sent_audio = "{{SentenceAudio}}" if audio else ""
+    """Answer side shared by all card types. Listening already has both clips on its front."""
+    word_audio = WORD_CLIP if audio else ""
+    sent_audio = SENTENCE_CLIP if audio else ""
     return f"""<hr id=answer>
 <div id="d-root" class="d-root">
   <div class="head zh" lang="zh-TW">{{{{HeadwordHTML}}}}{{{{#Sense}}}}<span class="sense">{{{{Sense}}}}</span>{{{{/Sense}}}}</div>
@@ -115,13 +147,12 @@ def _back(audio: bool) -> str:
   {{{{#Extra}}}}<div class="extra">{{{{Extra}}}}</div>{{{{/Extra}}}}
   <div class="toggles"><button id="btn-zy" class="tappable">注音 zhuyin</button></div>
   <div class="level">{{{{Level}}}} · {{{{Status}}}}</div>
-  {{{{#AudioCredit}}}}<div class="credit">{{{{AudioCredit}}}}</div>{{{{/AudioCredit}}}}
 </div>
 {JS}"""
 
 
 LISTENING_FRONT = (
-    '<div class="prompt">Listen</div>{{WordAudio}} {{SentenceAudio}}'
+    '<div class="prompt">Listen</div>' + WORD_CLIP + SENTENCE_CLIP +
     '{{^WordAudio}}<div class="noaudio">No audio yet. Read it instead:'
     '<div class="py">{{Pinyin}}</div>{{SentencePinyin}}</div>{{/WordAudio}}'
     '<div class="sub">What does it mean? Say it back out loud.</div>'
