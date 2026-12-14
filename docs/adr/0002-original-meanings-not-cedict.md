@@ -1,0 +1,3 @@
+# English meanings are written for this deck, not taken from CC-CEDICT
+
+Every other Taiwan deck we looked at uses CC-CEDICT glosses. These are verbose, lean toward mainland usage, list unrelated senses ("surname Yu"), and are CC BY-SA 4.0, so copying them would force the whole deck to be share-alike. We write a short meaning for each entry instead: one to three senses, matched to the sense TBCL teaches at that level and to how the word is used in Taiwan. CC-CEDICT and the MOE dictionaries (CC BY-ND) may be consulted to check a meaning, but their text is never copied into the deck. This keeps the deck licensable under CC BY. The cost is that we must draft about 13,000 meanings over time and keep their quality up ourselves.

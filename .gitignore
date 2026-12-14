@@ -1,0 +1,7 @@
+# Third-party downloads: local only (licenses unclear or files large)
+source/*
+!source/README.md
+# Build outputs and throwaway collections
+out/
+*.anki2
+__pycache__/
