@@ -2,8 +2,8 @@
 
 The reviewer and the user blind-tested 15 voices from ElevenLabs, Google Wavenet and Gemini TTS. The two chosen ones are ElevenLabs Voice Library voices:
 
-- **Neil Chuang** (male)
-- **Chen Mandarin Chinese** (female)
+- **Neil Chuang** (male), voice ID `auoHciLZJwKTwYUoRTYz`
+- **Chen Mandarin Chinese** (female), voice ID `4NQthjVhIGGVfL3Si000`
 
 Each note uses one of the two, alternating by note ID, so a learner hears both. Model: Eleven v4, default settings, normal speed.
 
