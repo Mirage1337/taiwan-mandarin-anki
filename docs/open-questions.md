@@ -157,7 +157,7 @@ Running list from the planning ("grill") session. Settled items move to an ADR o
 - ~~Supplement~~: a "Spoken Taiwan" supplement of about 50–150 conversational items ships from the first release.
   - Each item is placed in a TBCL level and tagged as supplement.
   - Claude drafts it from the research. The reviewer only reviews when asked; she isn't an active contributor.
-- ~~First release scope~~: TBCL levels 1–2* plus the supplement (about A1), released level by level. Level 1/1* goes public after its spot check.
+- ~~First release scope~~: release 1 = TBCL Level 1 + 1* plus supplement (pre-A1, about 400 entries). Release 2 = Level 2 + 2* (A1). Small steps, one level at a time.
 - ~~Reviewer role~~: occasional. She spot-checks and answers questions when the user asks, and is given no assigned tasks.
 
 - ~~Discoverability and naming~~ → [ADR 0005](adr/0005-deck-naming-tocfl-labels-on-tbcl-levels.md). Launch posts go to r/ChineseLanguage, r/Anki and the AnkiWeb forum. The GitHub repo gets the topics `anki-deck`, `zhuyin` and `tocfl`.
@@ -175,6 +175,12 @@ Running list from the planning ("grill") session. Settled items move to an ADR o
 - ~~Pinyin~~: shown on every answer side only. Nothing extra on the front.
 - ~~Voice test logistics~~: run in a separate thread. Candidates are ElevenLabs Starter, Google Cloud TTS and Azure Speech. The user creates the API keys.
 - ~~Card layout~~: the prototype v2 layout is approved after testing on Linux, AnkiDroid and AnkiWeb. Pinyin and the example sentence are always shown, zhuyin is the only toggle, and the Speaking card asks for the word with the English sentence as context.
+
+- ~~How supplement items are chosen~~:
+  - Candidates come from NAER's spoken-frequency data (CC BY), filtered by hand to everyday Taiwan conversation.
+  - The reviewer checks every supplement item.
+  - TBCL words that arrive too late are pulled forward as early entries, keeping their TBCL ID. Only words missing from TBCL become new `s###` notes.
+  - The user's own studying stays separate from building the deck: no suggestions are expected from them while they study.
 
 ## Open
 

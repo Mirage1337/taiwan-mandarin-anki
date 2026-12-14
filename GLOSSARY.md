@@ -71,3 +71,7 @@ _Avoid_: character card, recognition card
 **Spoken form**:
 TBCL's variant pronunciation (marked 變) showing how an entry actually sounds after tone changes or neutral tones, e.g. 一定 yīdìng → yídìng.
 _Avoid_: sandhi form, colloquial reading
+
+**Early entry**:
+A TBCL entry taught before its official level because learners need it sooner in speech (喔 is TBCL level 4 but taught in Level 1). It keeps its TBCL identity and level label.
+_Avoid_: promoted word, moved entry
