@@ -174,7 +174,7 @@ Running list from the planning ("grill") session. Settled items move to an ADR o
 
 - ~~Pinyin~~: shown on every answer side only. Nothing extra on the front.
 - ~~Voice test logistics~~: run in a separate thread. Candidates are ElevenLabs Starter, Google Cloud TTS and Azure Speech. The user creates the API keys.
-- ~~Deck preset~~: the package ships an opt-in preset "Taiwan Mandarin": 10 new/day, order gathered, siblings buried. Anki's default order would show all Listening cards of a level before any Speaking card.
+- ~~Deck preset~~: the package ships an opt-in preset "Taiwan Mandarin": 20 new cards/day (10 words; was 10, which gave 5 words), order gathered, siblings buried. Anki's default order would show all Listening cards of a level before any Speaking card.
 - ~~Field list and card types~~ → [ADR 0008](adr/0008-note-fields-and-card-types.md).
 - ~~Card layout~~: the prototype v2 layout is approved after testing on Linux, AnkiDroid and AnkiWeb. Pinyin and the example sentence are always shown, zhuyin is the only toggle, and the Speaking card asks for the word with the English sentence as context.
 
