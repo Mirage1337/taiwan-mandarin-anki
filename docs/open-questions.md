@@ -23,7 +23,7 @@ Running list from the planning ("grill") session. Settled items move to an ADR o
 - **MOE dictionaries:** CC BY-ND 3.0 TW. The text may not be modified, and the usage notes must be kept. They have no English. Usable for checking, but risky to ship verbatim inside a CC BY deck.
 - **CC-CEDICT:** CC BY-SA 4.0 (confirmed). Using its glosses would force the deck to be BY-SA.
 - **ElevenLabs:**
-  - Free plan: non-commercial only, and requires credit. That is incompatible with a CC BY or BY-SA deck.
+  - Free plan: non-commercial only, and requires credit.
   - Paid plan: commercial use allowed indefinitely.
   - A Taiwanese-accent voice is unverified.
 - **Azure zh-TW neural voices** (HsiaoChen, HsiaoYu, YunJhe): output may be used commercially on the paid tier only. Synthetic voice must be disclosed.

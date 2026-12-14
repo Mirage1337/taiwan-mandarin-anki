@@ -12,8 +12,8 @@
     pinyin: zhè shì wǒ māma de chē
     en: This is my mom**'s** car.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0019-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0019-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -28,8 +28,8 @@
     pinyin: nǐ shì lǎoshī ma
     en: '**Are** you a teacher?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0111-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0111-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -45,8 +45,8 @@
     en: I'll take **this one**.
   note: 'Put 個 between a number (or 這, 那, 幾) and a noun: 兩個人.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0033-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0033-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -61,8 +61,8 @@
     pinyin: wǒ xiànzài jiù qù
     en: I'll go **right** now.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0053-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0053-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -77,8 +77,8 @@
     pinyin: yī gè jiù hǎo
     en: 'Just **one**, thanks.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0160-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang (synthetic)'}
+    sentence: {file: t0160-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -93,8 +93,8 @@
     pinyin: zhè shì shénme
     en: 'What''s **this**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0174-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang (synthetic)'}
+    sentence: {file: t0174-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -109,8 +109,8 @@
     pinyin: wǒ bù hē kāfēi
     en: '**I** don''t drink coffee.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0137-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0137-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -125,8 +125,8 @@
     pinyin: wǒmen shì tóngxué
     en: '**We**''re classmates.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0138-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang (synthetic)'}
+    sentence: {file: t0138-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -141,8 +141,8 @@
     pinyin: zhèlǐ yǒu kāfēi ma
     en: '**Is there** any coffee here?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0165-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0165-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -157,8 +157,8 @@
     pinyin: nà shì shéi de shǒujī
     en: 'Whose phone is **that**?'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0079-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0079-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -2470,8 +2470,8 @@
     en: Sorry! — **That's OK.**
     dialogue: true
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0072-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang (synthetic)'}
+    sentence: {file: t0072-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   status: drafted
   changed: 2026-12-14
 
@@ -3195,8 +3195,8 @@
     en: 'Want to come along? — **Sure!**'
     dialogue: true
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s007-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s007-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14

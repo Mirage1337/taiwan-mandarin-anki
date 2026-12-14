@@ -563,8 +563,8 @@
     dialogue: true
   note: 'Taiwan''s everyday reply to 謝謝 and 對不起, more common than 不客氣.'
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s008-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang (synthetic)'}
+    sentence: {file: s008-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -1903,8 +1903,8 @@
     en: 'Are you tired? — **Not really.**'
     dialogue: true
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0865-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: t0865-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -4002,8 +4002,8 @@
     en: 'Are you OK? — I''m **fine**.'
     dialogue: true
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s009-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s009-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -4019,8 +4019,8 @@
     en: 'You''re going to Taiwan? — **Seriously?**'
     dialogue: true
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s017-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s017-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -4036,8 +4036,8 @@
     en: 'Is tomorrow OK? — **No problem!**'
     dialogue: true
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s025-word.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese (synthetic)'}
+    sentence: {file: s025-sentence.mp3, source: 'TTS: ElevenLabs, Neil Chuang and Chen Mandarin Chinese (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -4055,8 +4055,8 @@
     dialogue: true
   note: 美國 means the United States. 是喔 is a casual reaction to what someone just said.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: s026-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang (synthetic)'}
+    sentence: {file: s026-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
@@ -4074,8 +4074,8 @@
     dialogue: true
   note: In Taiwan you'll also hear 不會.
   audio:
-    word: {file: '', source: ''}
-    sentence: {file: '', source: ''}
+    word: {file: t0624-word.mp3, source: 'TTS: ElevenLabs, Neil Chuang (synthetic)'}
+    sentence: {file: t0624-sentence.mp3, source: 'TTS: ElevenLabs, Chen Mandarin Chinese and Neil Chuang (synthetic)'}
   review: full
   status: drafted
   changed: 2026-12-14
