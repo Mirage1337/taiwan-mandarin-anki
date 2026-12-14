@@ -2468,6 +2468,7 @@
     zh: 對不起！沒關係。
     pinyin: duìbùqǐ méi guānxì
     en: Sorry! — **That's OK.**
+    dialogue: true
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -3192,6 +3193,7 @@
     zh: 要不要一起去？好啊！
     pinyin: yào bù yào yīqǐ qù hǎo a
     en: 'Want to come along? — **Sure!**'
+    dialogue: true
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}

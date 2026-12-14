@@ -52,6 +52,7 @@ class Entry:
     spellings: list[str] = field(default_factory=list)
     target: str = ""                 # word to mark in the sentence, if not a form of the headword
     gloss: list[str] = field(default_factory=list)  # above-level words in the sentence, explained in the note
+    dialogue: bool = False           # two speakers: a line, then a reply (ADR 0010)
     note: str = ""
     word_audio: Clip = field(default_factory=Clip)
     sentence_audio: Clip = field(default_factory=Clip)
@@ -88,6 +89,7 @@ def parse_entry(d: dict, level: str, file: str) -> Entry:
             tbcl_no=tb.get("number"), tbcl_level=str(tb["level"]) if tb.get("level") is not None else None,
             sense=str(d.get("sense") or ""), spellings=[str(x) for x in d.get("spellings") or []],
             target=str(s.get("target") or ""), gloss=[str(x) for x in s.get("gloss") or []],
+            dialogue=bool(s.get("dialogue")),
             note=str(d.get("note") or ""),
             word_audio=_clip((d.get("audio") or {}).get("word")),
             sentence_audio=_clip((d.get("audio") or {}).get("sentence")),
@@ -141,6 +143,8 @@ def validate(e: Entry, draft_ok: bool = False) -> list[str]:
                 p.append("sentence en should mark the word with **…**")
             if not target_span(e):
                 p.append("sentence doesn't contain the word; set sentence.target")
+            if e.dialogue and (reply_start(e) is None or e.sentence_en.count(REPLY_EN) != 1):
+                p.append(f"dialogue needs two turns: zh split after 。！？, en split by {REPLY_EN!r}")
     for clip in (e.word_audio, e.sentence_audio):
         if clip.file and not (AUDIO / clip.file).is_file():
             p.append(f"audio file missing: audio/{clip.file}")
@@ -157,6 +161,30 @@ def target_span(e: Entry) -> tuple[int, int] | None:
         if c and i >= 0:
             return i, i + len(c)
     return None
+
+
+REPLY_EN = " — "   # separates the two turns of a dialogue in sentence.en
+
+
+def reply_start(e: Entry) -> int | None:
+    """Index in sentence_zh where a dialogue's reply begins: after the first 。！？ that has text after it."""
+    if not e.dialogue:
+        return None
+    m = re.search(r"[。！？]+(?=.)", e.sentence_zh)
+    return m.end() if m else None
+
+
+def turns(e: Entry) -> list[tuple[str, str]]:
+    """The sentence as spoken turns: (text, voice), voice "note" or "other" (ADR 0010).
+
+    One turn for a plain sentence. In a dialogue, the turn holding the note's word gets the note's voice."""
+    r = reply_start(e)
+    if r is None:
+        return [(e.sentence_zh, "note")]
+    span = target_span(e)
+    in_reply = bool(span) and span[0] >= r
+    return [(e.sentence_zh[:r], "other" if in_reply else "note"),
+            (e.sentence_zh[r:], "note" if in_reply else "other")]
 
 
 def load(data_dir: Path = DATA) -> list[Entry]:
@@ -211,6 +239,8 @@ def dump(entries: list[Entry], header: str) -> str:
             lines.append(f"    target: {_s(e.target)}")
         if e.gloss:
             lines.append(f"    gloss: [{', '.join(_s(x) for x in e.gloss)}]")
+        if e.dialogue:
+            lines.append("    dialogue: true")
         if e.note:
             lines.append(f"  note: {_s(e.note)}")
         lines.append("  audio:")

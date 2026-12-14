@@ -560,6 +560,7 @@
     zh: 謝謝你！不會。
     pinyin: xièxie nǐ bùhuì
     en: Thank you! — **No problem.**
+    dialogue: true
   note: 'Taiwan''s everyday reply to 謝謝 and 對不起, more common than 不客氣.'
   audio:
     word: {file: '', source: ''}
@@ -1900,6 +1901,7 @@
     zh: 你累嗎？還好。
     pinyin: nǐ lèi ma háihǎo
     en: 'Are you tired? — **Not really.**'
+    dialogue: true
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -3998,6 +4000,7 @@
     zh: 你還好嗎？我沒事。
     pinyin: nǐ hái hǎo ma wǒ méishì
     en: 'Are you OK? — I''m **fine**.'
+    dialogue: true
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -4013,7 +4016,8 @@
   sentence:
     zh: 你要去台灣？真的假的？
     pinyin: nǐ yào qù Táiwān zhēnde jiǎde
-    en: 'You''re going to Taiwan? **Seriously?**'
+    en: 'You''re going to Taiwan? — **Seriously?**'
+    dialogue: true
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -4029,7 +4033,8 @@
   sentence:
     zh: 明天可以嗎？沒問題！
     pinyin: míngtiān kěyǐ ma méi wèntí
-    en: 'Is tomorrow OK? **No problem!**'
+    en: 'Is tomorrow OK? — **No problem!**'
+    dialogue: true
   audio:
     word: {file: '', source: ''}
     sentence: {file: '', source: ''}
@@ -4045,8 +4050,9 @@
   sentence:
     zh: 我下個月去美國。是喔？
     pinyin: wǒ xià gè yuè qù Měiguó shì ō
-    en: 'I''m going to the US next month. **Oh, really?**'
+    en: 'I''m going to the US next month. — **Oh, really?**'
     gloss: [美國]
+    dialogue: true
   note: 美國 means the United States. 是喔 is a casual reaction to what someone just said.
   audio:
     word: {file: '', source: ''}
@@ -4064,7 +4070,8 @@
   sentence:
     zh: 謝謝！不客氣。
     pinyin: xièxie bù kèqì
-    en: Thanks! **You're welcome.**
+    en: Thanks! — **You're welcome.**
+    dialogue: true
   note: In Taiwan you'll also hear 不會.
   audio:
     word: {file: '', source: ''}

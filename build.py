@@ -69,10 +69,15 @@ def rich(text: str) -> str:
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", html.escape(text, quote=False))
 
 
-def annotate(text: str, syls: list, span=None) -> str:
-    """Characters with zhuyin beside each (prototype v2 markup)."""
+REPLY = '<br><span class="reply">—</span> '   # starts a dialogue's second turn (ADR 0010)
+
+
+def annotate(text: str, syls: list, span=None, brk=None) -> str:
+    """Characters with zhuyin beside each (prototype v2 markup). brk: index where a reply starts."""
     out, k = [], 0
     for i, ch in enumerate(text):
+        if i == brk:
+            out.append(REPLY)
         if readings.is_han(ch):
             cls = " t" if span and span[0] <= i < span[1] else ""
             out.append(f'<span class="zc{cls}"><span class="h">{ch}</span>'
@@ -83,14 +88,20 @@ def annotate(text: str, syls: list, span=None) -> str:
     return "".join(out)
 
 
-def mark_target(text: str, span) -> str:
-    if not span:
-        return html.escape(text)
-    a, b = span
-    return f'{html.escape(text[:a])}<span class="t">{html.escape(text[a:b])}</span>{html.escape(text[b:])}'
+def mark_target(text: str, span, brk=None) -> str:
+    out = []
+    for i, ch in enumerate(text):
+        if i == brk:
+            out.append(REPLY)
+        if span and i == span[0]:
+            out.append('<span class="t">')
+        out.append(html.escape(ch))
+        if span and i == span[1] - 1:
+            out.append("</span>")
+    return "".join(out)
 
 
-def sentence_pinyin(zh: str, pinyin: str, span) -> str:
+def sentence_pinyin(zh: str, pinyin: str, span, brk=None) -> str:
     """Pinyin words with the sentence's punctuation, first letter capitalized, target word in bold."""
     words = readings.parse(pinyin, readings.han_count(zh))
     tokens = [t for t in re.split(r"[\s,.!?;:]+", pinyin) if t]
@@ -104,13 +115,16 @@ def sentence_pinyin(zh: str, pinyin: str, span) -> str:
             left -= 1
         elif ch in PUNCT and out:
             out[-1][0] += PUNCT[ch]
-    parts = []
+    cap = lambda s: re.sub(r"^(<b>)?([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])",
+                           lambda m: (m.group(1) or "") + m.group(2).upper(), s)
+    turns = [[]]
     for text, a, b in out:
         if span and a < span[1] and span[0] < b:
             text = f"<b>{text}</b>"
-        parts.append(text)
-    s = " ".join(parts)
-    return re.sub(r"^(<b>)?([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü])", lambda m: (m.group(1) or "") + m.group(2).upper(), s)
+        if a == brk:
+            turns.append([])
+        turns[-1].append(text)
+    return REPLY.join(cap(" ".join(t)) for t in turns)
 
 
 def variants_html(e: entries.Entry) -> str:
@@ -151,6 +165,7 @@ def fields(e: entries.Entry, media: dict) -> dict:
     n = readings.han_count(head.zh)
     first = head.pinyin.split(" / ")[0]
     span = entries.target_span(e)
+    brk = entries.reply_start(e)
     syls = readings.syllables(e.sentence_pinyin, readings.han_count(e.sentence_zh))
     return {
         "ID": e.id,
@@ -163,10 +178,10 @@ def fields(e: entries.Entry, media: dict) -> dict:
         "SpokenZhuyin": readings.to_zhuyin(head.spoken, n) if head.spoken else "",
         "HeadwordHTML": annotate(head.zh, readings.syllables(first, n)),
         "Meaning": rich(e.meaning),
-        "Sentence": mark_target(e.sentence_zh, span),
-        "SentenceHTML": annotate(e.sentence_zh, syls, span),
-        "SentencePinyin": sentence_pinyin(e.sentence_zh, e.sentence_pinyin, span),
-        "SentenceMeaning": rich(e.sentence_en),
+        "Sentence": mark_target(e.sentence_zh, span, brk),
+        "SentenceHTML": annotate(e.sentence_zh, syls, span, brk),
+        "SentencePinyin": sentence_pinyin(e.sentence_zh, e.sentence_pinyin, span, brk),
+        "SentenceMeaning": rich(e.sentence_en).replace(entries.REPLY_EN, REPLY) if e.dialogue else rich(e.sentence_en),
         "Note": rich(e.note),
         "WordAudio": f"[sound:{media['word']}]" if "word" in media else "",
         "SentenceAudio": f"[sound:{media['sentence']}]" if "sentence" in media else "",

@@ -19,6 +19,7 @@ One file per level (ADR 0007). File order is study order (spoken frequency).
     en: How old is your **dad**?
     target: 個                  # optional: word to mark, if not a form above
     gloss: [外人]               # optional: above-level words, explained in note
+    dialogue: true             # optional: a line and a reply, two voices (ADR 0010)
   note: ''
   audio:
     word: {file: '', source: ''}      # file under audio/, e.g. "TTS: <service> <voice>"
