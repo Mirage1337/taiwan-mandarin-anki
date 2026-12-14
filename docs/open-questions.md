@@ -174,9 +174,9 @@ Running list from the planning ("grill") session. Settled items move to an ADR o
 
 - ~~Pinyin~~: shown on every answer side only. Nothing extra on the front.
 - ~~Voice test logistics~~: run in a separate thread. Candidates are ElevenLabs Starter, Google Cloud TTS and Azure Speech. The user creates the API keys.
+- ~~Card layout~~: the prototype v2 layout is approved after testing on Linux, AnkiDroid and AnkiWeb. Pinyin and the example sentence are always shown, zhuyin is the only toggle, and the Speaking card asks for the word with the English sentence as context.
 
 ## Open
 
-1. **Prototype v2 device check.** The user tests the layout and zhuyin toggle on Linux, AnkiDroid and AnkiWeb. The Speaking design (say the word, English sentence as context) is settled via Q21.
-3. **Voice blind test.** Candidates: Google cmn-TW, Azure zh-TW (paid tier), ElevenLabs (paid, if a Taiwanese voice exists). The reviewer picks blind. Needs API accounts.
-4. **Freeze the field list** before the first public release. This is a build-phase task.
+1. **Voice blind test.** Running in a separate thread. The reviewer picks blind.
+2. **Freeze the field list** before the first public release. This is a build-phase task.
