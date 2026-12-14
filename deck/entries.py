@@ -15,6 +15,8 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 AUDIO = Path(__file__).resolve().parent.parent / "audio"
 KINDS = ("tbcl", "early", "supplement")
 STATUSES = ("drafted", "spot-checked", "reviewed")
+VOICES = ("Neil Chuang", "Chen Mandarin Chinese")   # ADR 0009
+SYNTHETIC = "(synthetic)"
 
 
 def level_file(level: str) -> Path:
@@ -145,11 +147,27 @@ def validate(e: Entry, draft_ok: bool = False) -> list[str]:
                 p.append("sentence doesn't contain the word; set sentence.target")
             if e.dialogue and (reply_start(e) is None or e.sentence_en.count(REPLY_EN) != 1):
                 p.append(f"dialogue needs two turns: zh split after 。！？, en split by {REPLY_EN!r}")
-    for clip in (e.word_audio, e.sentence_audio):
+    for kind, clip in (("word", e.word_audio), ("sentence", e.sentence_audio)):
         if clip.file and not (AUDIO / clip.file).is_file():
             p.append(f"audio file missing: audio/{clip.file}")
         if clip.file and not clip.source:
             p.append(f"audio {clip.file} has no source")
+        p += [f"{kind} audio source: {x}" for x in source_problems(clip.source, kind == "sentence" and e.dialogue)]
+    return p
+
+
+def source_problems(source: str, dialogue: bool = False) -> list[str]:
+    """A TTS source names its voice (both, for a dialogue) and says it is synthetic (ADR 0009, 0010)."""
+    if not source.startswith("TTS"):
+        return []
+    p = []
+    named = [v for v in VOICES if v in source]
+    if dialogue and len(named) < len(VOICES):
+        p.append(f"a dialogue names both voices: {', '.join(VOICES)}")
+    elif not named:
+        p.append(f"TTS source names no voice ({', '.join(VOICES)})")
+    if SYNTHETIC not in source:
+        p.append(f"TTS source should say {SYNTHETIC!r}")
     return p
 
 

@@ -1,6 +1,6 @@
 """Build the deck (.apkg) from data/*.yaml with the official anki package.
 
-    python -I build.py [--version 1.0.0] [--out out] [--keep-going]
+    python -I build.py [--version 1.0.0] [--out out] [--keep-going] [--require-audio]
 
 Never point this at a real Anki profile: it writes a throwaway collection in --out.
 """
@@ -211,6 +211,16 @@ def check(es, verbose=False) -> int:
     return bad
 
 
+def missing_audio(es) -> list[str]:
+    """Entries without a word or sentence clip, one line each. Release builds require none (--require-audio)."""
+    out = []
+    for e in es:
+        gone = [k for k, c in (("word", e.word_audio), ("sentence", e.sentence_audio)) if not c.file]
+        if gone:
+            out.append(f"{e.file} {e.id} {e.headword}: no {' or '.join(gone)} audio")
+    return out
+
+
 def make_notetype(col):
     mm = col.models
     m = mm.new(notetype.NAME)
@@ -319,6 +329,7 @@ def main():
     ap.add_argument("--out", type=Path, default=ROOT / "out")
     ap.add_argument("--keep-going", action="store_true", help="build even if checks fail (test builds only)")
     ap.add_argument("--check", action="store_true", help="run the checks only")
+    ap.add_argument("--require-audio", action="store_true", help="fail if any entry lacks audio (release builds)")
     ap.add_argument("--verbose", action="store_true", help="also list words accepted by splitting")
     a = ap.parse_args()
 
@@ -327,6 +338,11 @@ def main():
                  f"{notetype.current_hash()!r}.")
     es = entries.load()
     bad = check(es, a.verbose)
+    if a.require_audio:
+        missing = missing_audio(es)
+        for m in missing:
+            print(m)
+        bad += len(missing)
     print(f"{len(es)} entries, {bad} problems")
     if a.check:
         sys.exit(1 if bad else 0)

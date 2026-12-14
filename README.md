@@ -14,7 +14,7 @@ A free Anki deck for **speaking and listening** to Taiwan Mandarin (華語), wit
 
 ```
 python3 -m venv .venv && .venv/bin/pip install anki==26.11 PyYAML
-.venv/bin/python -I build.py --version 1.0.0     # writes out/taiwan-mandarin-1.0.0.apkg
+.venv/bin/python -I build.py --version 1.0.0 --require-audio   # writes out/taiwan-mandarin-1.0.0.apkg
 ```
 
 Content CC BY-SA 4.0, code MIT (ADR 0003).
