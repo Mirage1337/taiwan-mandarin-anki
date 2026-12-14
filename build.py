@@ -48,7 +48,7 @@ READING_DESCRIPTION = (
 PRESET_NAME = "Taiwan Mandarin"
 # Opt-in: Anki imports presets only if the user ticks "Import any deck presets".
 PRESET = {
-    "new": {"perDay": 10, "bury": True},   # 10 notes' first cards a day; a note's other card waits a day
+    "new": {"perDay": 20, "bury": True},   # 20 new cards = 10 new words a day: buried siblings fill the next day
     "rev": {"bury": True},
     "buryInterdayLearning": True,
     "newGatherPriority": 0,                 # deck order (= our frequency order)
