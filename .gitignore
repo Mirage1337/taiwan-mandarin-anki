@@ -5,3 +5,4 @@ source/*
 out/
 *.anki2
 __pycache__/
+.venv/

@@ -1,0 +1,3157 @@
+# Level 1: TBCL 2026 第1級 entries, plus early entries and supplement placed here.
+# Schema: data/README.md
+
+- id: t0019
+  kind: tbcl
+  tbcl: {number: 19, level: '1'}
+  forms:
+  - {zh: 的, pinyin: de}
+  meaning: '(particle) ''s, of; links a description to a noun'
+  sentence:
+    zh: 這是我媽媽的車。
+    pinyin: zhè shì wǒ māma de chē
+    en: This is my **mom's** car.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0111
+  kind: tbcl
+  tbcl: {number: 111, level: '1'}
+  forms:
+  - {zh: 是, pinyin: shì}
+  meaning: 'to be (am, is, are)'
+  sentence:
+    zh: 你是老師嗎？
+    pinyin: nǐ shì lǎoshī ma
+    en: '**Are** you a teacher?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0033
+  kind: tbcl
+  tbcl: {number: 33, level: '1'}
+  forms:
+  - {zh: 個, pinyin: gè}
+  meaning: measure word for people and most things
+  sentence:
+    zh: 我要這個。
+    pinyin: wǒ yào zhè gè
+    en: I'll take **this one**.
+  note: 'Put 個 between a number (or 這, 那, 幾) and a noun: 兩個人.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0053
+  kind: tbcl
+  tbcl: {number: 53, level: '1'}
+  forms:
+  - {zh: 就, pinyin: jiù}
+  meaning: 'right away, then; exactly, just'
+  sentence:
+    zh: 我現在就去。
+    pinyin: wǒ xiànzài jiù qù
+    en: I'll go **right** now.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0160
+  kind: tbcl
+  tbcl: {number: 160, level: '1'}
+  forms:
+  - {zh: 一, pinyin: yī}
+  meaning: one
+  sentence:
+    zh: 一個就好。
+    pinyin: yī gè jiù hǎo
+    en: 'Just **one**, thanks.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0174
+  kind: tbcl
+  tbcl: {number: 174, level: '1'}
+  forms:
+  - {zh: 這, pinyin: zhè}
+  meaning: this
+  sentence:
+    zh: 這是什麼？
+    pinyin: zhè shì shénme
+    en: 'What''s **this**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0137
+  kind: tbcl
+  tbcl: {number: 137, level: '1'}
+  forms:
+  - {zh: 我, pinyin: wǒ}
+  meaning: 'I, me'
+  sentence:
+    zh: 我不喝咖啡。
+    pinyin: wǒ bù hē kāfēi
+    en: '**I** don''t drink coffee.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0138
+  kind: tbcl
+  tbcl: {number: 138, level: '1'}
+  forms:
+  - {zh: 我們, pinyin: wǒmen}
+  meaning: 'we, us'
+  sentence:
+    zh: 我們是同學。
+    pinyin: wǒmen shì tóngxué
+    en: '**We**''re classmates.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0165
+  kind: tbcl
+  tbcl: {number: 165, level: '1'}
+  forms:
+  - {zh: 有, pinyin: yǒu}
+  meaning: 'to have; there is, there are'
+  sentence:
+    zh: 這裡有咖啡嗎？
+    pinyin: zhèlǐ yǒu kāfēi ma
+    en: '**Is there** any coffee here?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0079
+  kind: tbcl
+  tbcl: {number: 79, level: '1'}
+  forms:
+  - {zh: 那, pinyin: nà}
+  meaning: 'that; (at the start) then, in that case'
+  sentence:
+    zh: 那是誰的手機？
+    pinyin: nà shì shéi de shǒujī
+    en: 'Whose phone is **that**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0085
+  kind: tbcl
+  tbcl: {number: 85, level: '1'}
+  forms:
+  - {zh: 你, pinyin: nǐ}
+  meaning: you
+  sentence:
+    zh: 你喜歡這個嗎？
+    pinyin: nǐ xǐhuān zhè gè ma
+    en: 'Do **you** like it?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0008
+  kind: tbcl
+  tbcl: {number: 8, level: '1'}
+  forms:
+  - {zh: 不, pinyin: bù}
+  meaning: 'not, no'
+  sentence:
+    zh: 我不知道。
+    pinyin: wǒ bù zhīdào
+    en: I **don't** know.
+  note: '不 turns 2nd tone before a 4th tone: 不是 búshì.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0158
+  kind: tbcl
+  tbcl: {number: 158, level: '1'}
+  forms:
+  - {zh: 要, pinyin: yào}
+  meaning: 'to want; will, going to; need to'
+  sentence:
+    zh: 你要不要喝茶？
+    pinyin: nǐ yào bù yào hē chá
+    en: 'Do you **want** some tea?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0123
+  kind: tbcl
+  tbcl: {number: 123, level: '1'}
+  forms:
+  - {zh: 他, pinyin: tā}
+  meaning: 'he, him'
+  sentence:
+    zh: 他是我哥哥。
+    pinyin: tā shì wǒ gēge
+    en: '**He**''s my older brother.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0159
+  kind: tbcl
+  tbcl: {number: 159, level: '1'}
+  forms:
+  - {zh: 也, pinyin: yě}
+  meaning: 'also, too'
+  sentence:
+    zh: 我也要一個。
+    pinyin: wǒ yě yào yī gè
+    en: I want one **too**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0024
+  kind: tbcl
+  tbcl: {number: 24, level: '1'}
+  forms:
+  - {zh: 都, pinyin: dōu}
+  meaning: 'all, both'
+  sentence:
+    zh: 我們都是學生。
+    pinyin: wǒmen dōu shì xuéshēng
+    en: We're **all** students.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0043
+  kind: tbcl
+  tbcl: {number: 43, level: '1'}
+  forms:
+  - {zh: 很, pinyin: hěn}
+  meaning: very; (often just links a subject and an adjective)
+  sentence:
+    zh: 今天很熱。
+    pinyin: jīntiān hěn rè
+    en: It's **really** hot today.
+  note: 'Before an adjective, 很 is often just a link, not "very".'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0025
+  kind: tbcl
+  tbcl: {number: 25, level: '1'}
+  forms:
+  - {zh: 對, pinyin: duì}
+  meaning: 'right, correct; to, toward'
+  sentence:
+    zh: 對，我是台灣人。
+    pinyin: duì wǒ shì Táiwānrén
+    en: '**Right**, I''m Taiwanese.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0041
+  kind: tbcl
+  tbcl: {number: 41, level: '1'}
+  sense: '1'
+  forms:
+  - {zh: 好, pinyin: hǎo}
+  meaning: good; well; OK
+  sentence:
+    zh: 好，我知道了。
+    pinyin: hǎo wǒ zhīdào le
+    en: '**OK**, got it.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0061
+  kind: tbcl
+  tbcl: {number: 61, level: '1'}
+  forms:
+  - {zh: 來, pinyin: lái}
+  meaning: to come
+  sentence:
+    zh: 你什麼時候來？
+    pinyin: nǐ shénme shíhòu lái
+    en: 'When are you **coming**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0119
+  kind: tbcl
+  tbcl: {number: 119, level: '1'}
+  forms:
+  - {zh: 說, pinyin: shuō}
+  meaning: 'to say, to speak'
+  sentence:
+    zh: 你說什麼？
+    pinyin: nǐ shuō shénme
+    en: 'What did you **say**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0059
+  kind: tbcl
+  tbcl: {number: 59, level: '1'}
+  forms:
+  - {zh: 可以, pinyin: kěyǐ}
+  meaning: 'can, may (be allowed to)'
+  sentence:
+    zh: 我可以坐這裡嗎？
+    pinyin: wǒ kěyǐ zuò zhèlǐ ma
+    en: '**Can** I sit here?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0098
+  kind: tbcl
+  tbcl: {number: 98, level: '1'}
+  forms:
+  - {zh: 去, pinyin: qù}
+  meaning: to go
+  sentence:
+    zh: 你明天去學校嗎？
+    pinyin: nǐ míngtiān qù xuéxiào ma
+    en: 'Are you **going** to school tomorrow?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0112
+  kind: tbcl
+  tbcl: {number: 112, level: '1'}
+  forms:
+  - {zh: 時候, pinyin: shíhòu}
+  meaning: 'time, moment (when …)'
+  sentence:
+    zh: 你什麼時候去台灣？
+    pinyin: nǐ shénme shíhòu qù Táiwān
+    en: '**When** are you going to Taiwan?'
+  note: 什麼時候 = when.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0181
+  kind: tbcl
+  tbcl: {number: 181, level: '1'}
+  forms:
+  - {zh: 做, pinyin: zuò}
+  meaning: 'to do, to make'
+  sentence:
+    zh: 這是我做的。
+    pinyin: zhè shì wǒ zuò de
+    en: I **made** this.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0101
+  kind: tbcl
+  tbcl: {number: 101, level: '1'}
+  forms:
+  - {zh: 人, pinyin: rén}
+  meaning: 'person, people'
+  sentence:
+    zh: 這個人是誰？
+    pinyin: zhè gè rén shì shéi
+    en: 'Who''s this **person**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0074
+  kind: tbcl
+  tbcl: {number: 74, level: '1'}
+  forms:
+  - {zh: 沒有, pinyin: méiyǒu}
+  meaning: to not have; there isn't; didn't
+  sentence:
+    zh: 我沒有時間。
+    pinyin: wǒ méiyǒu shíjiān
+    en: I **don't have** time.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0057
+  kind: tbcl
+  tbcl: {number: 57, level: '1'}
+  sense: '1'
+  forms:
+  - {zh: 看, pinyin: kàn}
+  meaning: 'to look at, to watch, to read'
+  sentence:
+    zh: 你看這個。
+    pinyin: nǐ kàn zhè gè
+    en: '**Look** at this.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0105
+  kind: tbcl
+  tbcl: {number: 105, level: '1'}
+  forms:
+  - {zh: 上, pinyin: shàng}
+  meaning: 'on, above; to get on; last (week, month)'
+  sentence:
+    zh: 我們上車吧。
+    pinyin: wǒmen shàng chē ba
+    en: Let's **get in** the car.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0127
+  kind: tbcl
+  tbcl: {number: 127, level: '1'}
+  forms:
+  - {zh: 他們, pinyin: tāmen}
+  meaning: 'they, them'
+  sentence:
+    zh: 他們今天不來。
+    pinyin: tāmen jīntiān bù lái
+    en: '**They**''re not coming today.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0109
+  kind: tbcl
+  tbcl: {number: 109, level: '1'}
+  forms:
+  - {zh: 什麼, pinyin: shénme}
+  spellings: [甚麼]
+  meaning: what
+  sentence:
+    zh: 你想吃什麼？
+    pinyin: nǐ xiǎng chī shénme
+    en: '**What** do you want to eat?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0017
+  kind: tbcl
+  tbcl: {number: 17, level: '1'}
+  forms:
+  - {zh: 到, pinyin: dào}
+  meaning: 'to arrive, to get to; to, until'
+  sentence:
+    zh: 我到家了。
+    pinyin: wǒ dào jiā le
+    en: I **got** home.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0122
+  kind: tbcl
+  tbcl: {number: 122, level: '1'}
+  forms:
+  - {zh: 她, pinyin: tā}
+  meaning: 'she, her'
+  sentence:
+    zh: 她是我的老師。
+    pinyin: tā shì wǒ de lǎoshī
+    en: '**She**''s my teacher.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0142
+  kind: tbcl
+  tbcl: {number: 142, level: '1'}
+  forms:
+  - {zh: 現在, pinyin: xiànzài}
+  meaning: now
+  sentence:
+    zh: 我們現在去吧。
+    pinyin: wǒmen xiànzài qù ba
+    en: Let's go **now**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0164
+  kind: tbcl
+  tbcl: {number: 164, level: '1'}
+  forms:
+  - {zh: 用, pinyin: yòng}
+  meaning: to use
+  sentence:
+    zh: 我可以用你的手機嗎？
+    pinyin: wǒ kěyǐ yòng nǐ de shǒujī ma
+    en: 'Can I **use** your phone?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0013
+  kind: tbcl
+  tbcl: {number: 13, level: '1'}
+  forms:
+  - {zh: 大, pinyin: dà}
+  meaning: 'big, large; old(er)'
+  sentence:
+    zh: 你的手機好大。
+    pinyin: nǐ de shǒujī hǎo dà
+    en: Your phone is so **big**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0016
+  kind: tbcl
+  tbcl: {number: 16, level: '1'}
+  forms:
+  - {zh: 大家, pinyin: dàjiā}
+  meaning: everyone
+  sentence:
+    zh: 大家都來了。
+    pinyin: dàjiā dōu lái le
+    en: '**Everyone**''s here.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0084
+  kind: tbcl
+  tbcl: {number: 84, level: '1'}
+  forms:
+  - {zh: 呢, pinyin: ne}
+  meaning: '(question particle) and…?, what about…?'
+  sentence:
+    zh: 我很好，你呢？
+    pinyin: wǒ hěn hǎo nǐ ne
+    en: 'I''m good, **and you**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0068
+  kind: tbcl
+  tbcl: {number: 68, level: '1'}
+  forms:
+  - {zh: 嗎, pinyin: ma}
+  meaning: (turns a sentence into a yes/no question)
+  sentence:
+    zh: 你喝咖啡嗎？
+    pinyin: nǐ hē kāfēi ma
+    en: '**Do** you drink coffee?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0087
+  kind: tbcl
+  tbcl: {number: 87, level: '1'}
+  forms:
+  - {zh: 年, pinyin: nián}
+  meaning: year
+  sentence:
+    zh: 我學中文一年了。
+    pinyin: wǒ xué zhōngwén yī nián le
+    en: I've been learning Chinese for a **year**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0058
+  kind: tbcl
+  tbcl: {number: 58, level: '1'}
+  forms:
+  - {zh: 可能, pinyin: kěnéng}
+  meaning: 'maybe, might; possible'
+  sentence:
+    zh: 他可能不來。
+    pinyin: tā kěnéng bù lái
+    en: He **might** not come.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0176
+  kind: tbcl
+  tbcl: {number: 176, level: '1'}
+  forms:
+  - {zh: 知道, pinyin: zhīdào}
+  meaning: to know (a fact)
+  sentence:
+    zh: 你知道他是誰嗎？
+    pinyin: nǐ zhīdào tā shì shéi ma
+    en: 'Do you **know** who he is?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0011
+  kind: tbcl
+  tbcl: {number: 11, level: '1'}
+  forms:
+  - {zh: 吃, pinyin: chī}
+  meaning: to eat
+  sentence:
+    zh: 這個可以吃嗎？
+    pinyin: zhè gè kěyǐ chī ma
+    en: 'Can you **eat** this?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0140
+  kind: tbcl
+  tbcl: {number: 140, level: '1'}
+  forms:
+  - {zh: 想, pinyin: xiǎng}
+  meaning: 'to want to, would like to; to think; to miss'
+  sentence:
+    zh: 我想去台灣。
+    pinyin: wǒ xiǎng qù Táiwān
+    en: I **want** to go to Taiwan.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0065
+  kind: tbcl
+  tbcl: {number: 65, level: '1'}
+  forms:
+  - {zh: 兩, pinyin: liǎng}
+  meaning: two (before a measure word)
+  sentence:
+    zh: 我要兩個。
+    pinyin: wǒ yào liǎng gè
+    en: I'd like **two**.
+  note: 'Use 兩, not 二, before a measure word: 兩個.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0035
+  kind: tbcl
+  tbcl: {number: 35, level: '1'}
+  forms:
+  - {zh: 給, pinyin: gěi}
+  meaning: 'to give; for, to'
+  sentence:
+    zh: 這個給你。
+    pinyin: zhè gè gěi nǐ
+    en: This is **for** you.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0023
+  kind: tbcl
+  tbcl: {number: 23, level: '1'}
+  forms:
+  - {zh: 東西, pinyin: dōngxi}
+  meaning: 'thing, stuff'
+  sentence:
+    zh: 我去買個東西。
+    pinyin: wǒ qù mǎi gè dōngxi
+    en: I'm going to buy **something**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t1652
+  kind: early
+  tbcl: {number: 1652, level: '4'}
+  spoken_rank: 89
+  forms:
+  - {zh: 喔, pinyin: ō}
+  meaning: oh! (noticing); (at the end) friendly reminder
+  sentence:
+    zh: 喔，對不起！
+    pinyin: ō duìbùqǐ
+    en: '**Oh**, sorry!'
+  note: 'At the end of a sentence, 喔 makes it friendlier or warns: 很熱喔 "it''s hot, careful".'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0088
+  kind: tbcl
+  tbcl: {number: 88, level: '1'}
+  forms:
+  - {zh: 你們, pinyin: nǐmen}
+  meaning: 'you (plural), you guys'
+  sentence:
+    zh: 你們是同學嗎？
+    pinyin: nǐmen shì tóngxué ma
+    en: 'Are **you guys** classmates?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0063
+  kind: tbcl
+  tbcl: {number: 63, level: '1'}
+  forms:
+  - {zh: 老師, pinyin: lǎoshī}
+  meaning: teacher
+  sentence:
+    zh: 我們老師很好。
+    pinyin: wǒmen lǎoshī hěn hǎo
+    en: Our **teacher** is really nice.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0086
+  kind: tbcl
+  tbcl: {number: 86, level: '1'}
+  forms:
+  - {zh: 妳, pinyin: nǐ}
+  meaning: you (to a woman or girl)
+  sentence:
+    zh: 妳是老師嗎？
+    pinyin: nǐ shì lǎoshī ma
+    en: 'Are **you** a teacher?'
+  note: Taiwan writes 妳 when talking to a woman. It sounds the same as 你.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0128
+  kind: tbcl
+  tbcl: {number: 128, level: '1'}
+  forms:
+  - {zh: 天, pinyin: tiān}
+  meaning: day; sky
+  sentence:
+    zh: 我們要去三天。
+    pinyin: wǒmen yào qù sān tiān
+    en: We're going for three **days**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0039
+  kind: tbcl
+  tbcl: {number: 39, level: '1'}
+  sense: '1'
+  forms:
+  - {zh: 和, pinyin: hé / hàn}
+  meaning: 'and, with'
+  sentence:
+    zh: 我和我媽媽一起去。
+    pinyin: wǒ hé wǒ māma yīqǐ qù
+    en: I'm going **with** my mom.
+  note: 'In Taiwan, 和 is often said hàn. In speech, 跟 is more common.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0172
+  kind: tbcl
+  tbcl: {number: 172, level: '1'}
+  forms:
+  - {zh: 怎麼, pinyin: zěnme}
+  meaning: how; how come
+  sentence:
+    zh: 這個怎麼用？
+    pinyin: zhè gè zěnme yòng
+    en: '**How** do you use this?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0143
+  kind: tbcl
+  tbcl: {number: 143, level: '1'}
+  forms:
+  - {zh: 小, pinyin: xiǎo}
+  meaning: 'small, little; young'
+  sentence:
+    zh: 這個太小了。
+    pinyin: zhè gè tài xiǎo le
+    en: This one's too **small**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0027
+  kind: tbcl
+  tbcl: {number: 27, level: '1'}
+  forms:
+  - {zh: 多, pinyin: duō}
+  meaning: 'many, much; more'
+  sentence:
+    zh: 他有很多朋友。
+    pinyin: tā yǒu hěn duō péngyǒu
+    en: He has **a lot of** friends.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0047
+  kind: tbcl
+  tbcl: {number: 47, level: '1'}
+  forms:
+  - {zh: 家, pinyin: jiā}
+  meaning: 'home, family; (measure word for shops)'
+  sentence:
+    zh: 你家很大。
+    pinyin: nǐ jiā hěn dà
+    en: Your **home** is big.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0052
+  kind: tbcl
+  tbcl: {number: 52, level: '1'}
+  forms:
+  - {zh: 今天, pinyin: jīntiān}
+  meaning: today
+  sentence:
+    zh: 我今天不想去。
+    pinyin: wǒ jīntiān bù xiǎng qù
+    en: I don't want to go **today**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0070
+  kind: tbcl
+  tbcl: {number: 70, level: '1'}
+  forms:
+  - {zh: 媽媽, pinyin: māma}
+  - {zh: 媽, pinyin: mā}
+  meaning: 'mom, mother'
+  sentence:
+    zh: 我媽媽是老師。
+    pinyin: wǒ māma shì lǎoshī
+    en: My **mom** is a teacher.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0071
+  kind: tbcl
+  tbcl: {number: 71, level: '1'}
+  forms:
+  - {zh: 沒, pinyin: méi}
+  meaning: not (have); didn't
+  sentence:
+    zh: 我沒錢了。
+    pinyin: wǒ méi qián le
+    en: I'm **out of** money.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0136
+  kind: tbcl
+  tbcl: {number: 136, level: '1'}
+  forms:
+  - {zh: 問題, pinyin: wèntí}
+  meaning: question; problem
+  sentence:
+    zh: 沒問題，我來。
+    pinyin: méi wèntí wǒ lái
+    en: 'No **problem**, I''ll do it.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0113
+  kind: tbcl
+  tbcl: {number: 113, level: '1'}
+  forms:
+  - {zh: 時間, pinyin: shíjiān}
+  meaning: time (an amount of time)
+  sentence:
+    zh: 我沒有時間吃飯。
+    pinyin: wǒ méiyǒu shíjiān chīfàn
+    en: I don't have **time** to eat.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0124
+  kind: tbcl
+  tbcl: {number: 124, level: '1'}
+  forms:
+  - {zh: 太, pinyin: tài}
+  meaning: 'too (much); so, really'
+  sentence:
+    zh: 今天太熱了。
+    pinyin: jīntiān tài rè le
+    en: It's **too** hot today.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0038
+  kind: tbcl
+  tbcl: {number: 38, level: '1'}
+  forms:
+  - {zh: 孩子, pinyin: háizi}
+  meaning: child; son or daughter
+  sentence:
+    zh: 你的孩子幾歲？
+    pinyin: nǐ de háizi jǐ suì
+    en: 'How old is your **child**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0036
+  kind: tbcl
+  tbcl: {number: 36, level: '1'}
+  forms:
+  - {zh: 工作, pinyin: gōngzuò}
+  meaning: 'work, job; to work'
+  sentence:
+    zh: 你做什麼工作？
+    pinyin: nǐ zuò shénme gōngzuò
+    en: 'What do you do for **work**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0134
+  kind: tbcl
+  tbcl: {number: 134, level: '1'}
+  forms:
+  - {zh: 位, pinyin: wèi}
+  meaning: (polite measure word for people)
+  sentence:
+    zh: 請問幾位？
+    pinyin: qǐngwèn jǐ wèi
+    en: 'How many **people**, please?'
+  note: Restaurant staff ask 幾位 when you come in.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: s003
+  kind: supplement
+  spoken_rank: 132
+  forms:
+  - {zh: 不要, pinyin: bùyào, spoken: búyào}
+  meaning: don't; don't want
+  sentence:
+    zh: 我不要這個。
+    pinyin: wǒ bùyào zhè gè
+    en: I **don't want** this one.
+  note: '不要 + verb means "don''t": 不要走 "don''t go".'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0117
+  kind: tbcl
+  tbcl: {number: 117, level: '1'}
+  forms:
+  - {zh: 水, pinyin: shuǐ}
+  meaning: water
+  sentence:
+    zh: 我要水，謝謝。
+    pinyin: wǒ yào shuǐ xièxie
+    en: '**Water**, please.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0175
+  kind: tbcl
+  tbcl: {number: 175, level: '1'}
+  forms:
+  - {zh: 這裡, pinyin: zhèlǐ}
+  spellings: [這裏]
+  meaning: here
+  sentence:
+    zh: 這裡可以用手機嗎？
+    pinyin: zhèlǐ kěyǐ yòng shǒujī ma
+    en: 'Can I use my phone **here**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: s002
+  kind: supplement
+  spoken_rank: 142
+  forms:
+  - {zh: 台灣, pinyin: Táiwān}
+  spellings: [臺灣]
+  meaning: Taiwan
+  sentence:
+    zh: 你來台灣多久了？
+    pinyin: nǐ lái Táiwān duō jiǔ le
+    en: 'How long have you been in **Taiwan**?'
+  note: Officially written 臺灣; 台灣 is the everyday spelling.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0104
+  kind: tbcl
+  tbcl: {number: 104, level: '1'}
+  forms:
+  - {zh: 三, pinyin: sān}
+  meaning: three
+  sentence:
+    zh: 我們三個人。
+    pinyin: wǒmen sān gè rén
+    en: There are **three** of us.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0161
+  kind: tbcl
+  tbcl: {number: 161, level: '1'}
+  forms:
+  - {zh: 一起, pinyin: yīqǐ, spoken: yìqǐ}
+  meaning: together
+  sentence:
+    zh: 我們一起去吧。
+    pinyin: wǒmen yīqǐ qù ba
+    en: Let's go **together**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0002
+  kind: tbcl
+  tbcl: {number: 2, level: '1'}
+  forms:
+  - {zh: 吧, pinyin: ba}
+  meaning: '(at the end) …right?; let''s…; I suppose'
+  sentence:
+    zh: 你是台灣人吧？
+    pinyin: nǐ shì Táiwānrén ba
+    en: 'You''re Taiwanese, **right**?'
+  note: 'Also softens a suggestion: 走吧 "let''s go".'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0004
+  kind: tbcl
+  tbcl: {number: 4, level: '1'}
+  forms:
+  - {zh: 爸爸, pinyin: bàba}
+  - {zh: 爸, pinyin: bà}
+  meaning: 'dad, father'
+  sentence:
+    zh: 你爸爸幾歲？
+    pinyin: nǐ bàba jǐ suì
+    en: 'How old is your **dad**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0048
+  kind: tbcl
+  tbcl: {number: 48, level: '1'}
+  forms:
+  - {zh: 叫, pinyin: jiào}
+  meaning: to be called; to call (someone)
+  sentence:
+    zh: 這個叫什麼？
+    pinyin: zhè gè jiào shénme
+    en: 'What''s this **called**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0046
+  kind: tbcl
+  tbcl: {number: 46, level: '1'}
+  forms:
+  - {zh: 幾, pinyin: jǐ}
+  meaning: how many (usually fewer than ten); a few
+  sentence:
+    zh: 你家有幾個人？
+    pinyin: nǐ jiā yǒu jǐ gè rén
+    en: '**How many** people are in your family?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0150
+  kind: tbcl
+  tbcl: {number: 150, level: '1'}
+  forms:
+  - {zh: 喜歡, pinyin: xǐhuān}
+  meaning: to like
+  sentence:
+    zh: 我很喜歡台灣。
+    pinyin: wǒ hěn xǐhuān Táiwān
+    en: I really **like** Taiwan.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0015
+  kind: tbcl
+  tbcl: {number: 15, level: '1'}
+  forms:
+  - {zh: 帶, pinyin: dài}
+  meaning: 'to bring, to take along'
+  sentence:
+    zh: 我帶你去。
+    pinyin: wǒ dài nǐ qù
+    en: I'll **take** you there.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0149
+  kind: tbcl
+  tbcl: {number: 149, level: '1'}
+  forms:
+  - {zh: 謝謝, pinyin: xièxie}
+  meaning: 'thanks, thank you'
+  sentence:
+    zh: 謝謝你的咖啡。
+    pinyin: xièxie nǐ de kāfēi
+    en: '**Thanks** for the coffee.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0089
+  kind: tbcl
+  tbcl: {number: 89, level: '1'}
+  forms:
+  - {zh: 您, pinyin: nín}
+  meaning: you (polite)
+  sentence:
+    zh: 請問您是老師嗎？
+    pinyin: qǐngwèn nín shì lǎoshī ma
+    en: 'Excuse me, are **you** a teacher?'
+  note: Use 您 with older people and customers.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0093
+  kind: tbcl
+  tbcl: {number: 93, level: '1'}
+  forms:
+  - {zh: 前, pinyin: qián}
+  meaning: 'before, ago; front'
+  sentence:
+    zh: 我三年前來台灣。
+    pinyin: wǒ sān nián qián lái Táiwān
+    en: I came to Taiwan three years **ago**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0032
+  kind: tbcl
+  tbcl: {number: 32, level: '1'}
+  forms:
+  - {zh: 高, pinyin: gāo}
+  meaning: 'tall, high'
+  sentence:
+    zh: 你好高喔！
+    pinyin: nǐ hǎo gāo ō
+    en: You're so **tall**!
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0180
+  kind: tbcl
+  tbcl: {number: 180, level: '1'}
+  forms:
+  - {zh: 走, pinyin: zǒu}
+  meaning: 'to walk; to leave, to go'
+  sentence:
+    zh: 我們走吧！
+    pinyin: wǒmen zǒu ba
+    en: Let's **go**!
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0096
+  kind: tbcl
+  tbcl: {number: 96, level: '1'}
+  forms:
+  - {zh: 請, pinyin: qǐng}
+  meaning: please; to treat (pay for someone)
+  sentence:
+    zh: 今天我請你。
+    pinyin: jīntiān wǒ qǐng nǐ
+    en: It's **on me** today.
+  note: '請 also means "please": 請坐 "please sit".'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0045
+  kind: tbcl
+  tbcl: {number: 45, level: '1'}
+  forms:
+  - {zh: 話, pinyin: huà}
+  meaning: 'words, what someone says; language'
+  sentence:
+    zh: 你們說什麼話？
+    pinyin: nǐmen shuō shénme huà
+    en: 'What **language** are you speaking?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0075
+  kind: tbcl
+  tbcl: {number: 75, level: '1'}
+  forms:
+  - {zh: 們, pinyin: men}
+  meaning: (plural for people)
+  sentence:
+    zh: 同學們，再見！
+    pinyin: tóngxuémen zàijiàn
+    en: 'Bye, **class**!'
+  note: 'Added to a word for people: 同學們 "classmates".'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0044
+  kind: tbcl
+  tbcl: {number: 44, level: '1'}
+  forms:
+  - {zh: 後, pinyin: hòu}
+  meaning: 'after, later; back'
+  sentence:
+    zh: 我三天後去台灣。
+    pinyin: wǒ sān tiān hòu qù Táiwān
+    en: I'm going to Taiwan **in** three days.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0121
+  kind: tbcl
+  tbcl: {number: 121, level: '1'}
+  forms:
+  - {zh: 歲, pinyin: suì}
+  meaning: years old
+  sentence:
+    zh: 他三十歲了。
+    pinyin: tā sānshí suì le
+    en: He's thirty **years old**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0001
+  kind: tbcl
+  tbcl: {number: 1, level: '1'}
+  forms:
+  - {zh: 愛, pinyin: ài}
+  meaning: to love; to love doing
+  sentence:
+    zh: 我很愛喝咖啡。
+    pinyin: wǒ hěn ài hē kāfēi
+    en: I **love** coffee.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0135
+  kind: tbcl
+  tbcl: {number: 135, level: '1'}
+  forms:
+  - {zh: 問, pinyin: wèn}
+  meaning: to ask
+  sentence:
+    zh: 你去問老師。
+    pinyin: nǐ qù wèn lǎoshī
+    en: Go **ask** the teacher.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0060
+  kind: tbcl
+  tbcl: {number: 60, level: '1'}
+  forms:
+  - {zh: 塊, pinyin: kuài}
+  meaning: 'dollar (spoken); piece, chunk'
+  sentence:
+    zh: 這個五十塊。
+    pinyin: zhè gè wǔshí kuài
+    en: This is fifty **dollars**.
+  note: 'Prices in speech use 塊: 一百塊 = NT$100.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0091
+  kind: tbcl
+  tbcl: {number: 91, level: '1'}
+  forms:
+  - {zh: 朋友, pinyin: péngyǒu}
+  meaning: friend
+  sentence:
+    zh: 他是我的好朋友。
+    pinyin: tā shì wǒ de hǎo péngyǒu
+    en: He's my good **friend**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0173
+  kind: tbcl
+  tbcl: {number: 173, level: '1'}
+  forms:
+  - {zh: 找, pinyin: zhǎo}
+  meaning: to look for; to give change
+  sentence:
+    zh: 我找不到我的手機。
+    pinyin: wǒ zhǎo bù dào wǒ de shǒujī
+    en: I can't **find** my phone.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0148
+  kind: tbcl
+  tbcl: {number: 148, level: '1'}
+  forms:
+  - {zh: 寫, pinyin: xiě}
+  meaning: to write
+  sentence:
+    zh: 你可以寫給我嗎？
+    pinyin: nǐ kěyǐ xiě gěi wǒ ma
+    en: 'Can you **write** it down for me?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0103
+  kind: tbcl
+  tbcl: {number: 103, level: '1'}
+  forms:
+  - {zh: 容易, pinyin: róngyì}
+  meaning: easy
+  sentence:
+    zh: 這個很容易。
+    pinyin: zhè gè hěn róngyì
+    en: This is **easy**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0151
+  kind: tbcl
+  tbcl: {number: 151, level: '1'}
+  forms:
+  - {zh: 新, pinyin: xīn}
+  meaning: new
+  sentence:
+    zh: 我想買新手機。
+    pinyin: wǒ xiǎng mǎi xīn shǒujī
+    en: I want to buy a **new** phone.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0115
+  kind: tbcl
+  tbcl: {number: 115, level: '1'}
+  forms:
+  - {zh: 書, pinyin: shū}
+  meaning: book
+  sentence:
+    zh: 這是誰的書？
+    pinyin: zhè shì shéi de shū
+    en: 'Whose **book** is this?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0069
+  kind: tbcl
+  tbcl: {number: 69, level: '1'}
+  forms:
+  - {zh: 買, pinyin: mǎi}
+  meaning: to buy
+  sentence:
+    zh: 你買了什麼？
+    pinyin: nǐ mǎi le shénme
+    en: 'What did you **buy**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0157
+  kind: tbcl
+  tbcl: {number: 157, level: '1'}
+  forms:
+  - {zh: 學校, pinyin: xuéxiào}
+  meaning: school
+  sentence:
+    zh: 我們學校很大。
+    pinyin: wǒmen xuéxiào hěn dà
+    en: Our **school** is big.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0129
+  kind: tbcl
+  tbcl: {number: 129, level: '1'}
+  forms:
+  - {zh: 聽, pinyin: tīng}
+  meaning: 'to listen, to hear'
+  sentence:
+    zh: 請聽我說。
+    pinyin: qǐng tīng wǒ shuō
+    en: Please **listen** to me.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0080
+  kind: tbcl
+  tbcl: {number: 80, level: '1'}
+  sense: '1'
+  forms:
+  - {zh: 哪, pinyin: nǎ}
+  meaning: which
+  sentence:
+    zh: 你要哪一個？
+    pinyin: nǐ yào nǎ yī gè
+    en: '**Which** one do you want?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0078
+  kind: tbcl
+  tbcl: {number: 78, level: '1'}
+  forms:
+  - {zh: 拿, pinyin: ná}
+  meaning: 'to take, to hold, to get'
+  sentence:
+    zh: 我去拿水。
+    pinyin: wǒ qù ná shuǐ
+    en: I'll go **get** some water.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0094
+  kind: tbcl
+  tbcl: {number: 94, level: '1'}
+  forms:
+  - {zh: 錢, pinyin: qián}
+  meaning: money
+  sentence:
+    zh: 我的錢都給你了。
+    pinyin: wǒ de qián dōu gěi nǐ le
+    en: I gave you all my **money**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0081
+  kind: tbcl
+  tbcl: {number: 81, level: '1'}
+  forms:
+  - {zh: 哪裡, pinyin: nǎlǐ}
+  spellings: [哪裏]
+  meaning: where
+  sentence:
+    zh: 你是哪裡人？
+    pinyin: nǐ shì nǎlǐ rén
+    en: '**Where** are you from?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0155
+  kind: tbcl
+  tbcl: {number: 155, level: '1'}
+  forms:
+  - {zh: 學, pinyin: xué}
+  meaning: 'to learn, to study'
+  sentence:
+    zh: 你學中文多久了？
+    pinyin: nǐ xué zhōngwén duō jiǔ le
+    en: 'How long have you been **learning** Chinese?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0120
+  kind: tbcl
+  tbcl: {number: 120, level: '1'}
+  forms:
+  - {zh: 四, pinyin: sì}
+  meaning: four
+  sentence:
+    zh: 這個四百塊。
+    pinyin: zhè gè sìbǎi kuài
+    en: This is **four** hundred dollars.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0007
+  kind: tbcl
+  tbcl: {number: 7, level: '1'}
+  sense: '1'
+  forms:
+  - {zh: 本, pinyin: běn}
+  meaning: measure word for books and notebooks
+  sentence:
+    zh: 我想買這本書。
+    pinyin: wǒ xiǎng mǎi zhè běn shū
+    en: I want to buy **this** book.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0130
+  kind: tbcl
+  tbcl: {number: 130, level: '1'}
+  forms:
+  - {zh: 同學, pinyin: tóngxué}
+  meaning: classmate
+  sentence:
+    zh: 他是我大學同學。
+    pinyin: tā shì wǒ dàxué tóngxué
+    en: He was my college **classmate**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0162
+  kind: tbcl
+  tbcl: {number: 162, level: '1'}
+  forms:
+  - {zh: 醫師, pinyin: yīshī}
+  - {zh: 醫生, pinyin: yīshēng}
+  meaning: doctor
+  sentence:
+    zh: 我要去看醫生。
+    pinyin: wǒ yào qù kàn yīshēng
+    en: I need to see a **doctor**.
+  note: 醫師 is the title on signs and name tags; in speech people say 醫生.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0167
+  kind: tbcl
+  tbcl: {number: 167, level: '1'}
+  forms:
+  - {zh: 月, pinyin: yuè}
+  meaning: month; moon
+  sentence:
+    zh: 我來台灣三個月了。
+    pinyin: wǒ lái Táiwān sān gè yuè le
+    en: I've been in Taiwan for three **months**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0144
+  kind: tbcl
+  tbcl: {number: 144, level: '1'}
+  forms:
+  - {zh: 小孩, pinyin: xiǎohái}
+  - {zh: 小孩子, pinyin: xiǎoháizi}
+  meaning: 'child, kid'
+  sentence:
+    zh: 那個小孩是誰？
+    pinyin: nà gè xiǎohái shì shéi
+    en: 'Who''s that **kid**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0108
+  kind: tbcl
+  tbcl: {number: 108, level: '1'}
+  forms:
+  - {zh: 誰, pinyin: shéi}
+  meaning: who
+  sentence:
+    zh: 那個人是誰？
+    pinyin: nà gè rén shì shéi
+    en: '**Who**''s that?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t1394
+  kind: early
+  tbcl: {number: 1394, level: '4'}
+  spoken_rank: 320
+  forms:
+  - {zh: 嗯, pinyin: en}
+  meaning: 'mm-hm (yes, I''m listening); hmm'
+  sentence:
+    zh: 嗯，我們明天去。
+    pinyin: en wǒmen míngtiān qù
+    en: '**Mm-hm**, we''ll go tomorrow.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0156
+  kind: tbcl
+  tbcl: {number: 156, level: '1'}
+  forms:
+  - {zh: 學生, pinyin: xuéshēng}
+  meaning: student
+  sentence:
+    zh: 我是學生。
+    pinyin: wǒ shì xuéshēng
+    en: I'm a **student**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0020
+  kind: tbcl
+  tbcl: {number: 20, level: '1'}
+  forms:
+  - {zh: 點, pinyin: diǎn}
+  meaning: o'clock; a little; to order (food)
+  sentence:
+    zh: 我們幾點去？
+    pinyin: wǒmen jǐ diǎn qù
+    en: 'What **time** are we going?'
+  note: '點 also means "to order": 你要點什麼？'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0031
+  kind: tbcl
+  tbcl: {number: 31, level: '1'}
+  forms:
+  - {zh: 分, pinyin: fēn}
+  meaning: minute; point; cent
+  sentence:
+    zh: 現在三點十分。
+    pinyin: xiànzài sān diǎn shí fēn
+    en: It's ten **past** three.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0083
+  kind: tbcl
+  tbcl: {number: 83, level: '1'}
+  sense: '1'
+  forms:
+  - {zh: 難, pinyin: nán}
+  meaning: 'difficult, hard'
+  sentence:
+    zh: 中文難不難？
+    pinyin: zhōngwén nán bù nán
+    en: 'Is Chinese **hard**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0042
+  kind: tbcl
+  tbcl: {number: 42, level: '1'}
+  forms:
+  - {zh: 喝, pinyin: hē}
+  meaning: to drink
+  sentence:
+    zh: 你要喝什麼？
+    pinyin: nǐ yào hē shénme
+    en: 'What would you like to **drink**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0107
+  kind: tbcl
+  tbcl: {number: 107, level: '1'}
+  forms:
+  - {zh: 少, pinyin: shǎo}
+  meaning: 'few, little; less'
+  sentence:
+    zh: 今天人很少。
+    pinyin: jīntiān rén hěn shǎo
+    en: There are **few** people today.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0067
+  kind: tbcl
+  tbcl: {number: 67, level: '1'}
+  forms:
+  - {zh: 路, pinyin: lù}
+  meaning: 'road, street; the way'
+  sentence:
+    zh: 我不知道路。
+    pinyin: wǒ bù zhīdào lù
+    en: I don't know the **way**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0139
+  kind: tbcl
+  tbcl: {number: 139, level: '1'}
+  forms:
+  - {zh: 五, pinyin: wǔ}
+  meaning: five
+  sentence:
+    zh: 我五點去找你。
+    pinyin: wǒ wǔ diǎn qù zhǎo nǐ
+    en: I'll come find you at **five**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0014
+  kind: tbcl
+  tbcl: {number: 14, level: '1'}
+  forms:
+  - {zh: 打, pinyin: dǎ}
+  meaning: to hit; to make (a call); to play (ball games)
+  sentence:
+    zh: 我明天打給你。
+    pinyin: wǒ míngtiān dǎ gěi nǐ
+    en: I'll **call** you tomorrow.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0141
+  kind: tbcl
+  tbcl: {number: 141, level: '1'}
+  forms:
+  - {zh: 先生, pinyin: xiānshēng}
+  meaning: Mr.; sir; husband
+  sentence:
+    zh: 我先生是老師。
+    pinyin: wǒ xiānshēng shì lǎoshī
+    en: My **husband** is a teacher.
+  note: 'After a surname, 先生 means "Mr.".'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0054
+  kind: tbcl
+  tbcl: {number: 54, level: '1'}
+  forms:
+  - {zh: 久, pinyin: jiǔ}
+  meaning: long (time)
+  sentence:
+    zh: 這個要很久嗎？
+    pinyin: zhè gè yào hěn jiǔ ma
+    en: 'Will this take **long**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0028
+  kind: tbcl
+  tbcl: {number: 28, level: '1'}
+  sense: '1'
+  forms:
+  - {zh: 多少, pinyin: duōshǎo}
+  meaning: 'how much, how many'
+  sentence:
+    zh: 你們學校有多少學生？
+    pinyin: nǐmen xuéxiào yǒu duōshǎo xuéshēng
+    en: '**How many** students does your school have?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0179
+  kind: tbcl
+  tbcl: {number: 179, level: '1'}
+  forms:
+  - {zh: 字, pinyin: zì}
+  meaning: (written) character
+  sentence:
+    zh: 這個字怎麼說？
+    pinyin: zhè gè zì zěnme shuō
+    en: 'How do you say this **character**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0110
+  kind: tbcl
+  tbcl: {number: 110, level: '1'}
+  forms:
+  - {zh: 十, pinyin: shí}
+  meaning: ten
+  sentence:
+    zh: 我十號去台灣。
+    pinyin: wǒ shí hào qù Táiwān
+    en: I'm going to Taiwan on the **tenth**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: s004
+  kind: supplement
+  spoken_rank: 428
+  forms:
+  - {zh: 好吃, pinyin: hǎochī}
+  meaning: 'tasty, delicious (food)'
+  sentence:
+    zh: 台灣的東西很好吃。
+    pinyin: Táiwān de dōngxi hěn hǎochī
+    en: The food in Taiwan is really **good**.
+  note: 'For drinks, say 好喝.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0146
+  kind: tbcl
+  tbcl: {number: 146, level: '1'}
+  forms:
+  - {zh: 小時, pinyin: xiǎoshí}
+  meaning: hour
+  sentence:
+    zh: 我一天工作八個小時。
+    pinyin: wǒ yī tiān gōngzuò bā gè xiǎoshí
+    en: I work eight **hours** a day.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0018
+  kind: tbcl
+  tbcl: {number: 18, level: '1'}
+  forms:
+  - {zh: 大學, pinyin: dàxué}
+  meaning: 'university, college'
+  sentence:
+    zh: 我哥哥是大學老師。
+    pinyin: wǒ gēge shì dàxué lǎoshī
+    en: My older brother teaches at a **university**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0006
+  kind: tbcl
+  tbcl: {number: 6, level: '1'}
+  forms:
+  - {zh: 半, pinyin: bàn}
+  meaning: half
+  sentence:
+    zh: 現在兩點半。
+    pinyin: xiànzài liǎng diǎn bàn
+    en: It's **half** past two.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0009
+  kind: tbcl
+  tbcl: {number: 9, level: '1'}
+  forms:
+  - {zh: 茶, pinyin: chá}
+  meaning: tea
+  sentence:
+    zh: 我不喝咖啡，我喝茶。
+    pinyin: wǒ bù hē kāfēi wǒ hē chá
+    en: 'I don''t drink coffee, I drink **tea**.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0062
+  kind: tbcl
+  tbcl: {number: 62, level: '1'}
+  forms:
+  - {zh: 老, pinyin: lǎo}
+  meaning: 'old (people, things)'
+  sentence:
+    zh: 我爸爸老了。
+    pinyin: wǒ bàba lǎo le
+    en: My dad's getting **old**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0051
+  kind: tbcl
+  tbcl: {number: 51, level: '1'}
+  forms:
+  - {zh: 今年, pinyin: jīnnián}
+  meaning: this year
+  sentence:
+    zh: 你今年幾歲？
+    pinyin: nǐ jīnnián jǐ suì
+    en: 'How old are you **this year**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0182
+  kind: tbcl
+  tbcl: {number: 182, level: '1'}
+  forms:
+  - {zh: 坐, pinyin: zuò}
+  meaning: 'to sit; to take (a bus, train, plane)'
+  sentence:
+    zh: 你要坐哪裡？
+    pinyin: nǐ yào zuò nǎlǐ
+    en: 'Where do you want to **sit**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0100
+  kind: tbcl
+  tbcl: {number: 100, level: '1'}
+  forms:
+  - {zh: 熱, pinyin: rè}
+  meaning: hot
+  sentence:
+    zh: 台灣好熱喔！
+    pinyin: Táiwān hǎo rè ō
+    en: Taiwan is so **hot**!
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0133
+  kind: tbcl
+  tbcl: {number: 133, level: '1'}
+  forms:
+  - {zh: 晚上, pinyin: wǎnshàng, spoken: wǎnshang}
+  meaning: 'evening, night'
+  sentence:
+    zh: 你晚上要做什麼？
+    pinyin: nǐ wǎnshàng yào zuò shénme
+    en: 'What are you doing **tonight**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0169
+  kind: tbcl
+  tbcl: {number: 169, level: '1'}
+  forms:
+  - {zh: 早, pinyin: zǎo}
+  meaning: early; (greeting) morning!
+  sentence:
+    zh: 你今天好早！
+    pinyin: nǐ jīntiān hǎo zǎo
+    en: You're so **early** today!
+  note: '早 alone is also a greeting: "morning!"'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0050
+  kind: tbcl
+  tbcl: {number: 50, level: '1'}
+  forms:
+  - {zh: 姐姐, pinyin: jiějie}
+  - {zh: 姐, pinyin: jiě}
+  spellings: [姊姊, 姊]
+  meaning: older sister
+  sentence:
+    zh: 我姐姐是醫生。
+    pinyin: wǒ jiějie shì yīshēng
+    en: My **older sister** is a doctor.
+  note: '姊姊 is the same word, another spelling.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0049
+  kind: tbcl
+  tbcl: {number: 49, level: '1'}
+  forms:
+  - {zh: 腳, pinyin: jiǎo}
+  meaning: foot
+  sentence:
+    zh: 你的腳怎麼了？
+    pinyin: nǐ de jiǎo zěnme le
+    en: 'What happened to your **foot**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0090
+  kind: tbcl
+  tbcl: {number: 90, level: '1'}
+  forms:
+  - {zh: 女兒, pinyin: nǚ'ér}
+  meaning: daughter
+  sentence:
+    zh: 我女兒三歲。
+    pinyin: wǒ nǚ'ér sān suì
+    en: My **daughter** is three.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0131
+  kind: tbcl
+  tbcl: {number: 131, level: '1'}
+  forms:
+  - {zh: 外, pinyin: wài}
+  meaning: outside; foreign
+  sentence:
+    zh: 他不是外人。
+    pinyin: tā bù shì wàirén
+    en: He's not an **outsider**.
+    gloss: [外人]
+  note: 外人 = outsider. He's like family.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0034
+  kind: tbcl
+  tbcl: {number: 34, level: '1'}
+  forms:
+  - {zh: 哥哥, pinyin: gēge}
+  - {zh: 哥, pinyin: gē}
+  meaning: older brother
+  sentence:
+    zh: 我有兩個哥哥。
+    pinyin: wǒ yǒu liǎng gè gēge
+    en: I have two **older brothers**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0066
+  kind: tbcl
+  tbcl: {number: 66, level: '1'}
+  forms:
+  - {zh: 六, pinyin: liù}
+  meaning: six
+  sentence:
+    zh: 我們六點吃飯。
+    pinyin: wǒmen liù diǎn chīfàn
+    en: We eat at **six**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0171
+  kind: tbcl
+  tbcl: {number: 171, level: '1'}
+  forms:
+  - {zh: 早上, pinyin: zǎoshàng, spoken: zǎoshang}
+  meaning: morning
+  sentence:
+    zh: 我早上喝咖啡。
+    pinyin: wǒ zǎoshàng hē kāfēi
+    en: I drink coffee in the **morning**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0082
+  kind: tbcl
+  tbcl: {number: 82, level: '1'}
+  forms:
+  - {zh: 那裡, pinyin: nàlǐ}
+  spellings: [那裏]
+  meaning: there
+  sentence:
+    zh: 那裡人很多。
+    pinyin: nàlǐ rén hěn duō
+    en: There are lots of people **there**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0037
+  kind: tbcl
+  tbcl: {number: 37, level: '1'}
+  forms:
+  - {zh: 國, pinyin: guó}
+  meaning: 'country, nation'
+  sentence:
+    zh: 你是哪國人？
+    pinyin: nǐ shì nǎ guó rén
+    en: 'Which **country** are you from?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0030
+  kind: tbcl
+  tbcl: {number: 30, level: '1'}
+  forms:
+  - {zh: 兒子, pinyin: érzi}
+  meaning: son
+  sentence:
+    zh: 我兒子今年五歲。
+    pinyin: wǒ érzi jīnnián wǔ suì
+    en: My **son** is five this year.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0029
+  kind: tbcl
+  tbcl: {number: 29, level: '1'}
+  forms:
+  - {zh: 二, pinyin: èr}
+  meaning: 'two (counting, numbers, dates)'
+  sentence:
+    zh: 今天是二月二號。
+    pinyin: jīntiān shì èryuè èr hào
+    en: Today is **February 2nd**.
+  note: Use 二 in numbers and dates; use 兩 before a measure word.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0072
+  kind: tbcl
+  tbcl: {number: 72, level: '1'}
+  forms:
+  - {zh: 沒關係, pinyin: méi guānxì}
+  meaning: 'it''s OK, never mind'
+  sentence:
+    zh: 對不起！沒關係。
+    pinyin: duìbùqǐ méi guānxì
+    en: Sorry! — **That's OK.**
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0012
+  kind: tbcl
+  tbcl: {number: 12, level: '1'}
+  forms:
+  - {zh: 吃飯, pinyin: chīfàn}
+  meaning: to eat (a meal)
+  sentence:
+    zh: 我們去吃飯吧。
+    pinyin: wǒmen qù chīfàn ba
+    en: Let's go **eat**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0097
+  kind: tbcl
+  tbcl: {number: 97, level: '1'}
+  forms:
+  - {zh: 請問, pinyin: qǐngwèn}
+  meaning: excuse me (before a question)
+  sentence:
+    zh: 請問現在幾點？
+    pinyin: qǐngwèn xiànzài jǐ diǎn
+    en: '**Excuse me**, what time is it?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0125
+  kind: tbcl
+  tbcl: {number: 125, level: '1'}
+  forms:
+  - {zh: 太太, pinyin: tàitai}
+  meaning: wife; Mrs.
+  sentence:
+    zh: 這是我太太。
+    pinyin: zhè shì wǒ tàitai
+    en: This is my **wife**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0064
+  kind: tbcl
+  tbcl: {number: 64, level: '1'}
+  forms:
+  - {zh: 冷, pinyin: lěng}
+  meaning: cold
+  sentence:
+    zh: 今天好冷喔！
+    pinyin: jīntiān hǎo lěng ō
+    en: It's so **cold** today!
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0116
+  kind: tbcl
+  tbcl: {number: 116, level: '1'}
+  forms:
+  - {zh: 睡, pinyin: shuì}
+  meaning: to sleep
+  sentence:
+    zh: 你睡了嗎？
+    pinyin: nǐ shuì le ma
+    en: 'Are you **asleep**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0076
+  kind: tbcl
+  tbcl: {number: 76, level: '1'}
+  forms:
+  - {zh: 名字, pinyin: míngzi}
+  meaning: name
+  sentence:
+    zh: 你叫什麼名字？
+    pinyin: nǐ jiào shénme míngzi
+    en: 'What''s your **name**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0010
+  kind: tbcl
+  tbcl: {number: 10, level: '1'}
+  forms:
+  - {zh: 車子, pinyin: chēzi}
+  - {zh: 車, pinyin: chē}
+  meaning: car; vehicle
+  sentence:
+    zh: 我爸爸的車很大。
+    pinyin: wǒ bàba de chē hěn dà
+    en: My dad's **car** is really big.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0003
+  kind: tbcl
+  tbcl: {number: 3, level: '1'}
+  forms:
+  - {zh: 八, pinyin: bā}
+  meaning: eight
+  sentence:
+    zh: 我們八點去。
+    pinyin: wǒmen bā diǎn qù
+    en: We're going at **eight**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0092
+  kind: tbcl
+  tbcl: {number: 92, level: '1'}
+  forms:
+  - {zh: 七, pinyin: qī}
+  meaning: seven
+  sentence:
+    zh: 今天是七號。
+    pinyin: jīntiān shì qī hào
+    en: Today is the **seventh**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0118
+  kind: tbcl
+  tbcl: {number: 118, level: '1'}
+  forms:
+  - {zh: 睡覺, pinyin: shuìjiào}
+  meaning: 'to sleep, to go to bed'
+  sentence:
+    zh: 你幾點睡覺？
+    pinyin: nǐ jǐ diǎn shuìjiào
+    en: 'What time do you go to **bed**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0077
+  kind: tbcl
+  tbcl: {number: 77, level: '1'}
+  forms:
+  - {zh: 明天, pinyin: míngtiān}
+  meaning: tomorrow
+  sentence:
+    zh: 我明天不工作。
+    pinyin: wǒ míngtiān bù gōngzuò
+    en: I'm not working **tomorrow**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0099
+  kind: tbcl
+  tbcl: {number: 99, level: '1'}
+  forms:
+  - {zh: 去年, pinyin: qùnián}
+  meaning: last year
+  sentence:
+    zh: 我去年來台灣。
+    pinyin: wǒ qùnián lái Táiwān
+    en: I came to Taiwan **last year**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0073
+  kind: tbcl
+  tbcl: {number: 73, level: '1'}
+  forms:
+  - {zh: 妹妹, pinyin: mèimei}
+  - {zh: 妹, pinyin: mèi}
+  meaning: younger sister
+  sentence:
+    zh: 我有一個妹妹。
+    pinyin: wǒ yǒu yī gè mèimei
+    en: I have a **younger sister**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0022
+  kind: tbcl
+  tbcl: {number: 22, level: '1'}
+  forms:
+  - {zh: 弟弟, pinyin: dìdi}
+  - {zh: 弟, pinyin: dì}
+  meaning: younger brother
+  sentence:
+    zh: 我弟弟很高。
+    pinyin: wǒ dìdi hěn gāo
+    en: My **younger brother** is tall.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0114
+  kind: tbcl
+  tbcl: {number: 114, level: '1'}
+  forms:
+  - {zh: 手機, pinyin: shǒujī}
+  meaning: cell phone
+  sentence:
+    zh: 你的手機幾號？
+    pinyin: nǐ de shǒujī jǐ hào
+    en: 'What''s your **phone** number?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0056
+  kind: tbcl
+  tbcl: {number: 56, level: '1'}
+  forms:
+  - {zh: 咖啡, pinyin: kāfēi}
+  meaning: coffee
+  sentence:
+    zh: 我們去喝咖啡吧。
+    pinyin: wǒmen qù hē kāfēi ba
+    en: Let's go get **coffee**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0021
+  kind: tbcl
+  tbcl: {number: 21, level: '1'}
+  forms:
+  - {zh: 電話, pinyin: diànhuà}
+  meaning: telephone; phone call
+  sentence:
+    zh: 有你的電話！
+    pinyin: yǒu nǐ de diànhuà
+    en: There's a **call** for you!
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0183
+  kind: tbcl
+  tbcl: {number: 183, level: '1'}
+  forms:
+  - {zh: 昨天, pinyin: zuótiān}
+  meaning: yesterday
+  sentence:
+    zh: 我昨天睡了十個小時。
+    pinyin: wǒ zuótiān shuì le shí gè xiǎoshí
+    en: I slept ten hours **yesterday**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t1283
+  kind: early
+  tbcl: {number: 1283, level: '4'}
+  spoken_rank: 1336
+  forms:
+  - {zh: 拜拜, pinyin: bàibài}
+  meaning: bye-bye; (as a verb) to worship at a temple
+  sentence:
+    zh: 我走了，拜拜！
+    pinyin: wǒ zǒu le bàibài
+    en: 'I''m off, **bye**!'
+  note: Also written 掰掰 (bāibāi).
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0166
+  kind: tbcl
+  tbcl: {number: 166, level: '1'}
+  forms:
+  - {zh: 元, pinyin: yuán}
+  meaning: 'dollar, yuan (written, formal)'
+  sentence:
+    zh: 這個一百五十元。
+    pinyin: zhè gè yībǎi wǔshí yuán
+    en: This is a hundred and fifty **dollars**.
+  note: '元 is what price tags say; in speech, 塊.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0026
+  kind: tbcl
+  tbcl: {number: 26, level: '1'}
+  forms:
+  - {zh: 對不起, pinyin: duìbùqǐ}
+  meaning: sorry
+  sentence:
+    zh: 對不起，我不知道。
+    pinyin: duìbùqǐ wǒ bù zhīdào
+    en: '**Sorry**, I didn''t know.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0147
+  kind: tbcl
+  tbcl: {number: 147, level: '1'}
+  forms:
+  - {zh: 下午, pinyin: xiàwǔ}
+  meaning: afternoon
+  sentence:
+    zh: 你下午有時間嗎？
+    pinyin: nǐ xiàwǔ yǒu shíjiān ma
+    en: 'Are you free this **afternoon**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0055
+  kind: tbcl
+  tbcl: {number: 55, level: '1'}
+  forms:
+  - {zh: 九, pinyin: jiǔ}
+  meaning: nine
+  sentence:
+    zh: 現在九點。
+    pinyin: xiànzài jiǔ diǎn
+    en: It's **nine** o'clock.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0102
+  kind: tbcl
+  tbcl: {number: 102, level: '1'}
+  forms:
+  - {zh: 日, pinyin: rì}
+  meaning: 'day (of the month, in writing); sun'
+  sentence:
+    zh: 今天是一月一日。
+    pinyin: jīntiān shì yīyuè yī rì
+    en: Today is **January 1st**.
+  note: Dates use 日 in writing and 號 in speech.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0005
+  kind: tbcl
+  tbcl: {number: 5, level: '1'}
+  forms:
+  - {zh: 百, pinyin: bǎi}
+  meaning: hundred
+  sentence:
+    zh: 那裡有一百個人。
+    pinyin: nàlǐ yǒu yībǎi gè rén
+    en: There are a **hundred** people there.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0168
+  kind: tbcl
+  tbcl: {number: 168, level: '1'}
+  forms:
+  - {zh: 再見, pinyin: zàijiàn}
+  meaning: goodbye
+  sentence:
+    zh: 老師再見！
+    pinyin: lǎoshī zàijiàn
+    en: '**Goodbye**, teacher!'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0040
+  kind: tbcl
+  tbcl: {number: 40, level: '1'}
+  forms:
+  - {zh: 號, pinyin: hào}
+  meaning: number; date (day of the month)
+  sentence:
+    zh: 今天幾號？
+    pinyin: jīntiān jǐ hào
+    en: 'What''s the **date** today?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0145
+  kind: tbcl
+  tbcl: {number: 145, level: '1'}
+  forms:
+  - {zh: 小姐, pinyin: xiǎojiě}
+  meaning: Miss; (polite) young lady
+  sentence:
+    zh: 小姐，這個多少錢？
+    pinyin: xiǎojiě zhè gè duōshǎo qián
+    en: '**Miss**, how much is this?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0178
+  kind: tbcl
+  tbcl: {number: 178, level: '1'}
+  forms:
+  - {zh: 中午, pinyin: zhōngwǔ}
+  meaning: 'noon, midday'
+  sentence:
+    zh: 中午一起吃飯吧。
+    pinyin: zhōngwǔ yīqǐ chīfàn ba
+    en: Let's have lunch together at **noon**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0177
+  kind: tbcl
+  tbcl: {number: 177, level: '1'}
+  forms:
+  - {zh: 中文, pinyin: zhōngwén}
+  meaning: Chinese (language)
+  sentence:
+    zh: 你的中文很好。
+    pinyin: nǐ de zhōngwén hěn hǎo
+    en: Your **Chinese** is really good.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0095
+  kind: tbcl
+  tbcl: {number: 95, level: '1'}
+  forms:
+  - {zh: 千, pinyin: qiān}
+  meaning: thousand
+  sentence:
+    zh: 這個三千塊。
+    pinyin: zhè gè sānqiān kuài
+    en: This is three **thousand** dollars.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0126
+  kind: tbcl
+  tbcl: {number: 126, level: '1'}
+  forms:
+  - {zh: 臺灣人, pinyin: táiwānrén}
+  spellings: [台灣人]
+  meaning: Taiwanese (person)
+  sentence:
+    zh: 你是台灣人嗎？
+    pinyin: nǐ shì Táiwānrén ma
+    en: 'Are you **Taiwanese**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: s005
+  kind: supplement
+  spoken_rank: 3797
+  forms:
+  - {zh: 好喝, pinyin: hǎohē}
+  meaning: 'tasty, good (drinks)'
+  sentence:
+    zh: 這個茶好好喝！
+    pinyin: zhè gè chá hǎo hǎohē
+    en: This tea is so **good**!
+  note: 'For food, say 好吃.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0106
+  kind: tbcl
+  tbcl: {number: 106, level: '1'}
+  forms:
+  - {zh: 上午, pinyin: shàngwǔ}
+  meaning: morning (before noon)
+  sentence:
+    zh: 明天上午可以嗎？
+    pinyin: míngtiān shàngwǔ kěyǐ ma
+    en: 'How about tomorrow **morning**?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0163
+  kind: tbcl
+  tbcl: {number: 163, level: '1'}
+  forms:
+  - {zh: 一月, pinyin: yīyuè}
+  meaning: January
+  sentence:
+    zh: 我們一月去台灣。
+    pinyin: wǒmen yīyuè qù Táiwān
+    en: We're going to Taiwan in **January**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0153
+  kind: tbcl
+  tbcl: {number: 153, level: '1'}
+  forms:
+  - {zh: 星期天, pinyin: xīngqítiān}
+  - {zh: 星期日, pinyin: xīngqírì}
+  meaning: Sunday
+  sentence:
+    zh: 我們星期天去吧。
+    pinyin: wǒmen xīngqítiān qù ba
+    en: Let's go on **Sunday**.
+  note: Also 禮拜天.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0154
+  kind: tbcl
+  tbcl: {number: 154, level: '1'}
+  forms:
+  - {zh: 星期一, pinyin: xīngqíyī}
+  meaning: Monday
+  sentence:
+    zh: 今天星期一。
+    pinyin: jīntiān xīngqíyī
+    en: Today is **Monday**.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0132
+  kind: tbcl
+  tbcl: {number: 132, level: '1'}
+  forms:
+  - {zh: 晚安, pinyin: wǎn'ān}
+  meaning: good night
+  sentence:
+    zh: 晚安，我去睡覺了。
+    pinyin: wǎn'ān wǒ qù shuìjiào le
+    en: '**Good night**, I''m going to bed.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0170
+  kind: tbcl
+  tbcl: {number: 170, level: '1'}
+  forms:
+  - {zh: 早安, pinyin: zǎo'ān}
+  meaning: good morning
+  sentence:
+    zh: 早安，你要喝咖啡嗎？
+    pinyin: zǎo'ān nǐ yào hē kāfēi ma
+    en: '**Good morning**, want some coffee?'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: t0152
+  kind: tbcl
+  tbcl: {number: 152, level: '1'}
+  forms:
+  - {zh: 姓名, pinyin: xìngmíng}
+  meaning: full name
+  sentence:
+    zh: 請寫你的姓名。
+    pinyin: qǐng xiě nǐ de xìngmíng
+    en: Please write your **full name**.
+  note: 'Mostly on forms; in speech, 名字.'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  status: drafted
+  changed: 2026-12-14
+
+- id: s001
+  kind: supplement
+  forms:
+  - {zh: 你好, pinyin: nǐhǎo}
+  meaning: 'hello, hi'
+  sentence:
+    zh: 你好，我是新同學。
+    pinyin: nǐhǎo wǒ shì xīn tóngxué
+    en: '**Hi**, I''m the new classmate.'
+  note: Polite and neutral. Friends often skip it and just start talking.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: s006
+  kind: supplement
+  forms:
+  - {zh: 對啊, pinyin: duì a}
+  meaning: 'yeah, right (agreeing)'
+  sentence:
+    zh: 對啊，很好吃！
+    pinyin: duì a hěn hǎochī
+    en: '**Yeah**, it''s really good!'
+  note: Taiwanese say 對啊 all the time to agree. 啊 softens 對.
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14
+
+- id: s007
+  kind: supplement
+  forms:
+  - {zh: 好啊, pinyin: hǎo a}
+  meaning: 'sure, OK (agreeing to a suggestion)'
+  sentence:
+    zh: 要不要一起去？好啊！
+    pinyin: yào bù yào yīqǐ qù hǎo a
+    en: 'Want to come along? — **Sure!**'
+  audio:
+    word: {file: '', source: ''}
+    sentence: {file: '', source: ''}
+  review: full
+  status: drafted
+  changed: 2026-12-14

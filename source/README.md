@@ -21,3 +21,9 @@ Findings from a first look:
 - Pinyin follows Taiwanese pronunciation (喜歡 xǐhuān, 成績 chéngjī). No zhuyin field.
 - Meaning comes from CC-CEDICT (CC-BY-SA 4.0): verbose, classifier markup like `CL:條|条[tiao2]`, mainland-leaning, unrelated senses ("surname Yu").
 - No example sentences. One card template (TOCFL).
+
+## tbcl/
+TBCL 華語文詞表 2026修訂版 (1130 version) and its revision notes, from https://coct.naer.edu.tw/page.jsp?ID=4 (CC BY 4.0), downloaded 2026-12-14. `tools/import_tbcl.py` extracts it into `data/tbcl/`.
+
+## naer-frequency/
+NAER 通用詞頻表 (定稿1141208), same page (CC BY 4.0). `tools/spoken_freq.py` writes the spoken ranks to `spoken.tsv`, used to pick supplement items and order levels.
