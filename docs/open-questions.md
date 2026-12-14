@@ -172,9 +172,11 @@ Running list from the planning ("grill") session. Settled items move to an ADR o
 - ~~Repo~~: public GitHub repo. Planning docs go on `main`, the prototype on a throwaway branch, and third-party `source/` files stay out of git. All repo text is kept as short as possible.
 - ~~Reading toggle~~: no deck presets needed. Reading cards live in a separate deck (ADR 0004, revised after testing that default imports skip presets).
 
+- ~~Pinyin~~: shown on every answer side only. Nothing extra on the front.
+- ~~Voice test logistics~~: run in a separate thread. Candidates are ElevenLabs Starter, Google Cloud TTS and Azure Speech. The user creates the API keys.
+
 ## Open
 
 1. **Prototype v2 device check.** The user tests the layout and zhuyin toggle on Linux, AnkiDroid and AnkiWeb. The Speaking design (say the word, English sentence as context) is settled via Q21.
-2. **Pinyin (Q18).** Is pinyin on every answer enough, or is a hint wanted on the Listening front? Proposed: answer side only.
 3. **Voice blind test.** Candidates: Google cmn-TW, Azure zh-TW (paid tier), ElevenLabs (paid, if a Taiwanese voice exists). The reviewer picks blind. Needs API accounts.
 4. **Freeze the field list** before the first public release. This is a build-phase task.
