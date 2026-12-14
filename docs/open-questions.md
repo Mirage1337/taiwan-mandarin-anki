@@ -23,7 +23,7 @@ Running list from the planning ("grill") session. Settled items move to an ADR o
 - **MOE dictionaries:** CC BY-ND 3.0 TW. The text may not be modified, and the usage notes must be kept. They have no English. Usable for checking, but risky to ship verbatim inside a CC BY deck.
 - **CC-CEDICT:** CC BY-SA 4.0 (confirmed). Using its glosses would force the deck to be BY-SA.
 - **ElevenLabs:**
-  - Free plan: non-commercial only, and requires credit. That is incompatible with a CC BY or BY-SA deck.
+  - Free plan: non-commercial only, and requires credit.
   - Paid plan: commercial use allowed indefinitely.
   - A Taiwanese-accent voice is unverified.
 - **Azure zh-TW neural voices** (HsiaoChen, HsiaoYu, YunJhe): output may be used commercially on the paid tier only. Synthetic voice must be disclosed.
@@ -138,7 +138,7 @@ Running list from the planning ("grill") session. Settled items move to an ADR o
 
 - ~~How to prototype~~: Claude builds a throwaway prototype `.apkg` without needing AnkiWeb access. The user tests it on Anki for Linux, AnkiDroid and AnkiWeb to compare how each renders it.
 - ~~Quality gate~~: the user learns from drafts right away. A level goes public on AnkiWeb only after the native reviewer has spot-checked 30 random notes from it. More than about 2 real errors means a full pass of that level first. Each note records its review status. The AnkiWeb description says the content is AI-drafted and native-checked, and links to GitHub issues.
-- ~~Choosing a voice~~: the reviewer blind-tests candidate synthetic voices and picks one. Budget is about 5 USD for a paid service. Every synthetic clip uses that one voice.
+- ~~Choosing a voice~~: two ElevenLabs voices, one male and one female, both reading every clip → [ADR 0009](adr/0009-elevenlabs-voices.md), [ADR 0011](adr/0011-both-voices-on-every-clip.md).
 - ~~Recordings~~: a native recording replaces the synthetic clip for that note. Each clip records its source.
   - The speaker agrees in writing to CC BY-SA and chooses to be credited by name or anonymously.
   - The bar is a clean recording. A recent phone (iPhone 16 Pro, Pixel 10 Pro Fold) is good enough; the room and technique matter more.
@@ -174,6 +174,8 @@ Running list from the planning ("grill") session. Settled items move to an ADR o
 
 - ~~Pinyin~~: shown on every answer side only. Nothing extra on the front.
 - ~~Voice test logistics~~: run in a separate thread. Candidates are ElevenLabs Starter, Google Cloud TTS and Azure Speech. The user creates the API keys.
+- ~~Deck preset~~: the package ships an opt-in preset "Taiwan Mandarin": 10 new/day, order gathered, siblings buried. Anki's default order would show all Listening cards of a level before any Speaking card.
+- ~~Field list and card types~~ → [ADR 0008](adr/0008-note-fields-and-card-types.md).
 - ~~Card layout~~: the prototype v2 layout is approved after testing on Linux, AnkiDroid and AnkiWeb. Pinyin and the example sentence are always shown, zhuyin is the only toggle, and the Speaking card asks for the word with the English sentence as context.
 
 - ~~How supplement items are chosen~~:
@@ -184,5 +186,4 @@ Running list from the planning ("grill") session. Settled items move to an ADR o
 
 ## Open
 
-1. **Voice blind test.** Running in a separate thread. The reviewer picks blind.
-2. **Freeze the field list** before the first public release. This is a build-phase task.
+None.

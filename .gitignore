@@ -5,3 +5,7 @@ source/*
 out/
 *.anki2
 __pycache__/
+.venv/
+# Text to Dialogue versions, for comparison only
+audio-compare/
+audio-parts/

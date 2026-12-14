@@ -8,5 +8,5 @@ The build scripts are a separate work under the MIT license. Changing the conten
 
 ## Consequences
 
-- Every audio source must allow redistribution under CC BY-SA. That rules out the free tiers of ElevenLabs and Azure, which are non-commercial. Native-speaker recordings need the speaker's written agreement to this license.
+- Native-speaker recordings need the speaker's written agreement to this license.
 - Every contributor's text is licensed CC BY-SA, which the repo's contribution note states.
